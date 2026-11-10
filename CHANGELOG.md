@@ -5,6 +5,17 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [3.13.0] — 2026-11-11
+
+### Added
+- `gwas/15_kmeria.sh`: official KMERIA wrapper (count→kctm→filter→m2b→asso), polyploid dosage.
+- `single_cell/05_rsta_map.py`: RSTA marker scoring (119 cell types) + RICE scGPT plan.
+- `pangenome/11_wild_rice_pav.py`: wild vs cultivated rice PAV/CNV comparison.
+- `pangenome/12_gratools.sh`: GraTools core/dispensable and group-specific graph stats.
+- `phenomics/12_impute_gs.py`: KNN/mean imputation baseline + Beagle/GS-Impute plan.
+- `docs/references/literature_2026_update.md`: 2025–2026 method update memo.
+- R/Python scripts 130 -> 133; shell wrappers 23 -> 25; version 3.13.0.
+
 > 说明：3.4.0–3.11.0 为开发批次，未单独创建 GitHub Release；对外发布以 v3.12.0 为累积版本。
 
 

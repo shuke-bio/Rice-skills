@@ -16,10 +16,10 @@ Pangenome · QTL · Proteomics · Epigenomics · Phenomics · Single-cell · Spa
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Wiki](https://img.shields.io/badge/wiki-Rice--skills-blue)](https://github.com/shuke-bio/Rice-skills/wiki)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23586529.svg)](https://doi.org/10.5281/zenodo.23586529)
-[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.12.0.zip)
-![Version](https://img.shields.io/badge/version-3.12.0-brightgreen)
+[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.13.0.zip)
+![Version](https://img.shields.io/badge/version-3.13.0-brightgreen)
 ![Modules](https://img.shields.io/badge/modules-18-purple)
-![Scripts](https://img.shields.io/badge/scripts-130-teal)
+![Scripts](https://img.shields.io/badge/scripts-133-teal)
 ![Skills](https://img.shields.io/badge/curated%20skills-541-orange)
 ![R >= 4.3](https://img.shields.io/badge/R-%3E%3D4.3-276DC3)
 ![Python >= 3.10](https://img.shields.io/badge/Python-%3E%3D3.10-3776AB)
@@ -255,7 +255,7 @@ automatically.
   with a plan hash), then checks dependencies before executing demo-capable scripts
 - **v3.4–v3.12 additions**: off-target/TWAS/MR/mGWAS/k-mer/burden · T2T/graph genotype/PHG ·
   single-cell/spatial upgrades · editing design · workflow export/HPC/CI ·
-  now 130 R/Python + 23 shell
+  now 133 R/Python + 25 shell
 - **v3.3.6 change**: default figure formats are now **PDF / TIFF / PNG** (previously
   PDF/SVG/TIFF) across the shared R and Python helpers, 19 plotting scripts and the
   configuration; SVG remains available only on explicit request
@@ -297,6 +297,9 @@ automatically.
   the new modules
 - **v3.12.0 additions**: FUSION weight training, CIM, PHG, ArchR/Signac plans, edit-efficiency
   heuristic ranking and MTAG plan; MR now supports `--presso`
+- **v3.13.0 additions**: official KMERIA wrapper, RSTA marker mapping/RICE scGPT plan,
+  wild-cultivated rice PAV/CNV, GraTools graph stats, and low-density GS imputation baseline;
+  see `docs/references/literature_2026_update.md`
 - **P2 also includes** pangenome graph visualization (`pangenome/09_graph_visualize.sh`, odgi)
 - **Molecular lab companion**: rice CRISPR knockout reference + molecular protocols
 </details>
@@ -312,7 +315,7 @@ Rice-skills/
 ├── config/nature_palette.json      # Shared Nature-style palette (R + Python)
 ├── assets/                         # Cover image + bundled annotation snapshots
 ├── demo_data/                      # Example demo data for every module
-├── scripts/                        # 130 R/Python scripts + 23 shell wrappers, 18 modules
+├── scripts/                        # 133 R/Python scripts + 25 shell wrappers, 18 modules
 ├── templates/                      # ggplot2/matplotlib figure templates + Rmd report
 ├── examples/                       # Input format specs + metadata templates
 ├── third_party/                    # 541 curated skills + palettes, 6 skill libraries + 4 tool/data components (NOTICE.md)

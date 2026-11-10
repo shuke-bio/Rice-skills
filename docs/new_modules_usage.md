@@ -354,3 +354,20 @@ MTAG 输入校验与命令计划（SNP, Z, N + LD score）。
 
 ### `qtl/07_mr.R --presso`
 有 MRPRESSO 包时运行 MR-PRESSO，否则写 `mr_presso_plan.txt`。
+
+## v3.13.0 新增（文献驱动）
+
+### `gwas/15_kmeria.sh`
+官方 KMERIA 流程封装（Linux/C++）：`count → kctm → filter → m2b → asso`；支持 `--ploidy`。
+
+### `single_cell/05_rsta_map.py`
+RSTA marker 表注释（119 细胞类型）；`--scgpt-plan` 生成 RICE scGPT 映射计划。
+
+### `pangenome/11_wild_rice_pav.py`
+野生 vs 栽培稻 PAV/CNV 频率、组特异基因与 CNV 差异。
+
+### `pangenome/12_gratools.sh`
+GraTools：core/dispensable 比例、亚种特异节点（GPLv3 运行时调用）。
+
+### `phenomics/12_impute_gs.py`
+KNN/mean 基因型填充基线 + Beagle/GS-Impute 外部队列计划。
