@@ -1,7 +1,7 @@
 # rice-skills (npm installer)
 
 Installer for [Rice-skills](https://github.com/shuke-bio/Rice-skills) — an open-source
-rice multi-omics and breeding analysis toolkit (18 modules, 133 R/Python + 25 shell scripts, MIT).
+rice multi-omics and breeding analysis toolkit (18 modules, 136 R/Python + 26 shell scripts, MIT).
 
 The npm package contains **only the installer**; analysis scripts are downloaded from the
 pinned GitHub tag, so the package stays small and every install is version-explicit.
@@ -19,7 +19,7 @@ npx rice-skills install --project --write-agents
 npx rice-skills install --dir ~/.workbuddy/skills/Rice-skills
 
 # install a specific tag into a non-empty directory
-npx rice-skills install --dir ./Rice-skills --ref v3.13.0 --force
+npx rice-skills install --dir ./Rice-skills --ref v3.14.0 --force
 
 # verify an installation
 npx rice-skills check --dir ./Rice-skills

@@ -23,3 +23,12 @@
 
 - **OryzaG3**（bioRxiv 2026，700M 参数水稻泛基因组 DNA 模型）：权重在 HuggingFace，代码库待正式发表，许可未明；暂不进入主线。
 - **野生稻微生物组重驯化**（Nat Microbiol 2026，doi:10.1038/s41564-026-02498-x）：需要 16S/宏基因组模块，超出当前 18 模块范围。
+
+## 2026 Q4 追加（v3.14.0）
+
+| 文献 | 期刊/年份 | DOI | 本仓库落地 |
+|---|---|---|---|
+| Singh & Mendu. GenoBridge: sample-size-adaptive ML pipeline for genomic prediction and predictability-gated mixed-model GWAS | Plant Methods 2026 | 10.1186/s13007-026-01596-5 | `gwas/16_genobridge.sh`（Apache-2.0；Linux x86_64） |
+| Luebbert et al. PanvaR: fine-mapping and visualizing GWAS results | bioRxiv 2026（预印本） | 10.64898/2026.07.15.738769 | `qtl/14_panvar.R`（GPL-3.0；需 PLINK2/BCFtools/VCFtools/tabix/SnpSift） |
+| Chen et al. CellART: unified framework for high-resolution spatial transcriptomics | Nat Comput Sci 2026 | 10.1038/s43588-026-01054-1 | `spatial/04_cellart.py`（MIT；GPU） |
+| Cheng et al. RankMap: rank-based reference mapping | BMC Bioinformatics 2026 | 10.1186/s12859-026-06699-3 | `single_cell/06_rankmap.R`（GPL-3.0；Bioconductor） |

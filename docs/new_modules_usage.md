@@ -371,3 +371,17 @@ GraTools：core/dispensable 比例、亚种特异节点（GPLv3 运行时调用�
 
 ### `phenomics/12_impute_gs.py`
 KNN/mean 基因型填充基线 + Beagle/GS-Impute 外部队列计划。
+
+## v3.14.0 新增
+
+### `gwas/16_genobridge.sh`
+GenoBridge：先 `genobridge-predict` 算预测力，再 `genobridge-gwas --gate` 做混合模型 GWAS。
+
+### `qtl/14_panvar.R`
+panvaR：GWAS 峰区 fine-mapping + 候选基因可视化（预印本；GPL-3.0）。
+
+### `spatial/04_cellart.py`
+CellART：Xenium 细胞分割 + 类型注释；GPU + `pip install cellart`。
+
+### `single_cell/06_rankmap.R`
+RankMap：top-k 秩特征 + 弹性网参考映射（Bioconductor；GPL-3.0）。

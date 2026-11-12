@@ -5,6 +5,16 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [3.14.0] — 2026-11-13
+
+### Added
+- `gwas/16_genobridge.sh`: GenoBridge prediction-gated GWAS wrapper (Apache-2.0, Linux x86_64).
+- `qtl/14_panvar.R`: panvaR GWAS-peak fine-mapping wrapper (preprint; GPL-3.0).
+- `spatial/04_cellart.py`: CellART Xenium segmentation + annotation plan/runner (MIT, GPU).
+- `single_cell/06_rankmap.R`: RankMap reference mapping wrapper (GPL-3.0, Bioconductor).
+- Literature memo extended with the four 2026 methods.
+- R/Python scripts 133 -> 136; shell wrappers 25 -> 26; version 3.14.0.
+
 ## [3.13.0] — 2026-11-11
 
 ### Added
