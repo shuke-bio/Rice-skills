@@ -32,3 +32,11 @@
 | Luebbert et al. PanvaR: fine-mapping and visualizing GWAS results | bioRxiv 2026（预印本） | 10.64898/2026.07.15.738769 | `qtl/14_panvar.R`（GPL-3.0；需 PLINK2/BCFtools/VCFtools/tabix/SnpSift） |
 | Chen et al. CellART: unified framework for high-resolution spatial transcriptomics | Nat Comput Sci 2026 | 10.1038/s43588-026-01054-1 | `spatial/04_cellart.py`（MIT；GPU） |
 | Cheng et al. RankMap: rank-based reference mapping | BMC Bioinformatics 2026 | 10.1186/s12859-026-06699-3 | `single_cell/06_rankmap.R`（GPL-3.0；Bioconductor） |
+
+## 2026-12 追加（观察，不纳入主线）
+
+| 文献 | 状态 | 与本仓库关系 |
+|---|---|---|
+| GraNPA: Pangenome Graph Node-Phenotype Association | bioRxiv 2026, doi:10.64898/2026.07.31.741971（预印本；GPLv3） | 用图泛基因组节点做少量个体（水稻 13 份）的性状关联，补 `pangenome` 的图 GWAS 空白；待同行评审后再封装 |
+
+说明：该方法是“图节点-表型关联”，不是常规 SNP GWAS；当前不复制其代码，也不把它宣传为已验证方法。

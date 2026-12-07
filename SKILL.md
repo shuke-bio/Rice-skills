@@ -1,7 +1,7 @@
 ---
 name: rice-skills
-description: 水稻（Oryza sativa）多组学分析 Skill（全组学平台）。覆盖转录组、代谢组及联合分析（数据质控、DESeq2/edgeR、GO/KEGG/Reactome 富集、GSEA、WGCNA、转录因子与 PPI；OPLS-DA/VIP、代谢通路、ROC/随机森林、代谢网络；MOFA/DIABLO/O2PLS）；基因组学（变异检测 BWA→GATK→SnpEff、GWAS 三引擎、多位点 QTN·QEI·上位性（3VmrMLM/Fast3VmrMLM）、case-control QTN（FastBiCmrMLM，Linux）、多亲本 QTL（mppQTL）、Meta-GWAS、群体遗传、泛基因组 SV/PAV/Pan-GWAS、eQTL/mQTL QTL 映射、BSA/QTL-seq 扫描与区间提取）；蛋白质组（limma 差异蛋白、火山/热图）；表观基因组（WGBS/DMR、ATAC/ChIP 差异区域）；表型组（BLUP/遗传力、光谱指数、GS 指引）；单细胞与空间组学（Scanpy/Squidpy 流程、RSTA/RICE scGPT 集成指引）；qPCR 引物设计；CRISPR sgRNA 设计（含序列内脱靶统计；全基因组脱靶需外部工具）；qPCR 相对定量（2^-ΔΔCt）与转录组交叉验证；配套分子实验协议参考。**分析即出图：每个分析步骤自动生成 CNS 级出版图表**（低饱和色盲友好配色、Arial/Helvetica 7-9 pt、PDF/TIFF/PNG ≥300 dpi；绘图内置于脚本 + config/nature_palette.json，跑完即得，无需另行调用绘图技能）。**默认自动链**：跑分析 → 自动出图 → 自动产出结果解读总结（无需用户开口）；文献检索/下载、论文写作/润色、统计审查/预审稿/审稿回复、论文转 PPT 等（third_party 内置 22 个 Apache-2.0 nature-skills）为**按需加载**，用户明确要求时才触发（两级路由见 SKILL.md §5）。当用户提到水稻转录组、水稻代谢组、水稻GWAS、多位点GWAS、上位性、QTN×环境、QEI、case-control GWAS、MAGIC/NAM/ROAM、群体结构/群体遗传、泛基因组、eQTL、蛋白质组、表观组/甲基化/ATAC、表型/BLUP、单细胞/scRNA、空间转录组/Stereo-seq、引物设计、CRISPR 靶点、qPCR 定量、多组学联合分析、WGCNA、GSEA、DESeq2、OPLS-DA、MOFA、DIABLO、差异表达、富集分析、CNS 级绘图、发表图/论文配图、画图、写论文、论文润色、英文润色、查文献、文献检索、文献调研、下载论文、精读论文、总结结果、结果解读、审稿回复、论文转PPT、开题报告、TWAS、孟德尔随机化、全基因组脱靶、mGWAS、k-mer GWAS、T2T QC、图泛基因组基因型、深度学习 GS、TF 优先级排序、共识变异、fine-mapping、细胞通讯、空间反卷积、SV/CNV、iHS、Dsuite、代谢物注释、DTU、碱基编辑、先导编辑、Hi-C、scATAC、因果网络、时序 GWAS 等关键词时触发。
-version: 3.14.0
+description: 水稻（Oryza sativa）多组学分析 Skill（全组学平台）。覆盖转录组、代谢组及联合分析（数据质控、DESeq2/edgeR、GO/KEGG/Reactome 富集、GSEA、WGCNA、转录因子与 PPI；OPLS-DA/VIP、代谢通路、ROC/随机森林、代谢网络；MOFA/DIABLO/O2PLS）；基因组学（变异检测 BWA→GATK→SnpEff、GWAS 三引擎、多位点 QTN·QEI·上位性（3VmrMLM/Fast3VmrMLM）、case-control QTN（FastBiCmrMLM，Linux）、多亲本 QTL（mppQTL）、Meta-GWAS、群体遗传、泛基因组 SV/PAV/Pan-GWAS、eQTL/mQTL QTL 映射、BSA/QTL-seq 扫描与区间提取）；蛋白质组（limma 差异蛋白、火山/热图）；表观基因组（WGBS/DMR、ATAC/ChIP 差异区域）；表型组（BLUP/遗传力、光谱指数、GS 指引）；单细胞与空间组学（Scanpy/Squidpy 流程、RSTA/RICE scGPT 集成指引）；qPCR 引物设计；CRISPR sgRNA 设计（含序列内脱靶统计；全基因组脱靶需外部工具）；qPCR 相对定量（2^-ΔΔCt）与转录组交叉验证；配套分子实验协议参考。**分析即出图：每个分析步骤自动生成 CNS 级出版图表**（期刊级色盲友好配色、Arial/Helvetica 7-9 pt、PDF/TIFF/PNG ≥300 dpi；内置 NG/NC/PBJ/PC/NP/JIPB/TPJ/PCE/PP 期刊规格预设、按图型配色与交互选色，见 config/plot_presets.json + scripts/utils/palette_picker.py）。**默认自动链**：跑分析 → 自动出图 → 自动产出结果解读总结（无需用户开口）；文献检索/下载、论文写作/润色、统计审查/预审稿/审稿回复、论文转 PPT 等（third_party 内置 22 个 Apache-2.0 nature-skills）为**按需加载**，用户明确要求时才触发（两级路由见 SKILL.md §5）。当用户提到水稻转录组、水稻代谢组、水稻GWAS、多位点GWAS、上位性、QTN×环境、QEI、case-control GWAS、MAGIC/NAM/ROAM、群体结构/群体遗传、泛基因组、eQTL、蛋白质组、表观组/甲基化/ATAC、表型/BLUP、单细胞/scRNA、空间转录组/Stereo-seq、引物设计、CRISPR 靶点、qPCR 定量、多组学联合分析、WGCNA、GSEA、DESeq2、OPLS-DA、MOFA、DIABLO、差异表达、富集分析、CNS 级绘图、发表图/论文配图、画图、写论文、论文润色、英文润色、查文献、文献检索、文献调研、下载论文、精读论文、总结结果、结果解读、审稿回复、论文转PPT、开题报告、TWAS、孟德尔随机化、全基因组脱靶、mGWAS、k-mer GWAS、T2T QC、图泛基因组基因型、深度学习 GS、TF 优先级排序、共识变异、fine-mapping、细胞通讯、空间反卷积、SV/CNV、iHS、Dsuite、代谢物注释、DTU、碱基编辑、先导编辑、Hi-C、scATAC、因果网络、时序 GWAS 等关键词时触发。
+version: 3.15.0
 license: MIT
 species: Oryza sativa (水稻, Japonica)
 trigger:
@@ -360,15 +360,11 @@ agent 按 §5 路由表加载对应技能执行。
 - **后端策略**：R 分析脚本内使用 ggplot2/ComplexHeatmap；Python 质控/预处理脚本使用
   matplotlib。两端共用 `config/nature_palette.json` 调色板与
   `scripts/utils/plot_theme.R` / `plot_theme.py` 主题，**视觉完全一致**。
-- **配色**：低饱和、色盲友好（NMI pastel 风格）；语义色固定：上调红 `#CE6A6B`、
-  下调蓝 `#5B84AE`、不显著灰 `#C9C4BE`、高亮琥珀 `#E8A33D`；各面板配色统一。
-- **配色速查（离散分组）**：需投稿级分组色时查 `third_party/colors/@palettes.csv`
-  （229 套顶刊风格，MIT 组件，溯源见 `third_party/colors/NOTICE.md`）、
-  `third_party/ltc/@palettes.csv`（32 套自然风，MIT）、
-  `third_party/ggpubfigs/@palettes.csv`（15 套色盲友好，MIT）与方法笔记
-  `docs/references/plot_color_palettes.md`（NPG/Lancet/NEJM/JAMA/JCO/AAAS 等
-  hex 直取 + 选色六原则 + ggplot2 取用代码）；交互挑选本地运行
-  `shiny::runApp("third_party/colors")`。
+- **期刊规格**：`NG`/`NC`（89/183 mm，5–7 pt，panel a/b/c）、`PBJ`/`NP`/`JIPB`/`TPJ`/`PCE`（80/169 mm，8 pt，panel A/B/C）、`PC`/`PP`（88/180 mm，8 pt）。
+- **配色**：默认 NPG/Okabe-Ito 期刊级色板，色盲友好；按图型自动选色（volcano/manhattan/heatmap/PCA/box/bar/line/spatial）。
+  可用 `python scripts/utils/palette_picker.py --plot-type volcano --interactive` 弹窗逐色选择，写入 `config/user_palette.json`，R/Python 自动读取。
+  语义色：上调红、下调蓝、不显著灰、高亮橙；各面板统一。
+- **配色速查（内置）**：`config/plot_presets.json` 提供 NPG、Okabe-Ito、Science、Cell、Lancet、JAMA、earthy、grayscale 八套色板，以及 volcano/manhattan/heatmap/PCA/UMAP/box/bar/line/scatter/spatial 图型配色；`scripts/utils/palette_picker.py` 可预览、弹窗选色或从用户提供的参考图提取配色。完整版另含 `third_party/colors`、`third_party/ltc`、`third_party/ggpubfigs` 与方法笔记 `docs/references/plot_color_palettes.md`。
 - **配色速查（连续色图）**：热图 / 火山图 / 密度图 / 轨迹图等连续标量配色查
   `third_party/colormaps/@colormaps.csv`（133 张：CMasher 53 张 BSD-3-Clause +
   colorcet 80 张 CC BY 4.0，数据类型 sequential / diverging / cyclic / rainbow），

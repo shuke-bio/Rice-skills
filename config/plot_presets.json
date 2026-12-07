@@ -1,0 +1,349 @@
+{
+  "version": "1.0.0",
+  "description": "Journal style and plot-type palettes shared by R and Python. Hex colours are defined in this repository; no third-party palette file is copied.",
+  "default_style": "NG",
+  "default_palette": "npg",
+  "styles": {
+    "NG": {
+      "journal": "Nature Genetics",
+      "publisher": "Nature Portfolio",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 7,
+      "title_size_pt": 7,
+      "tick_size_pt": 6,
+      "legend_size_pt": 6,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 89,
+      "double_column_mm": 183,
+      "max_height_mm": 170,
+      "panel_case": "lower",
+      "dpi_raster": 300
+    },
+    "NC": {
+      "journal": "Nature Communications",
+      "publisher": "Nature Portfolio",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 7,
+      "title_size_pt": 7,
+      "tick_size_pt": 6,
+      "legend_size_pt": 6,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 89,
+      "double_column_mm": 183,
+      "max_height_mm": 170,
+      "panel_case": "lower",
+      "dpi_raster": 300
+    },
+    "PBJ": {
+      "journal": "Plant Biotechnology Journal",
+      "publisher": "Wiley",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 8,
+      "title_size_pt": 8,
+      "tick_size_pt": 7,
+      "legend_size_pt": 7,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 80,
+      "double_column_mm": 169,
+      "max_height_mm": 230,
+      "panel_case": "upper",
+      "dpi_raster": 300
+    },
+    "PC": {
+      "journal": "The Plant Cell",
+      "publisher": "ASPB",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 8,
+      "title_size_pt": 9,
+      "tick_size_pt": 7,
+      "legend_size_pt": 7,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 88,
+      "double_column_mm": 180,
+      "max_height_mm": 230,
+      "panel_case": "upper",
+      "dpi_raster": 300
+    },
+    "NP": {
+      "journal": "New Phytologist",
+      "publisher": "Wiley",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 8,
+      "title_size_pt": 8,
+      "tick_size_pt": 7,
+      "legend_size_pt": 7,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 80,
+      "double_column_mm": 169,
+      "max_height_mm": 230,
+      "panel_case": "upper",
+      "dpi_raster": 300
+    },
+    "JIPB": {
+      "journal": "Journal of Integrative Plant Biology",
+      "publisher": "Wiley",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 8,
+      "title_size_pt": 8,
+      "tick_size_pt": 7,
+      "legend_size_pt": 7,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 80,
+      "double_column_mm": 169,
+      "max_height_mm": 230,
+      "panel_case": "upper",
+      "dpi_raster": 300
+    },
+    "TPJ": {
+      "journal": "The Plant Journal",
+      "publisher": "Wiley",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 8,
+      "title_size_pt": 8,
+      "tick_size_pt": 7,
+      "legend_size_pt": 7,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 80,
+      "double_column_mm": 169,
+      "max_height_mm": 230,
+      "panel_case": "upper",
+      "dpi_raster": 300
+    },
+    "PCE": {
+      "journal": "Plant, Cell & Environment",
+      "publisher": "Wiley",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 8,
+      "title_size_pt": 8,
+      "tick_size_pt": 7,
+      "legend_size_pt": 7,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 80,
+      "double_column_mm": 169,
+      "max_height_mm": 230,
+      "panel_case": "upper",
+      "dpi_raster": 300
+    },
+    "PP": {
+      "journal": "Plant Physiology",
+      "publisher": "ASPB",
+      "font_family": "Arial",
+      "fallback_family": "Helvetica",
+      "base_size_pt": 8,
+      "title_size_pt": 9,
+      "tick_size_pt": 7,
+      "legend_size_pt": 7,
+      "line_width_pt": 0.5,
+      "axis_line_width_pt": 0.5,
+      "grid": false,
+      "single_column_mm": 88,
+      "double_column_mm": 180,
+      "max_height_mm": 230,
+      "panel_case": "upper",
+      "dpi_raster": 300
+    }
+  },
+  "palettes": {
+    "npg": [
+      "#E64B35",
+      "#4DBBD5",
+      "#00A087",
+      "#3C5488",
+      "#F39B7F",
+      "#8491B4",
+      "#91D1C2",
+      "#DC0000",
+      "#7E6148",
+      "#B09C85"
+    ],
+    "okabe_ito": [
+      "#0072B2",
+      "#D55E00",
+      "#009E73",
+      "#CC79A7",
+      "#E69F00",
+      "#56B4E9",
+      "#8C564B",
+      "#7F7F7F"
+    ],
+    "science": [
+      "#3B4992",
+      "#EE0000",
+      "#008B45",
+      "#631879",
+      "#008280",
+      "#BB0021",
+      "#5F559B",
+      "#A20056",
+      "#808180",
+      "#1B1919"
+    ],
+    "cell": [
+      "#4E79A7",
+      "#F28E2B",
+      "#E15759",
+      "#76B7B2",
+      "#59A14F",
+      "#EDC948",
+      "#B07AA1",
+      "#FF9DA7",
+      "#9C755F",
+      "#BAB0AC"
+    ],
+    "lancet": [
+      "#00468B",
+      "#ED0000",
+      "#42B540",
+      "#0099B4",
+      "#925E9F",
+      "#FDAF91",
+      "#AD002A",
+      "#ADB6B6",
+      "#1B1919"
+    ],
+    "jama": [
+      "#374E55",
+      "#DF8F44",
+      "#00A1D5",
+      "#B24745",
+      "#79AF97",
+      "#6A6599",
+      "#80796B"
+    ],
+    "earthy": [
+      "#5B7C4A",
+      "#C98B3A",
+      "#A64B3C",
+      "#4F6D7A",
+      "#8FAF8B",
+      "#D9B26F",
+      "#8C6A5D",
+      "#7F8C8D"
+    ],
+    "grayscale": [
+      "#1A1A1A",
+      "#4D4D4D",
+      "#737373",
+      "#999999",
+      "#BFBFBF",
+      "#D9D9D9",
+      "#F0F0F0"
+    ]
+  },
+  "plot_types": {
+    "volcano": {
+      "palette": "volcano",
+      "colors": [
+        "#3B6EA8",
+        "#BDBDBD",
+        "#C0392B"
+      ],
+      "semantic": {
+        "down": "#3B6EA8",
+        "not_significant": "#BDBDBD",
+        "up": "#C0392B"
+      }
+    },
+    "manhattan": {
+      "palette": "manhattan",
+      "colors": [
+        "#2C5985",
+        "#8FB3D9",
+        "#D95F02"
+      ],
+      "semantic": {
+        "highlight": "#D95F02"
+      }
+    },
+    "heatmap": {
+      "palette": "heatmap",
+      "diverging": [
+        "#2166AC",
+        "#67A9CF",
+        "#F7F7F7",
+        "#EF8A62",
+        "#B2182B"
+      ],
+      "sequential": [
+        "#F7FBFF",
+        "#C6DBEF",
+        "#6BAED6",
+        "#2171B5",
+        "#08306B"
+      ]
+    },
+    "enrichment": {
+      "palette": "enrichment",
+      "diverging": [
+        "#B2182B",
+        "#EF8A62",
+        "#F7F7F7",
+        "#67A9CF",
+        "#2166AC"
+      ]
+    },
+    "pca": {
+      "palette": "npg"
+    },
+    "umap": {
+      "palette": "okabe_ito"
+    },
+    "box": {
+      "palette": "npg"
+    },
+    "bar": {
+      "palette": "npg"
+    },
+    "line": {
+      "palette": "npg"
+    },
+    "scatter": {
+      "palette": "npg"
+    },
+    "spatial": {
+      "palette": "viridis",
+      "sequential": [
+        "#440154",
+        "#3B528B",
+        "#21918C",
+        "#5EC962",
+        "#FDE725"
+      ]
+    },
+    "default": {
+      "palette": "npg"
+    }
+  },
+  "style_aliases": {
+    "nature": "NG",
+    "science": "NC",
+    "cell": "PC",
+    "plant": "PBJ",
+    "presentation": "NG",
+    "minimal": "NG"
+  }
+}

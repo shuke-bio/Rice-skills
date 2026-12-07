@@ -63,10 +63,19 @@ from pathlib import Path
 import numpy as np
 from scipy.stats import hypergeom
 
+_UTILS = Path(__file__).resolve().parents[1] / "utils"
+if str(_UTILS) not in sys.path:
+    sys.path.insert(0, str(_UTILS))
+
 try:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
+    try:
+        from plot_theme import setup_nature_style
+        setup_nature_style(plot_type="bar")
+    except Exception:
+        pass
     HAS_MPL = True
 except Exception:  # pragma: no cover
     HAS_MPL = False

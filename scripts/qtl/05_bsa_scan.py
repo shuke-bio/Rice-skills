@@ -63,12 +63,21 @@ from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 
+_UTILS = Path(__file__).resolve().parents[1] / "utils"
+if str(_UTILS) not in sys.path:
+    sys.path.insert(0, str(_UTILS))
+
 import numpy as np
 
 try:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
+    try:
+        from plot_theme import setup_nature_style
+        setup_nature_style(plot_type="line")
+    except Exception:
+        pass
     HAS_MPL = True
 except Exception:  # pragma: no cover
     HAS_MPL = False

@@ -3,49 +3,49 @@
   "version": "1.0.0",
   "description": "Low-saturation, colorblind-friendly palette shared by the R (ggplot2/ComplexHeatmap) and Python (matplotlib) backends. Inspired by Nature-series illustration guidelines; implemented from scratch (no third-party source copied).",
   "semantic": {
-    "up": "#CE6A6B",
-    "down": "#5B84AE",
-    "not_significant": "#C9C4BE",
-    "highlight": "#E8A33D",
-    "reference_line": "#8A8578"
+    "up": "#C0392B",
+    "down": "#3B6EA8",
+    "not_significant": "#BDBDBD",
+    "highlight": "#D95F02",
+    "reference_line": "#7F7F7F"
   },
   "series12": [
-    "#5B84AE",
-    "#CE6A6B",
-    "#8FBF9F",
-    "#D8A657",
-    "#9B8FBF",
-    "#7FB5B5",
-    "#D9B8A6",
-    "#A8BF6A",
-    "#B58A5B",
-    "#8A6A8F",
-    "#6A8FBF",
-    "#C7A96B"
+    "#E64B35",
+    "#4DBBD5",
+    "#00A087",
+    "#3C5488",
+    "#F39B7F",
+    "#8491B4",
+    "#91D1C2",
+    "#DC0000",
+    "#7E6148",
+    "#B09C85",
+    "#6A3D9A",
+    "#B15928"
   ],
   "groups5": [
-    "#5B84AE",
-    "#CE6A6B",
-    "#8FBF9F",
-    "#D8A657",
-    "#9B8FBF"
+    "#E64B35",
+    "#4DBBD5",
+    "#00A087",
+    "#3C5488",
+    "#F39B7F"
   ],
   "diverging7": [
-    "#2F5D7C",
-    "#6E93AC",
-    "#BCC9D4",
-    "#F5F2EC",
-    "#DFB9B4",
-    "#C2726A",
-    "#96382F"
+    "#2166AC",
+    "#67A9CF",
+    "#D1E5F0",
+    "#F7F7F7",
+    "#FDDBC7",
+    "#EF8A62",
+    "#B2182B"
   ],
   "sequential6": [
-    "#EDF2F6",
-    "#C9D8E4",
-    "#9DBACE",
-    "#6E9AB4",
-    "#3F7296",
-    "#1F4E6E"
+    "#F7FBFF",
+    "#C6DBEF",
+    "#9ECAE1",
+    "#6BAED6",
+    "#2171B5",
+    "#08306B"
   ],
   "typography": {
     "font_family": "Arial",

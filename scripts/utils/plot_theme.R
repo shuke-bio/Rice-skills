@@ -27,6 +27,7 @@
 ###############################################################################
 
 RICE_SEED <- 42L
+`%||%` <- function(x, y) if (is.null(x)) y else x
 
 # ---------------------------------------------------------------------------
 # Palette location and loading
@@ -77,10 +78,103 @@ rice_palette <- local({
   function(palette_file = NULL) {
     if (is.null(palette_file) && !is.null(cache)) return(cache)
     pal <- jsonlite::fromJSON(rice_find_palette(palette_file), simplifyVector = TRUE)
+    # Optional user override written by scripts/utils/palette_picker.py
+    up <- rice_user_palette()
+    if (!is.null(up)) {
+      if (!is.null(up$colors)) pal$series12 <- as.character(unlist(up$colors))
+      if (!is.null(up$semantic)) {
+        for (nm in names(up$semantic)) pal$semantic[[nm]] <- as.character(up$semantic[[nm]])
+      }
+    }
     if (is.null(palette_file)) cache <<- pal
     pal
   }
 })
+
+#' Locate config/plot_presets.json.
+rice_find_presets <- function(path = NULL) {
+  if (!is.null(path) && nzchar(path)) {
+    if (!file.exists(path)) stop("Preset file not found: ", path, call. = FALSE)
+    return(normalizePath(path, mustWork = TRUE))
+  }
+  env <- Sys.getenv("RICE_PLOT_PRESETS", unset = "")
+  if (nzchar(env) && file.exists(env)) return(normalizePath(env, mustWork = TRUE))
+  d <- getwd()
+  for (i in 0:4) {
+    candidate <- file.path(d, "config", "plot_presets.json")
+    if (file.exists(candidate)) return(normalizePath(candidate, mustWork = TRUE))
+    parent <- dirname(d)
+    if (identical(parent, d)) break
+    d <- parent
+  }
+  stop("Could not locate config/plot_presets.json.", call. = FALSE)
+}
+
+#' Load journal/plot-type presets (cached).
+rice_presets <- local({
+  cache <- NULL
+  function(path = NULL) {
+    if (is.null(path) && !is.null(cache)) return(cache)
+    p <- jsonlite::fromJSON(rice_find_presets(path), simplifyVector = FALSE)
+    if (is.null(path)) cache <<- p
+    p
+  }
+})
+
+#' Return a named journal style.
+rice_style <- function(style = NULL) {
+  p <- rice_presets()
+  up <- rice_user_palette()
+  if (is.null(style) && !is.null(up$style)) style <- up$style
+  key <- if (is.null(style)) p$default_style else style
+  key <- if (!is.null(p$style_aliases[[key]])) p$style_aliases[[key]] else key
+  if (is.null(p$styles[[key]])) {
+    stop("Unknown style '", key, "'. Available: ",
+         paste(names(p$styles), collapse = ", "), call. = FALSE)
+  }
+  p$styles[[key]]
+}
+
+#' Return categorical colours for a plot type or named preset.
+rice_plot_colors <- function(plot_type = NULL, preset = NULL, n = NULL) {
+  p <- rice_presets()
+  up <- rice_user_palette()
+  if (is.null(preset) && !is.null(up$colors)) {
+    cols <- as.character(unlist(up$colors))
+    return(if (is.null(n)) cols else utils::head(cols, max(1, n)))
+  }
+  pt <- if (is.null(plot_type)) Sys.getenv("RICE_PLOT_TYPE", unset = "default") else plot_type
+  spec <- p$plot_types[[pt]]
+  if (is.null(spec)) spec <- p$plot_types[["default"]]
+  key <- if (!is.null(preset)) preset else spec$palette
+  if (is.null(key)) key <- p$default_palette
+  cols <- NULL
+  if (key %in% c("volcano", "manhattan", "enrichment")) cols <- spec$colors
+  if (key %in% c("heatmap", "spatial")) cols <- spec$sequential
+  if (is.null(cols)) cols <- p$palettes[[key]]
+  if (is.null(cols)) cols <- rice_palette()$series12
+  cols <- as.character(unlist(cols))
+  if (is.null(n)) cols else utils::head(cols, max(1, n))
+}
+
+#' Load optional config/user_palette.json.
+rice_user_palette <- function() {
+  env <- Sys.getenv("RICE_USER_PALETTE", unset = "")
+  if (nzchar(env) && file.exists(env)) {
+    return(tryCatch(jsonlite::fromJSON(env, simplifyVector = FALSE), error = function(e) NULL))
+  }
+  d <- getwd()
+  for (i in 0:4) {
+    candidate <- file.path(d, "config", "user_palette.json")
+    if (file.exists(candidate)) {
+      return(tryCatch(jsonlite::fromJSON(candidate, simplifyVector = FALSE), error = function(e) NULL))
+    }
+    parent <- dirname(d)
+    if (identical(parent, d)) break
+    d <- parent
+  }
+  NULL
+}
 
 # ---------------------------------------------------------------------------
 # Font handling
@@ -112,37 +206,43 @@ rice_palette <- local({
 #' @param base_size Base font size in points (default from palette: 8).
 #' @param ... Additional arguments passed to ggplot2::theme().
 #' @return A ggplot2 theme object.
-theme_nature <- function(base_size = NULL, ...) {
+theme_nature <- function(base_size = NULL, style = NULL, grid = NULL, ...) {
   pal <- rice_palette()
-  bs <- if (is.null(base_size)) pal$typography$base_size_pt else base_size
+  sty <- rice_style(style)
+  bs <- if (is.null(base_size)) sty$base_size_pt else base_size
   fam <- .rice_resolve_family(pal)
+  use_grid <- if (is.null(grid)) isTRUE(sty$grid) else isTRUE(grid)
   # Note: theme elements are merged with '+' (no need for ggplot2's %+replace%
   # infix, which would require the package to be attached).
   th <- ggplot2::theme_classic(base_size = bs, base_family = fam) +
     ggplot2::theme(
-    axis.line = ggplot2::element_line(linewidth = pal$typography$axis_line_width_pt,
-                                      colour = "grey30"),
-    axis.ticks = ggplot2::element_line(linewidth = pal$typography$line_width_pt,
-                                       colour = "grey30"),
-    axis.ticks.length = ggplot2::unit(1.5, "pt"),
-    plot.title = ggplot2::element_text(size = pal$typography$title_size_pt, face = "bold",
+    axis.line = ggplot2::element_line(linewidth = sty$axis_line_width_pt,
+                                      colour = "grey25"),
+    axis.ticks = ggplot2::element_line(linewidth = sty$line_width_pt,
+                                       colour = "grey25"),
+    axis.ticks.length = ggplot2::unit(1.8, "pt"),
+    plot.title = ggplot2::element_text(size = sty$title_size_pt, face = "bold",
                                        hjust = 0, margin = ggplot2::margin(b = 4)),
-    plot.subtitle = ggplot2::element_text(size = bs, hjust = 0, colour = "grey40",
+    plot.subtitle = ggplot2::element_text(size = bs, hjust = 0, colour = "grey35",
                                           margin = ggplot2::margin(b = 6)),
-    axis.title = ggplot2::element_text(size = bs, colour = "grey20"),
-    axis.text = ggplot2::element_text(size = pal$typography$tick_size_pt, colour = "grey20"),
+    axis.title = ggplot2::element_text(size = bs, colour = "grey15"),
+    axis.text = ggplot2::element_text(size = sty$tick_size_pt, colour = "grey20"),
     axis.text.x = ggplot2::element_text(margin = ggplot2::margin(t = 1.5)),
     axis.text.y = ggplot2::element_text(margin = ggplot2::margin(r = 1.5)),
-    legend.text = ggplot2::element_text(size = pal$typography$legend_size_pt),
-    legend.title = ggplot2::element_text(size = pal$typography$legend_size_pt),
+    legend.text = ggplot2::element_text(size = sty$legend_size_pt),
+    legend.title = ggplot2::element_text(size = sty$legend_size_pt),
     legend.key.size = ggplot2::unit(4, "mm"),
     legend.key.spacing = ggplot2::unit(0.8, "mm"),
     legend.spacing = ggplot2::unit(0.8, "mm"),
-    panel.grid.major = ggplot2::element_line(linewidth = 0.25, colour = "grey90"),
+    panel.grid.major = if (use_grid) {
+      ggplot2::element_line(linewidth = 0.25, colour = "grey90")
+    } else {
+      ggplot2::element_blank()
+    },
     panel.grid.minor = ggplot2::element_blank(),
     panel.spacing = ggplot2::unit(2, "mm"),
     strip.text = ggplot2::element_text(size = bs, face = "bold", colour = "grey20"),
-    strip.background = ggplot2::element_rect(fill = "grey95", colour = NA),
+    strip.background = ggplot2::element_rect(fill = "grey96", colour = NA),
     plot.margin = ggplot2::margin(3, 4, 3, 1, "mm"),
     ...
   )
@@ -150,13 +250,15 @@ theme_nature <- function(base_size = NULL, ...) {
 }
 
 #' Discrete colour scale using the 12-colour categorical series.
-scale_colour_nature <- function(..., aesthetics = "colour") {
-  ggplot2::scale_colour_manual(values = rice_palette()$series12, aesthetics = aesthetics, ...)
+scale_colour_nature <- function(..., plot_type = NULL, preset = NULL, aesthetics = "colour") {
+  ggplot2::scale_colour_manual(values = rice_plot_colors(plot_type = plot_type, preset = preset),
+                               aesthetics = aesthetics, ...)
 }
 
-#' Discrete fill scale using the 12-colour categorical series.
-scale_fill_nature <- function(..., aesthetics = "fill") {
-  ggplot2::scale_fill_manual(values = rice_palette()$series12, aesthetics = aesthetics, ...)
+#' Discrete fill scale using the categorical series.
+scale_fill_nature <- function(..., plot_type = NULL, preset = NULL, aesthetics = "fill") {
+  ggplot2::scale_fill_manual(values = rice_plot_colors(plot_type = plot_type, preset = preset),
+                             aesthetics = aesthetics, ...)
 }
 
 #' Discrete colour scale using the 5-colour group series (sample groups).
@@ -204,10 +306,11 @@ mm_to_inch <- function(mm) mm / 25.4
 #' @param ... Extra arguments passed to the graphics device.
 #' @return Character vector of saved file paths (invisible).
 save_nature_figure <- function(plot, file_stem, width_mm = NULL, height_mm = NULL,
-                               formats = NULL, ...) {
+                               formats = NULL, style = NULL, ...) {
   pal <- rice_palette()
-  w_mm <- if (is.null(width_mm)) pal$figure$single_column_mm else width_mm
-  h_mm <- if (is.null(height_mm)) pal$figure$single_column_mm else height_mm
+  sty <- rice_style(style)
+  w_mm <- if (is.null(width_mm)) (sty$single_column_mm %||% pal$figure$single_column_mm) else width_mm
+  h_mm <- if (is.null(height_mm)) min(w_mm * 0.75, sty$max_height_mm %||% (w_mm * 0.75)) else height_mm
   fmts <- if (is.null(formats)) pal$figure$formats else formats
   dpi <- pal$figure$dpi_raster
   stem <- normalizePath(file_stem, mustWork = FALSE)
@@ -366,4 +469,21 @@ write_run_info_r <- function(outdir, script_name, params = list(),
   out <- file.path(outdir, "run_info.txt")
   writeLines(lines, out)
   invisible(out)
+}
+
+# ---------------------------------------------------------------------------
+# Make the journal theme the default for scripts that source this file
+# ---------------------------------------------------------------------------
+# Many analysis scripts source plot_theme.R for helper functions but do not
+# explicitly add `+ theme_nature()`. Setting the ggplot2 default here removes
+# that silent fallback to the grey ggplot2 theme. Scripts can still override
+# any element with `+ ggplot2::theme(...)`.
+if (requireNamespace("ggplot2", quietly = TRUE)) {
+  try(ggplot2::theme_set(theme_nature()), silent = TRUE)
+  # Default discrete scales: use the selected journal/plot-type palette
+  # instead of ggplot2's built-in hue wheel.
+  try(options(
+    ggplot2.discrete.colour = rice_plot_colors(),
+    ggplot2.discrete.fill = rice_plot_colors()
+  ), silent = TRUE)
 }

@@ -7,10 +7,10 @@ abstract: >-
   proteomics, epigenomics, phenomics, single-cell and spatial omics, gene-family
   evolution, and CRISPR/primer design, with causal inference (TWAS/MR/fine-mapping),
   single-cell/spatial analysis and base/prime editing design. 18 analysis modules,
-  136 R/Python scripts plus 26 shell wrappers, with built-in demo self-tests,
+  137 R/Python scripts plus 26 shell wrappers, with built-in demo self-tests,
   publication-grade figures, and 541 curated third-party agent skills.
-version: 3.14.0
-date-released: "2026-11-13"
+version: 3.15.0
+date-released: "2026-12-07"
 type: software
 license: MIT
 doi: 10.5281/zenodo.23586529

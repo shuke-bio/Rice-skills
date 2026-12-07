@@ -20,10 +20,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Wiki](https://img.shields.io/badge/wiki-Rice--skills-blue)](https://github.com/shuke-bio/Rice-skills/wiki)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23586529.svg)](https://doi.org/10.5281/zenodo.23586529)
-[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.14.0.zip)
-![Version](https://img.shields.io/badge/version-3.14.0-brightgreen)
+[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.15.0.zip)
+![Version](https://img.shields.io/badge/version-3.15.0-brightgreen)
 ![Modules](https://img.shields.io/badge/modules-18-purple)
-![Scripts](https://img.shields.io/badge/scripts-136-teal)
+![Scripts](https://img.shields.io/badge/scripts-137-teal)
 ![Skills](https://img.shields.io/badge/curated%20skills-541-orange)
 ![R >= 4.3](https://img.shields.io/badge/R-%3E%3D4.3-276DC3)
 ![Python >= 3.10](https://img.shields.io/badge/Python-%3E%3D3.10-3776AB)
@@ -39,7 +39,7 @@
 > **适用对象：任何从事水稻组学分析的研究者与团队。** 通用工具链——数据格式通用、参数全部可配、
 > 不绑定任何实验室、平台或测序公司；仓库内所有示例数据均为**程序生成的演示数据**（性状名为占位符，可任意替换为你自己的数据）。
 >
-> 一个可打包上传 GitHub / OpenAI Skills 的完整科研软件包：**136 个 R/Python 脚本 + 26 个 shell 封装**
+> 一个可打包上传 GitHub / OpenAI Skills 的完整科研软件包：**137 个 R/Python 脚本 + 26 个 shell 封装**
 > （分析 + 工具；v3.2 新增 Bayesian 共定位/2D-GWAS/GRN 推断/miRNA 靶点/motif-TF 匹配/
 > R/Python 双后端统一绘图规范，固定随机种子，全程可复现；每个模块配示例数据生成器与独立文档。
 
@@ -177,6 +177,7 @@ with CNS-grade figures. See `docs/` for full documentation (Chinese).
 - **v3.12.0 新增**：FUSION 权重训练、CIM、PHG、ArchR/Signac 计划、编辑效率启发式排序、MTAG 计划；MR 支持 `--presso`
 - **v3.13.0 新增**：官方 KMERIA 封装、RSTA 标记注释/RICE scGPT 计划、野生-栽培稻 PAV/CNV、GraTools 图统计、低密度 GS 填充基线；见 `docs/references/literature_2026_update.md`
 - **v3.14.0 新增**：GenoBridge 预测力门控 GWAS、panvaR fine-mapping、CellART 空间分割/注释、RankMap 参考映射
+- **v3.15.0 新增**：NG/NC/PBJ/PC/NP/JIPB/TPJ/PCE/PP 期刊规格预设、按图型配色、交互选色与用户配色覆盖；见 `docs/plotting_style_guide.md`
 - **P2 另含** 泛基因组图可视化（`pangenome/09_graph_visualize.sh`，odgi）
 - **模块 8 · 群体遗传（v2.0）**：PCA 群体结构与 VanRaden 亲缘矩阵 → LD 衰减（半衰减距离）→
   Hudson Fst + 核苷酸多样性 π → ADMIXTURE 祖源与 CV 选 K → IBS 系统发育树（NJ/UPGMA）

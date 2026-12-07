@@ -385,3 +385,20 @@ CellART：Xenium 细胞分割 + 类型注释；GPU + `pip install cellart`。
 
 ### `single_cell/06_rankmap.R`
 RankMap：top-k 秩特征 + 弹性网参考映射（Bioconductor；GPL-3.0）。
+
+## v3.15.0 新增：期刊绘图与选色
+
+### `config/plot_presets.json`
+Nature / Science / Cell / Plant / minimal / presentation 风格；NPG、Okabe-Ito、Science、Cell、Lancet、JAMA、earthy、grayscale 色板；volcano / manhattan / heatmap / PCA / UMAP / box / bar / line / scatter / spatial 图型配色。
+
+### `scripts/utils/palette_picker.py`
+```bash
+python scripts/utils/palette_picker.py --list
+python scripts/utils/palette_picker.py --plot-type volcano --html config/palette_preview.html
+python scripts/utils/palette_picker.py --plot-type heatmap --interactive
+python scripts/utils/palette_picker.py --from-image ref.png --n 6
+```
+写入 `config/user_palette.json`；R/Python 主题自动读取。
+
+### `docs/plotting_style_guide.md`
+完整工作流、期刊/图型预设、版权边界与投稿检查清单。

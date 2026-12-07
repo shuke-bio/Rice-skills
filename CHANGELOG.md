@@ -5,6 +5,21 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [3.15.0] — 2026-12-07
+
+### Added
+- `config/plot_presets.json`: NG/NC/PBJ/PC/NP/JIPB/TPJ/PCE/PP journal specs,
+  NPG/Okabe-Ito/Science/Cell/Lancet/JAMA/earthy/grayscale palettes, plot-type defaults.
+- `scripts/utils/palette_picker.py`: HTML preview, Tkinter popup colour chooser,
+  reference-image palette extraction, and `config/user_palette.json` override.
+- R `plot_theme.R`: journal theme is now the default for sourced scripts; default
+  discrete scales use the selected palette; style/plot-type/user override support.
+- Python `plot_theme.py`: style/plot-type/preset arguments; user palette override;
+  improved rcParams.
+- `docs/plotting_style_guide.md`: workflow, presets, copyright boundary, checklist.
+- Three Python plotting scripts now call `setup_nature_style()`.
+- R/Python scripts 136 -> 137; version 3.15.0.
+
 ## [3.14.0] — 2026-11-13
 
 ### Added

@@ -73,12 +73,21 @@ from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 
+_UTILS = Path(__file__).resolve().parents[1] / "utils"
+if str(_UTILS) not in sys.path:
+    sys.path.insert(0, str(_UTILS))
+
 import numpy as np
 
 try:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
+    try:
+        from plot_theme import setup_nature_style
+        setup_nature_style(plot_type="bar")
+    except Exception:
+        pass
     HAS_MPL = True
 except Exception:  # pragma: no cover
     HAS_MPL = False
@@ -87,18 +96,12 @@ BAD = {"", "na", "nan", "undetermined", "none", "-"}
 
 
 def load_palette() -> list[str]:
-    """Shared Nature-style palette (fallback to a sensible default)."""
-    default = ["#4C72B0", "#DD8452", "#55A868", "#C44E52", "#8172B3", "#937860"]
-    for cand in (Path("config/nature_palette.json"),):
-        if cand.exists():
-            try:
-                data = json.loads(cand.read_text(encoding="utf-8"))
-                cols = data.get("colors") or data.get("palette") or []
-                if cols and isinstance(cols[0], str):
-                    return cols
-            except Exception:
-                pass
-    return default
+    """Shared journal palette (user override > plot presets > fallback)."""
+    try:
+        from plot_theme import nature_palette
+        return nature_palette(plot_type="bar")
+    except Exception:
+        return ["#E64B35", "#4DBBD5", "#00A087", "#3C5488", "#F39B7F", "#8491B4"]
 
 
 def read_ct(path: Path):
