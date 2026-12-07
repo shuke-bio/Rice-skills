@@ -35,6 +35,30 @@ bash install/bootstrap.sh
 | 网络 | 需访问 GitHub / conda-forge / CRAN / Bioconductor |
 | 自定义 | `--prefix` / `-Prefix` 指定目录；`--url` / `-InstallerUrl` 指定镜像 |
 
+### 已有 R/Python，不想再装 Miniforge
+
+先检查：
+
+```bash
+bash install/bootstrap.sh --check
+# Windows: powershell -ExecutionPolicy Bypass -File install/bootstrap.ps1 -Check
+```
+
+如果已有 **R ≥ 4.3 + Python ≥ 3.10**，可走现有环境：
+
+```bash
+bash install/bootstrap.sh --use-system
+# Windows: powershell -ExecutionPolicy Bypass -File install/bootstrap.ps1 -UseSystem
+```
+
+这条路径会：
+
+- 创建仓库内 `.rice-venv`（不污染系统 Python），安装 `requirements.txt`；
+- 用 `install/install_r_deps.R` 给现有 R 补核心 CRAN/Bioconductor 包；
+- 不下载 Miniforge，不改系统 PATH。
+
+默认路径仍是“有 conda 就用 conda；没有 conda 就装私有 Miniforge”，这样不会误改系统 R/Python。只有显式 `--use-system` 才会使用现有运行时。
+
 安装完成后按脚本输出的命令激活：
 
 ```bash

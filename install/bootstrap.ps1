@@ -12,6 +12,7 @@
 param(
     [switch]$Check,
     [switch]$Yes,
+    [switch]$UseSystem,
     [string]$Prefix = "$env:USERPROFILE\.rice-skills-runtime",
     [string]$EnvName = "rice-skills",
     [string]$InstallerUrl = ""
@@ -38,10 +39,47 @@ Write-Host "  prefix: $Prefix"
 Write-Host "  env:    $EnvName"
 if ($conda) { Write-Host "  conda:  $conda" } else { Write-Host "  conda:  not found" }
 
+function Find-Rscript {
+    $cmd = Get-Command Rscript -ErrorAction SilentlyContinue
+    if ($cmd) { return $cmd.Source }
+    $found = Get-ChildItem "C://Program Files//R//R-*//bin//Rscript.exe" -ErrorAction SilentlyContinue | Sort-Object FullName -Descending | Select-Object -First 1
+    if ($found) { return $found.FullName }
+    return $null
+}
+
+if ($UseSystem) {
+    $rscript = Find-Rscript
+    $python = (Get-Command python -ErrorAction SilentlyContinue).Source
+    if (-not $rscript -or -not $python) {
+        throw "UseSystem requested, but Rscript/Python was not found. Install R >= 4.3 and Python >= 3.10, or omit -UseSystem."
+    }
+    Write-Host "Using existing R: $rscript"
+    Write-Host "Using existing Python: $python"
+    if (-not $Yes) {
+        $reply = Read-Host "Install missing Python/R packages into the existing runtime? [y/N]"
+        if ($reply -notmatch '^(y|yes)$') { Write-Host "Cancelled."; exit 0 }
+    }
+    $venv = Join-Path $Root ".rice-venv"
+    & $python -m venv $venv
+    if ($LASTEXITCODE -ne 0) { throw "python -m venv failed" }
+    $vpy = Join-Path $venv "Scripts\python.exe"
+    & $vpy -m pip install --upgrade pip
+    & $vpy -m pip install -r (Join-Path $Root "requirements.txt")
+    if ($LASTEXITCODE -ne 0) { throw "pip install failed" }
+    & $rscript (Join-Path $Root "install\install_r_deps.R") --install
+    if ($LASTEXITCODE -ne 0) { throw "R package installation failed" }
+    & $vpy -c "import sys; print('Python', sys.version.split()[0])"
+    & $rscript -e "cat('R', getRversion(), '\n')"
+    New-Item -ItemType Directory -Force -Path $reportDir | Out-Null
+    [ordered]@{ mode="system"; rscript=$rscript; python=$python; created=(Get-Date).ToString("o") } | ConvertTo-Json | Set-Content -Encoding UTF8 (Join-Path $reportDir "bootstrap_report.json")
+    Write-Host "Done. Python venv: $venv"
+    exit 0
+}
+
 if ($Check) {
-    $r = Get-Command Rscript -ErrorAction SilentlyContinue
+    $r = Find-Rscript
     $p = Get-Command python -ErrorAction SilentlyContinue
-    if ($r) { Write-Host "  Rscript: $($r.Source)" } else { Write-Host "  Rscript: not found" }
+    if ($r) { Write-Host "  Rscript: $r" } else { Write-Host "  Rscript: not found" }
     if ($p) { Write-Host "  python:  $($p.Source)" } else { Write-Host "  python:  not found" }
     Write-Host "Check only; nothing installed."
     exit 0

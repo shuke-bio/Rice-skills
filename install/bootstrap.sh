@@ -16,16 +16,18 @@ PREFIX="${RICE_RUNTIME_PREFIX:-$HOME/.rice-skills-runtime}"
 ENV_NAME="${RICE_ENV_NAME:-rice-skills}"
 ASSUME_YES=0
 CHECK_ONLY=0
+USE_SYSTEM=0
 INSTALLER_URL=""
 
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --check) CHECK_ONLY=1; shift;;
     --yes|-y) ASSUME_YES=1; shift;;
+    --use-system) USE_SYSTEM=1; shift;;
     --prefix) PREFIX="$2"; shift 2;;
     --env-name) ENV_NAME="$2"; shift 2;;
     --url) INSTALLER_URL="$2"; shift 2;;
-    -h|--help) sed -n '1,22p' "$0"; exit 0;;
+    -h|--help) sed -n '1,26p' "$0"; exit 0;;
     *) echo "Unknown argument: $1" >&2; exit 2;;
   esac
 done
@@ -48,6 +50,38 @@ if [[ $CHECK_ONLY -eq 1 ]]; then
   echo "  Rscript: $(command -v Rscript || echo 'not found')"
   echo "  python:  $(command -v python3 || command -v python || echo 'not found')"
   echo "Check only; nothing installed."
+  exit 0
+fi
+
+if [[ $USE_SYSTEM -eq 1 ]]; then
+  RSCRIPT="$(command -v Rscript || true)"
+  if [[ -z "$RSCRIPT" ]]; then
+    for cand in /c/Program\ Files/R/R-*/bin/Rscript.exe; do
+      [[ -x "$cand" ]] && RSCRIPT="$cand" && break
+    done
+  fi
+  PYTHON="$(command -v python3 || command -v python || true)"
+  if [[ -z "$RSCRIPT" || -z "$PYTHON" ]]; then
+    echo "Use-system requested, but Rscript/Python was not found." >&2
+    echo "Install R >= 4.3 and Python >= 3.10, or run without --use-system." >&2
+    exit 1
+  fi
+  echo "Using existing R: $RSCRIPT"
+  echo "Using existing Python: $PYTHON"
+  if [[ $ASSUME_YES -ne 1 ]]; then
+    read -r -p "Install missing Python/R packages into the existing runtime? [y/N] " reply
+    case "$reply" in y|Y|yes|YES) ;; *) echo "Cancelled."; exit 0;; esac
+  fi
+  "$PYTHON" -m venv "$ROOT/.rice-venv"
+  "$ROOT/.rice-venv/bin/python" -m pip install --upgrade pip
+  "$ROOT/.rice-venv/bin/python" -m pip install -r "$ROOT/requirements.txt"
+  "$RSCRIPT" "$ROOT/install/install_r_deps.R" --install
+  "$ROOT/.rice-venv/bin/python" -c "import sys; print('Python', sys.version.split()[0])"
+  "$RSCRIPT" -e 'cat("R", getRversion(), "\n")'
+  mkdir -p "$ROOT/runtime"
+  printf '{\n  "mode": "system",\n  "rscript": "%s",\n  "python": "%s",\n  "created": "%s"\n}\n' "$RSCRIPT" "$PYTHON" "$(date -Iseconds 2>/dev/null || date)" > "$ROOT/runtime/bootstrap_report.json"
+  echo "Done. Python venv: $ROOT/.rice-venv"
+  echo "Run with: $ROOT/.rice-venv/bin/python scripts/..."
   exit 0
 fi
 

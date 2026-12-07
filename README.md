@@ -16,8 +16,8 @@ Pangenome · QTL · Proteomics · Epigenomics · Phenomics · Single-cell · Spa
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Wiki](https://img.shields.io/badge/wiki-Rice--skills-blue)](https://github.com/shuke-bio/Rice-skills/wiki)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23586529.svg)](https://doi.org/10.5281/zenodo.23586529)
-[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.16.0.zip)
-![Version](https://img.shields.io/badge/version-3.16.0-brightgreen)
+[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.16.1.zip)
+![Version](https://img.shields.io/badge/version-3.16.1-brightgreen)
 ![Modules](https://img.shields.io/badge/modules-18-purple)
 ![Scripts](https://img.shields.io/badge/scripts-137-teal)
 ![Skills](https://img.shields.io/badge/curated%20skills-541-orange)
@@ -175,6 +175,7 @@ cd Rice-skills
 conda env create -f environment.yml && conda activate rice-skills   # optional, for running scripts
 # No R/Python/conda? install/bootstrap.sh (macOS/Linux) or install/bootstrap.ps1 (Windows)
 # installs a private Miniforge runtime, then creates the same environment.
+# R/Python already installed? add --use-system / -UseSystem to reuse them and only add packages.
 ```
 
 **C. Point your agent at it** — paste the repo link into Claude / Codex / any

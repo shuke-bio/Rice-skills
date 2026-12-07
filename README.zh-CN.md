@@ -20,8 +20,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Wiki](https://img.shields.io/badge/wiki-Rice--skills-blue)](https://github.com/shuke-bio/Rice-skills/wiki)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23586529.svg)](https://doi.org/10.5281/zenodo.23586529)
-[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.16.0.zip)
-![Version](https://img.shields.io/badge/version-3.16.0-brightgreen)
+[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.16.1.zip)
+![Version](https://img.shields.io/badge/version-3.16.1-brightgreen)
 ![Modules](https://img.shields.io/badge/modules-18-purple)
 ![Scripts](https://img.shields.io/badge/scripts-137-teal)
 ![Skills](https://img.shields.io/badge/curated%20skills-541-orange)
@@ -324,6 +324,7 @@ cd Rice-skills
 conda env create -f environment.yml && conda activate rice-skills   # 可选：运行脚本时需要
 # 没有 R/Python/conda：macOS/Linux 运行 install/bootstrap.sh，Windows 运行 install/bootstrap.ps1
 # 会安装私有 Miniforge 运行时并创建同一个环境。
+# 已有 R/Python：加 --use-system / -UseSystem，复用现有环境，只补包。
 ```
 
 **方式 C：直接把仓库链接发给 AI 代理**——把本仓库链接粘贴给 Claude / Codex /

@@ -5,6 +5,14 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [3.16.1] — 2026-12-07
+
+### Added
+- `bootstrap.sh --use-system` / `bootstrap.ps1 -UseSystem`: reuse existing
+  R >= 4.3 and Python >= 3.10, create `.rice-venv`, install requirements,
+  and install core R packages via `install/install_r_deps.R`; no Miniforge.
+- `--check` reports existing Rscript/Python paths and versions.
+
 ## [3.16.0] — 2026-12-07
 
 ### Added
