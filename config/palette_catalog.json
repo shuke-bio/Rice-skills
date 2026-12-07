@@ -1,0 +1,5711 @@
+{
+ "version": "1.0.0",
+ "note": "Compact index of MIT/BSD/CC-BY palettes and colormaps shipped in the full repository. Full definitions remain in third_party/.",
+ "sources": [
+  {
+   "name": "colors",
+   "license": "MIT",
+   "file": "third_party/colors/@palettes.csv",
+   "count": 229
+  },
+  {
+   "name": "ltc",
+   "license": "MIT",
+   "file": "third_party/ltc/@palettes.csv",
+   "count": 32
+  },
+  {
+   "name": "ggpubfigs",
+   "license": "MIT",
+   "file": "third_party/ggpubfigs/@palettes.csv",
+   "count": 15
+  },
+  {
+   "name": "colormaps",
+   "license": "CMasher BSD-3-Clause; colorcet CC BY 4.0",
+   "file": "third_party/colormaps/@colormaps.csv",
+   "count": 133
+  }
+ ],
+ "palettes": {
+  "colors__nameless__1": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000080",
+    "#B22222"
+   ]
+  },
+  "colors__nameless__2": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#ACD6EC",
+    "#F5A889"
+   ]
+  },
+  "colors__nameless__3": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#148F28",
+    "#EA71AE"
+   ]
+  },
+  "colors__nameless__4": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#91CAE8",
+    "#F48892"
+   ]
+  },
+  "colors__nameless__5": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#BDB9B8",
+    "#DFEBD5"
+   ]
+  },
+  "colors__nameless__6": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#BEBAB9",
+    "#C47070"
+   ]
+  },
+  "colors__nameless__7": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#629433",
+    "#FEFF99"
+   ]
+  },
+  "colors__nameless__8": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#BFBBBA",
+    "#CFDAEC"
+   ]
+  },
+  "colors__nameless__9": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#050507",
+    "#1399B2"
+   ]
+  },
+  "colors__nameless__10": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#BEBAB9",
+    "#DBB8B2"
+   ]
+  },
+  "colors__nameless__11": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#8E7FB8",
+    "#A2C9AE"
+   ]
+  },
+  "colors__nameless__12": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#6888F5",
+    "#D77071"
+   ]
+  },
+  "colors__nameless__13": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#2C939A",
+    "#A6A3A4"
+   ]
+  },
+  "colors__nameless__14": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#9ACE87",
+    "#D2D2D2",
+    "#EE634B"
+   ]
+  },
+  "colors__nameless__15": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#38C1F3",
+    "#8048AA",
+    "#FF0000"
+   ]
+  },
+  "colors__nameless__16": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#009E73",
+    "#B02226",
+    "#F0A12C"
+   ]
+  },
+  "colors__nameless__17": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#A9CA70",
+    "#C5D6F0",
+    "#F18C54"
+   ]
+  },
+  "colors__nameless__18": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0E986F",
+    "#796CAD",
+    "#D65813"
+   ]
+  },
+  "colors__nameless__19": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#377EB9",
+    "#4DAE48",
+    "#974F9F"
+   ]
+  },
+  "colors__nameless__20": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#D0DD97",
+    "#DDDDDD",
+    "#E6B745"
+   ]
+  },
+  "colors__nameless__21": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#5BB5AC",
+    "#D8B365",
+    "#DE526C"
+   ]
+  },
+  "colors__nameless__22": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#7EA6D9",
+    "#D4E6BC",
+    "#F8F2A4"
+   ]
+  },
+  "colors__nameless__23": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2B5863",
+    "#6A8078",
+    "#9D9D9D"
+   ]
+  },
+  "colors__nameless__24": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#23BAC5",
+    "#EECA40",
+    "#FD763F"
+   ]
+  },
+  "colors__nameless__25": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#00A14E",
+    "#688CC8",
+    "#ECE70F"
+   ]
+  },
+  "colors__nameless__26": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#91BFFA",
+    "#F2F2F2",
+    "#FFFEDF"
+   ]
+  },
+  "colors__nameless__27": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#43A3EF",
+    "#EF767B",
+    "#F9E7A7"
+   ]
+  },
+  "colors__nameless__28": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#1C3C63",
+    "#93C8C0",
+    "#D3D5D4"
+   ]
+  },
+  "colors__nameless__29": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#7998AD",
+    "#F07673",
+    "#FFF1CF"
+   ]
+  },
+  "colors__nameless__30": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#8583A9",
+    "#A0BDD5",
+    "#CA8BA8"
+   ]
+  },
+  "colors__nameless__31": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#85D0FF",
+    "#C2C48D",
+    "#FFDC8E"
+   ]
+  },
+  "colors__nameless__32": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#E0EBEB",
+    "#F7BDA9",
+    "#FBDED4"
+   ]
+  },
+  "colors__nameless__33": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#81B8DA",
+    "#EFC57F"
+   ]
+  },
+  "colors__nameless__34": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4370B4",
+    "#549F9A",
+    "#C30078"
+   ]
+  },
+  "colors__nameless__35": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2472A3",
+    "#A5B55D",
+    "#F4F3EE"
+   ]
+  },
+  "colors__nameless__36": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#94B5D8",
+    "#ACD2C7",
+    "#D57B70"
+   ]
+  },
+  "colors__nameless__37": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4C4D4F",
+    "#97A9B7",
+    "#A5CCC7"
+   ]
+  },
+  "colors__nameless__38": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#688660",
+    "#9A5747",
+    "#F5F6BA"
+   ]
+  },
+  "colors__nameless__39": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#5CB3BA",
+    "#F3D707",
+    "#FF5E00"
+   ]
+  },
+  "colors__nameless__40": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#262626",
+    "#293890",
+    "#BF1D2D"
+   ]
+  },
+  "colors__nameless__41": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#040676",
+    "#397FC7",
+    "#F1B656"
+   ]
+  },
+  "colors__nameless__42": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#6D65A3",
+    "#6F6F6F",
+    "#F6631C"
+   ]
+  },
+  "colors__nameless__43": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#9998FF",
+    "#C99BFF",
+    "#FF9A9B"
+   ]
+  },
+  "colors__nameless__44": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2C91E0",
+    "#3ABF99",
+    "#F0A73A"
+   ]
+  },
+  "colors__nameless__45": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#C2DACF",
+    "#C2DCE9",
+    "#EAE1EF",
+    "#F8F3EB"
+   ]
+  },
+  "colors__nameless__46": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#85C3DC",
+    "#8DAFAB",
+    "#DAC6CF",
+    "#E2C098"
+   ]
+  },
+  "colors__nameless__47": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#383838",
+    "#5CA7C7",
+    "#D4352D",
+    "#FBCE6A"
+   ]
+  },
+  "colors__nameless__48": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#98C897",
+    "#9C6BA3",
+    "#9DBAD2",
+    "#FE9C9D"
+   ]
+  },
+  "colors__nameless__49": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#D3D2D2",
+    "#D6E6F2",
+    "#D7F0D0",
+    "#FAC4CC"
+   ]
+  },
+  "colors__nameless__50": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#EAF3FC",
+    "#F4F4F4",
+    "#F4F9F2",
+    "#FFE7E7"
+   ]
+  },
+  "colors__nameless__51": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#8FA2CD",
+    "#CC976B",
+    "#E07F86",
+    "#F8BC7E"
+   ]
+  },
+  "colors__nameless__52": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#5EA0C7",
+    "#6BC179",
+    "#B4D7E5",
+    "#BEDEAB"
+   ]
+  },
+  "colors__nameless__53": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#6F8A91",
+    "#93AC93",
+    "#DEAA87",
+    "#E9DDAF"
+   ]
+  },
+  "colors__nameless__54": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#1999B2",
+    "#95BCE5",
+    "#E84445",
+    "#F39DA0"
+   ]
+  },
+  "colors__nameless__55": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#9BDCFC",
+    "#C9EFBE",
+    "#CAC8EF",
+    "#F0CFEA"
+   ]
+  },
+  "colors__nameless__56": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#91BFFA",
+    "#EAEAEA",
+    "#FF7F00",
+    "#FFE0C1"
+   ]
+  },
+  "colors__nameless__57": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#074166",
+    "#8CC5BE",
+    "#CC011F",
+    "#FADADD"
+   ]
+  },
+  "colors__nameless__58": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#59B78F",
+    "#6A8EC9",
+    "#7A378A",
+    "#E84446"
+   ]
+  },
+  "colors__nameless__59": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#75C298",
+    "#A0ADD0",
+    "#E47178",
+    "#F5DC75"
+   ]
+  },
+  "colors__nameless__60": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#8EC8ED",
+    "#AED594",
+    "#D693BE",
+    "#F5B3A5"
+   ]
+  },
+  "colors__nameless__61": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0B0B09",
+    "#223474",
+    "#9CC7F1",
+    "#EED26E"
+   ]
+  },
+  "colors__nameless__62": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#1CC3C9",
+    "#70A0AA",
+    "#8194A0",
+    "#89909E"
+   ]
+  },
+  "colors__nameless__63": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3D89A3",
+    "#5EC7D0",
+    "#838482",
+    "#F1D756"
+   ]
+  },
+  "colors__nameless__64": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#018A67",
+    "#1868B2",
+    "#DE582B",
+    "#F3A332"
+   ]
+  },
+  "colors__nameless__65": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#010101",
+    "#069DFF",
+    "#808080",
+    "#A4E048"
+   ]
+  },
+  "colors__nameless__66": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0001A1",
+    "#037F77",
+    "#BABABA",
+    "#C5272D"
+   ]
+  },
+  "colors__nameless__67": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#32037D",
+    "#7C1A97",
+    "#C94E65",
+    "#D9995B"
+   ]
+  },
+  "colors__nameless__68": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#015493",
+    "#019092",
+    "#999999",
+    "#F4A99B"
+   ]
+  },
+  "colors__nameless__69": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0095FF",
+    "#019092",
+    "#6FDCB5",
+    "#909090"
+   ]
+  },
+  "colors__nameless__70": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2F2D54",
+    "#9193B4",
+    "#BD9AAD",
+    "#E8D2B3"
+   ]
+  },
+  "colors__nameless__71": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#7C9D97",
+    "#9CB0C3",
+    "#D6D6D6",
+    "#EAB080"
+   ]
+  },
+  "colors__nameless__72": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4FBD81",
+    "#5DBFE9",
+    "#ADE0B4",
+    "#E7E6D4"
+   ]
+  },
+  "colors__nameless__73": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#237B9F",
+    "#71BFB2",
+    "#AD0B08",
+    "#EC817E",
+    "#FEE066"
+   ]
+  },
+  "colors__nameless__74": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#7399F4",
+    "#7AB656",
+    "#925EB0",
+    "#A5AEB7",
+    "#CC7C71"
+   ]
+  },
+  "colors__nameless__75": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#9BBBE1",
+    "#9D9EA3",
+    "#B7B7EB",
+    "#EAB883",
+    "#F09BA0"
+   ]
+  },
+  "colors__nameless__76": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3E4F94",
+    "#3E90BF",
+    "#A6C0E3",
+    "#D8D3E7",
+    "#FAF9CB"
+   ]
+  },
+  "colors__nameless__77": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#0071BD",
+    "#C2272B",
+    "#DAE9E4",
+    "#FFF2D8"
+   ]
+  },
+  "colors__nameless__78": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4C4D4F",
+    "#7A9590",
+    "#97A9B7",
+    "#AED6D5",
+    "#B86078"
+   ]
+  },
+  "colors__nameless__79": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2673EF",
+    "#CD5257",
+    "#E8E8E8",
+    "#F2BA2F",
+    "#FAEADF"
+   ]
+  },
+  "colors__nameless__80": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4F7D78",
+    "#CC141E",
+    "#D2D699",
+    "#FFD153",
+    "#FFECC2"
+   ]
+  },
+  "colors__nameless__81": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#95B6EC",
+    "#D3D3D3",
+    "#E98D83",
+    "#FFCBAA",
+    "#FFFBED"
+   ]
+  },
+  "colors__nameless__82": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#80D0C3",
+    "#9EAAC4",
+    "#A6DDEA",
+    "#F3A59A",
+    "#F9CDBF"
+   ]
+  },
+  "colors__nameless__83": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000084",
+    "#870A4C",
+    "#95A8D2",
+    "#C3EAB5",
+    "#C5767B"
+   ]
+  },
+  "colors__nameless__84": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0A87D7",
+    "#6F5B9B",
+    "#81AA2A",
+    "#AEA3CD",
+    "#B5711E"
+   ]
+  },
+  "colors__nameless__85": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#9BBBE1",
+    "#BABABC",
+    "#C8C2E4",
+    "#E0B77F",
+    "#F09BA0"
+   ]
+  },
+  "colors__nameless__86": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#074C9B",
+    "#4292C6",
+    "#BD0026",
+    "#FD8D3C",
+    "#FFFFB2"
+   ]
+  },
+  "colors__nameless__87": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#37AB78",
+    "#589FF3",
+    "#808080",
+    "#F3B169",
+    "#F94141"
+   ]
+  },
+  "colors__nameless__88": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#5B3660",
+    "#60966D",
+    "#63ADEE",
+    "#E90F44",
+    "#FFC839"
+   ]
+  },
+  "colors__nameless__89": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#A7D2BA",
+    "#ABC6E4",
+    "#C39398",
+    "#D0CADE",
+    "#FCDABA"
+   ]
+  },
+  "colors__nameless__90": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4A4F7E",
+    "#719AAC",
+    "#72B063",
+    "#94C6CD",
+    "#B8DBB3",
+    "#E29135"
+   ]
+  },
+  "colors__nameless__91": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3E608D",
+    "#4E1945",
+    "#8CBF87",
+    "#8D2F25",
+    "#909291",
+    "#CB9475"
+   ]
+  },
+  "colors__nameless__92": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#A0D0D0",
+    "#A7C0DF",
+    "#B7F5DE",
+    "#D5AABE",
+    "#DCA7EB",
+    "#EAE936"
+   ]
+  },
+  "colors__nameless__93": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#547BB4",
+    "#629C35",
+    "#6C61AF",
+    "#6F6F6F",
+    "#C0321A",
+    "#DD7C4F"
+   ]
+  },
+  "colors__nameless__94": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#257D8B",
+    "#68BED9",
+    "#BFDFD2",
+    "#EAA558",
+    "#ED8D5A",
+    "#EFCE87"
+   ]
+  },
+  "colors__nameless__95": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#156434",
+    "#218D42",
+    "#4583B6",
+    "#4DB748",
+    "#B02425",
+    "#FAA419"
+   ]
+  },
+  "colors__nameless__96": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#156434",
+    "#1F8E42",
+    "#4583B6",
+    "#4DB748",
+    "#B02425",
+    "#FAA419"
+   ]
+  },
+  "colors__nameless__97": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#79438E",
+    "#7EA4D1",
+    "#807C7D",
+    "#82AD7F",
+    "#C1565E",
+    "#DCA96A"
+   ]
+  },
+  "colors__nameless__98": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#32183C",
+    "#36659E",
+    "#40B7AD",
+    "#A21A54",
+    "#E7724F"
+   ]
+  },
+  "colors__nameless__99": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#B6B3D6",
+    "#CFCFD0",
+    "#DAD7E9",
+    "#E9687A",
+    "#F58F7A",
+    "#FDE2D8"
+   ]
+  },
+  "colors__nameless__100": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#1F77B4",
+    "#282973",
+    "#47A1A2",
+    "#708090",
+    "#DAA628",
+    "#F9BFCB"
+   ]
+  },
+  "colors__nameless__101": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#B2DBB9",
+    "#B8E5FA",
+    "#EEC186",
+    "#EEF0A7",
+    "#F7A6AC",
+    "#F7B7D2"
+   ]
+  },
+  "colors__nameless__102": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#099A63",
+    "#55A0FB",
+    "#91BFFA",
+    "#A09FA4",
+    "#AD07E3",
+    "#FEA0A0"
+   ]
+  },
+  "colors__nameless__103": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3AB5B3",
+    "#5567B1",
+    "#80C66D",
+    "#954F97",
+    "#B3D5F1",
+    "#F0686C"
+   ]
+  },
+  "colors__nameless__104": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3C9BC9",
+    "#76CBB4",
+    "#F88455",
+    "#FC757B",
+    "#FDCA93",
+    "#FFE59B"
+   ]
+  },
+  "colors__nameless__105": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#669A38",
+    "#6897CF",
+    "#EDEDEF",
+    "#F3ED99",
+    "#F58C86",
+    "#F6D586"
+   ]
+  },
+  "colors__nameless__106": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3B5BA8",
+    "#73ABE4",
+    "#751A29",
+    "#759D3A",
+    "#AC4828",
+    "#CFA72D"
+   ]
+  },
+  "colors__nameless__107": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#45546A",
+    "#4770B5",
+    "#71AD48",
+    "#A3A3A3",
+    "#ED7D31",
+    "#FBBE0A"
+   ]
+  },
+  "colors__nameless__108": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#6AD1A3",
+    "#84ADDC",
+    "#88B6F1",
+    "#989898",
+    "#FF988B",
+    "#FFDE7B"
+   ]
+  },
+  "colors__nameless__109": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#8BABD3",
+    "#A58BD4",
+    "#ADDEAD",
+    "#D7B0B0",
+    "#DDAF70",
+    "#DE767C"
+   ]
+  },
+  "colors__nameless__110": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#377EB8",
+    "#BFBFBF",
+    "#D2EBD2",
+    "#E1F3FA",
+    "#E41A1C",
+    "#FFF0B1"
+   ]
+  },
+  "colors__nameless__111": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#36A9E1",
+    "#5C6572",
+    "#ADB2B9",
+    "#C2E5F6",
+    "#EB5B25",
+    "#F5AD92"
+   ]
+  },
+  "colors__nameless__112": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#80A3D5",
+    "#AA8873",
+    "#BF91D5",
+    "#D4C140",
+    "#FF8080",
+    "#FFBB80"
+   ]
+  },
+  "colors__nameless__113": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#478AC1",
+    "#8A9B6D",
+    "#98C9D5",
+    "#C198B3",
+    "#E4B78A",
+    "#FFEEC0"
+   ]
+  },
+  "colors__nameless__114": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#178642",
+    "#2356A7",
+    "#83B6E1",
+    "#A0D293",
+    "#ED342F",
+    "#F69A9B"
+   ]
+  },
+  "colors__nameless__115": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#345684",
+    "#878787",
+    "#A21549",
+    "#C3752B",
+    "#DAC1A2"
+   ]
+  },
+  "colors__nameless__116": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#496648",
+    "#8D8988",
+    "#9DBF83",
+    "#AC151C",
+    "#D2878C",
+    "#F5F291"
+   ]
+  },
+  "colors__nameless__117": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#391A53",
+    "#3B4293",
+    "#828387",
+    "#8F1B26",
+    "#91C6F2",
+    "#974F91"
+   ]
+  },
+  "colors__nameless__118": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2481C4",
+    "#8A8A88",
+    "#C4C2DA",
+    "#C7C7C5",
+    "#DE061E",
+    "#F7D8D6"
+   ]
+  },
+  "colors__nameless__119": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0C4E9B",
+    "#6B98C4",
+    "#C72228",
+    "#F5867F",
+    "#F98F34",
+    "#FFBC80"
+   ]
+  },
+  "colors__nameless__120": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3B549D",
+    "#6BBC46",
+    "#9EAAD1",
+    "#B4DEA2",
+    "#D3272B",
+    "#F29091"
+   ]
+  },
+  "colors__nameless__121": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#23B2E0",
+    "#A5CC5B",
+    "#C2C2C2",
+    "#EEBEC0",
+    "#EF2C2B"
+   ]
+  },
+  "colors__nameless__122": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#338FEB",
+    "#5CA400",
+    "#8BCF02",
+    "#B31761",
+    "#E7308B"
+   ]
+  },
+  "colors__nameless__123": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#354898",
+    "#6B6B6B",
+    "#972D36",
+    "#C55645",
+    "#FAAE5F",
+    "#T3ABCF"
+   ]
+  },
+  "colors__nameless__124": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#168676",
+    "#27447C",
+    "#4871B3",
+    "#991F22",
+    "#B88640",
+    "#E73C36"
+   ]
+  },
+  "colors__nameless__125": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3E6790",
+    "#646774",
+    "#6483A4",
+    "#858892",
+    "#AF873E",
+    "#BD9E64"
+   ]
+  },
+  "colors__nameless__126": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#324C63",
+    "#386195",
+    "#3981AF",
+    "#5499BD",
+    "#6FB9D0",
+    "#91CDC8"
+   ]
+  },
+  "colors__nameless__127": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#80B1D3",
+    "#8DD1C6",
+    "#BDBADB",
+    "#F47F72",
+    "#FBB463",
+    "#FBF8B4"
+   ]
+  },
+  "colors__nameless__128": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4485C7",
+    "#682487",
+    "#7ABBDB",
+    "#84BA42",
+    "#A51C36",
+    "#D4562E",
+    "#DBB428"
+   ]
+  },
+  "colors__nameless__129": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#979998",
+    "#C69287",
+    "#DDDDDF",
+    "#E4CD87",
+    "#E79A90",
+    "#EFBC91",
+    "#FAE5B8"
+   ]
+  },
+  "colors__nameless__130": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#004600",
+    "#18BECF",
+    "#78B428",
+    "#7F7F7F",
+    "#BCBD23",
+    "#C8E63C",
+    "#FFE494"
+   ]
+  },
+  "colors__nameless__131": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#098036",
+    "#4B57A2",
+    "#D3D3D3",
+    "#EE7D80",
+    "#F9BE80",
+    "#FCDFC0"
+   ]
+  },
+  "colors__nameless__132": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#349F2B",
+    "#666666",
+    "#66A61E",
+    "#A5761C",
+    "#B2DF8A",
+    "#CCCCCC",
+    "#E5AB02"
+   ]
+  },
+  "colors__nameless__133": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#00ADEF",
+    "#63BA45",
+    "#D7DCBE",
+    "#D9DDBA",
+    "#E69C81",
+    "#E6BA9D",
+    "#E7CEA5"
+   ]
+  },
+  "colors__nameless__134": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#9DD3AF",
+    "#C0E2CA",
+    "#D1B494",
+    "#D9EEDF",
+    "#E0C79F",
+    "#F1DEBD",
+    "#FFFBD5"
+   ]
+  },
+  "colors__nameless__135": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#581036",
+    "#6E8E9D",
+    "#777777",
+    "#97A4AA",
+    "#A65655",
+    "#B98E95",
+    "#F3EAE1"
+   ]
+  },
+  "colors__nameless__136": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#6295D7",
+    "#67AFD5",
+    "#6AB3A2",
+    "#7488C5",
+    "#95A938",
+    "#AD3688",
+    "#CA645F"
+   ]
+  },
+  "colors__nameless__137": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#87A4EA",
+    "#898CF3",
+    "#9881F3",
+    "#A1C6E0",
+    "#B6D3CF",
+    "#D0BEB0",
+    "#D7D1C5"
+   ]
+  },
+  "colors__nameless__138": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#34183E",
+    "#4D779B",
+    "#585D5E",
+    "#606060",
+    "#82093B",
+    "#C45C69",
+    "#CD3B42",
+    "#FFC04D"
+   ]
+  },
+  "colors__nameless__139": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#38917E",
+    "#3C518F",
+    "#4D0085",
+    "#989ED9",
+    "#A1D4A2",
+    "#A47DC0",
+    "#C6A550",
+    "#DB7272"
+   ]
+  },
+  "colors__nameless__140": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#92B9BE",
+    "#949B93",
+    "#A9D3AD",
+    "#CDE3A5",
+    "#E7F5F6",
+    "#F4F7FE",
+    "#F5DF4D",
+    "#F6F8F7"
+   ]
+  },
+  "colors__nameless__141": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#7DC69B",
+    "#9BD7F3",
+    "#D5EAD9",
+    "#D8EEFB",
+    "#DCD7EB",
+    "#F2A1A7",
+    "#FBDDDD",
+    "#FCE6CF"
+   ]
+  },
+  "colors__nameless__142": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#283D7E",
+    "#467D80",
+    "#4F8B57",
+    "#5291B2",
+    "#7347BA",
+    "#91CC7A",
+    "#D8A266"
+   ]
+  },
+  "colors__nameless__143": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#6C85F9",
+    "#939DE4",
+    "#A2C6D6",
+    "#BDD69F",
+    "#D9503D",
+    "#DEA441",
+    "#E9B9E1",
+    "#EBC98A"
+   ]
+  },
+  "colors__nameless__144": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0000FF",
+    "#5E8FC5",
+    "#79C5CE",
+    "#B9DBF4",
+    "#CE6090",
+    "#EEF4FB",
+    "#F15A22",
+    "#F9A31A"
+   ]
+  },
+  "colors__nameless__145": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#8DAD95",
+    "#9DA190",
+    "#A6BA89",
+    "#C2D794",
+    "#C4A880",
+    "#D0FFB1",
+    "#DAD184",
+    "#EBA782"
+   ]
+  },
+  "colors__nameless__146": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#1D71B9",
+    "#5AAE61",
+    "#6BAFD6",
+    "#878787",
+    "#9970AC",
+    "#A5761C",
+    "#CBBBA1"
+   ]
+  },
+  "colors__nameless__147": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4E606E",
+    "#6A8864",
+    "#9E5648",
+    "#A56B45",
+    "#B5BCC2",
+    "#B7C685",
+    "#BD8A99",
+    "#CDBB71"
+   ]
+  },
+  "colors__nameless__148": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#ABD1BC",
+    "#BED0F9",
+    "#CCCC99",
+    "#DBE4FB",
+    "#E3BBED",
+    "#EDC3A5",
+    "#F1F1F1",
+    "#FCB6A5",
+    "#FDEBAA"
+   ]
+  },
+  "colors__nameless__149": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#7789B7",
+    "#89AA7B",
+    "#9DACCB",
+    "#ACBF9F",
+    "#C6CCBC",
+    "#CBD7C3",
+    "#D6D6D6",
+    "#EB6969",
+    "#F0EEEF"
+   ]
+  },
+  "colors__nameless__150": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#008A45",
+    "#468BCA",
+    "#5F5F5E",
+    "#7DD2F6",
+    "#80C5A2",
+    "#B384BA",
+    "#D9C2DD",
+    "#F27873",
+    "#FFD373"
+   ]
+  },
+  "colors__nameless__151": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#666666",
+    "#808080",
+    "#9BADB2",
+    "#A02C2C",
+    "#CCBCBC",
+    "#CCCCCC",
+    "#E5DEDE",
+    "#F4E3D7",
+    "#FFB889"
+   ]
+  },
+  "colors__nameless__152": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#389AB3",
+    "#5CA9BB",
+    "#858786",
+    "#87BBAF",
+    "#CAC658",
+    "#E1B224",
+    "#E7C21C",
+    "#E97123",
+    "#ED2225"
+   ]
+  },
+  "colors__nameless__153": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#1D91C2",
+    "#205EA7",
+    "#205EA7",
+    "#38B6C4",
+    "#3BB6C5",
+    "#7ECBB9",
+    "#965478",
+    "#C8E2B2",
+    "#EAF0B2"
+   ]
+  },
+  "colors__nameless__154": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#008E8A",
+    "#176A7A",
+    "#2E4857",
+    "#39B086",
+    "#88CF73",
+    "#DDE554",
+    "#DFE662",
+    "#E00200",
+    "#F8AF62"
+   ]
+  },
+  "colors__nameless__155": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#5BA9BD",
+    "#95BE54",
+    "#9D6067",
+    "#A93935",
+    "#B0783D",
+    "#D5A6A0",
+    "#DBCC57",
+    "#DCDE8B",
+    "#E0BB6D"
+   ]
+  },
+  "colors__nameless__156": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#508D40",
+    "#65A8EC",
+    "#8C4E29",
+    "#96A4C7",
+    "#A9B233",
+    "#B7C6E5",
+    "#D38386",
+    "#DB9C4D",
+    "#DDA5C8"
+   ]
+  },
+  "colors__nameless__157": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#75B0B4",
+    "#806CAB",
+    "#869C76",
+    "#AD4641",
+    "#AFAFAD",
+    "#AFC9A6",
+    "#B4C4E5",
+    "#D19692",
+    "#DED0A1"
+   ]
+  },
+  "colors__nameless__158": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#00BBF9",
+    "#1E90FF",
+    "#22A884",
+    "#22A884",
+    "#2A788E",
+    "#4AAC44",
+    "#7AD151",
+    "#EB1C4A",
+    "#FF8C00"
+   ]
+  },
+  "colors__nameless__159": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#3D5DA8",
+    "#694F98",
+    "#B2B0D7",
+    "#B90978",
+    "#C2DCAF",
+    "#CE7A5E",
+    "#D6E1F5",
+    "#DBA43F",
+    "#ECDE93"
+   ]
+  },
+  "colors__nameless__160": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#291173",
+    "#356529",
+    "#611A44",
+    "#629586",
+    "#832F87",
+    "#858A2E",
+    "#95BEEC",
+    "#A75265",
+    "#CBC46A",
+    "#D5D5D5"
+   ]
+  },
+  "colors__nameless__161": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#40B0A6",
+    "#6D8EF7",
+    "#6E579A",
+    "#A38E89",
+    "#A5C8DD",
+    "#CD5582",
+    "#E1BE6A",
+    "#E1BE6A",
+    "#E89A7A",
+    "#EC6B2D"
+   ]
+  },
+  "colors__nameless__162": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#016450",
+    "#237B7A",
+    "#4592A5",
+    "#67A9CF",
+    "#7D4C99",
+    "#8AB6D7",
+    "#9FAAD1",
+    "#ADC4DE",
+    "#D0D1E6",
+    "#D0DAEB"
+   ]
+  },
+  "colors__nameless__163": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2900F2",
+    "#75AAB8",
+    "#8985B7",
+    "#A04646",
+    "#A3C98E",
+    "#AE3019",
+    "#B3C4D4",
+    "#B58C9A",
+    "#CFC580",
+    "#DCCB59",
+    "#E8DF92"
+   ]
+  },
+  "colors__nameless__164": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#484848",
+    "#666666",
+    "#999999",
+    "#99D1D0",
+    "#9F6BBF",
+    "#A0B3DC",
+    "#BEA4BD",
+    "#CCCCCC",
+    "#CF66A5",
+    "#FAC5C6",
+    "#FCDFC7"
+   ]
+  },
+  "colors__nameless__165": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#858585",
+    "#93B190",
+    "#B6E2FB",
+    "#B9BB8E",
+    "#D1D1D1",
+    "#DB6A5D",
+    "#DFDEE1",
+    "#E1E3FF",
+    "#E4CAD1",
+    "#FCCFE7",
+    "#FF8901"
+   ]
+  },
+  "colors__nameless__166": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#596AAF",
+    "#75A6DE",
+    "#75AD8A",
+    "#7EB1A0",
+    "#A4C962",
+    "#B0CBE6",
+    "#B3D250",
+    "#C8795A",
+    "#D0813C",
+    "#D4C649",
+    "#DEBB5D"
+   ]
+  },
+  "colors__nameless__167": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#7895C1",
+    "#8074C8",
+    "#992224",
+    "#A8CBDF",
+    "#B54764",
+    "#D6EFF4",
+    "#E3625D",
+    "#EF8B67",
+    "#F0C284",
+    "#F2FAFC",
+    "#F5EBAE",
+    "#F7FBC9"
+   ]
+  },
+  "colors__nameless__168": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0072BD",
+    "#08306B",
+    "#08519C",
+    "#2171B5",
+    "#6BAED6",
+    "#77AC30",
+    "#969696",
+    "#C6DBEF",
+    "#D95319",
+    "#EDB120",
+    "#FED976",
+    "#FFFFCC"
+   ]
+  },
+  "colors__nameless__169": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#5861AC",
+    "#6AB4C1",
+    "#6B7EB9",
+    "#70B48F",
+    "#72C3A3",
+    "#A5C2E2",
+    "#F28080",
+    "#FEA040",
+    "#FF6100",
+    "#FF7F00",
+    "#FFC080",
+    "#FFE0C1"
+   ]
+  },
+  "colors__nameless__170": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2C6344",
+    "#308192",
+    "#5EA7B8",
+    "#5F9C61",
+    "#61496D",
+    "#A4C97C",
+    "#AED2E2",
+    "#B092B6",
+    "#C74D26",
+    "#CAC1D4",
+    "#E38D26",
+    "#F1CC74"
+   ]
+  },
+  "colors__nameless__171": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#4626F6",
+    "#6C0E0F",
+    "#7B1415",
+    "#8479F9",
+    "#9CAD8B",
+    "#CB181C",
+    "#CE403F",
+    "#D3D0FD",
+    "#DB8382",
+    "#DFE8D5",
+    "#EBCEC0",
+    "#ECD2D3"
+   ]
+  },
+  "colors__nameless__172": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#654E5E",
+    "#78828B",
+    "#A49193",
+    "#B5C9BE",
+    "#C89D94",
+    "#D3DCE3",
+    "#D6E3D2",
+    "#DECCA6",
+    "#E0DEDF",
+    "#EDE7D9",
+    "#EFE1D6",
+    "#F3E3E3"
+   ]
+  },
+  "colors__nameless__173": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#26445E",
+    "#474769",
+    "#4C7780",
+    "#73A5A2",
+    "#7C4D77",
+    "#B2B6C1",
+    "#B55384",
+    "#C76B60",
+    "#D68438",
+    "#D6E2E2",
+    "#E4A031",
+    "#F0EFED",
+    "#F3DBC1",
+    "#F6E2C1"
+   ]
+  },
+  "colors__nameless__174": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#0000FE",
+    "#00688B",
+    "#01008A",
+    "#1E90FF",
+    "#228B22",
+    "#566B30",
+    "#698B6A",
+    "#8370FE",
+    "#8B8378",
+    "#8B864E",
+    "#A020EF",
+    "#FE0000",
+    "#FF7F00",
+    "#FFB90F"
+   ]
+  },
+  "colors__nameless__175": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#000000",
+    "#262A85",
+    "#4C9140",
+    "#519475",
+    "#5B99E6",
+    "#5D2B84",
+    "#6A4C30",
+    "#ACCBE8",
+    "#BE3731",
+    "#C65537",
+    "#DDA43D",
+    "#EDDB31",
+    "#EDF4FA",
+    "#F1EBED"
+   ]
+  },
+  "colors__nameless__176": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#2D8875",
+    "#52AADC",
+    "#7C7979",
+    "#7FABD1",
+    "#91CCC0",
+    "#963B79",
+    "#97D0C5",
+    "#B5CE4E",
+    "#BD7795",
+    "#C7C1DE",
+    "#C89736",
+    "#D75B4E",
+    "#EC6E66",
+    "#EEB6D4",
+    "#F39865",
+    "#F7AC53"
+   ]
+  },
+  "colors__nameless__177": {
+   "name": "nameless",
+   "source": "zhihu",
+   "colors": [
+    "#00A664",
+    "#3FA0C0",
+    "#4C6C43",
+    "#5086C4",
+    "#7C7CBA",
+    "#B55489",
+    "#C7B8BD",
+    "#D5D9E5",
+    "#D5D9E5",
+    "#D6E0C8",
+    "#D6E0C8",
+    "#DCE125",
+    "#F0A19A",
+    "#F9ED1D",
+    "#FEDEC5",
+    "#FFF0BC"
+   ]
+  },
+  "colors__pal_aaas__178": {
+   "name": "pal_aaas",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#3B4992",
+    "#EE0000",
+    "#008B45",
+    "#631879",
+    "#008280",
+    "#BB0021",
+    "#5F559B",
+    "#A20056",
+    "#808180",
+    "#1B1919"
+   ]
+  },
+  "colors__pal_atlassian__179": {
+   "name": "pal_atlassian",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#4688EC",
+    "#94C748",
+    "#C97CF4",
+    "#FCA700",
+    "#1558BC",
+    "#964AC0",
+    "#42B2D7",
+    "#E06C00"
+   ]
+  },
+  "colors__pal_bmj__180": {
+   "name": "pal_bmj",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#2A6EBB",
+    "#F0AB00",
+    "#C50084",
+    "#7D5CC6",
+    "#E37222",
+    "#69BE28",
+    "#00B2A9",
+    "#CD202C",
+    "#747678"
+   ]
+  },
+  "colors__pal_bs5__181": {
+   "name": "pal_bs5",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#CEE1FF",
+    "#A3C8FD",
+    "#78AEFE",
+    "#4C94FC",
+    "#237AFF",
+    "#0363EA",
+    "#0A50B8",
+    "#073D8C",
+    "#04295F",
+    "#021533"
+   ]
+  },
+  "colors__pal_cosmic__182": {
+   "name": "pal_cosmic",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#2E2A2B",
+    "#CF4E9C",
+    "#8C57A2",
+    "#358DB9",
+    "#82581F",
+    "#2F509E",
+    "#E5614C",
+    "#97A1A7",
+    "#3DA873",
+    "#DC9445"
+   ]
+  },
+  "colors__pal_d3__183": {
+   "name": "pal_d3",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#1F77B4",
+    "#FF7F0E",
+    "#2CA02C",
+    "#D62728",
+    "#9467BD",
+    "#8C564B",
+    "#E377C2",
+    "#7F7F7F",
+    "#BCBD22",
+    "#17BECF"
+   ]
+  },
+  "colors__pal_flatui__184": {
+   "name": "pal_flatui",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#C0392B",
+    "#D35400",
+    "#F39C12",
+    "#27AE60",
+    "#16A085",
+    "#2980B9",
+    "#8E44AD",
+    "#2C3E50",
+    "#7F8C8D",
+    "#BDC3C7"
+   ]
+  },
+  "colors__pal_frontiers__185": {
+   "name": "pal_frontiers",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#D51317",
+    "#F39200",
+    "#EFD500",
+    "#95C11F",
+    "#007B3D",
+    "#31B7BC",
+    "#0094CD",
+    "#164194",
+    "#6F286A",
+    "#706F6F"
+   ]
+  },
+  "colors__pal_futurama__186": {
+   "name": "pal_futurama",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#FF6F00",
+    "#C71000",
+    "#008EA0",
+    "#8A4198",
+    "#5A9599",
+    "#FF6348",
+    "#84D7E1",
+    "#FF95A8",
+    "#3D3B25",
+    "#ADE2D0",
+    "#1A5354",
+    "#3F4041"
+   ]
+  },
+  "colors__pal_gsea__187": {
+   "name": "pal_gsea",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#4500AC",
+    "#2600D1",
+    "#6B58EE",
+    "#8787FF",
+    "#C6C0FF",
+    "#D4D4FF",
+    "#FFBFE5",
+    "#FF8888",
+    "#FF707F",
+    "#FF5959",
+    "#EE3F3F",
+    "#D60C00"
+   ]
+  },
+  "colors__pal_igv__188": {
+   "name": "pal_igv",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#5050FF",
+    "#CE3D32",
+    "#749B58",
+    "#F0E685",
+    "#466983",
+    "#BA6338",
+    "#5DB1DD",
+    "#802268",
+    "#6BD76B",
+    "#D595A7",
+    "#924822",
+    "#837B8D",
+    "#C75127",
+    "#D58F5C",
+    "#7A65A5",
+    "#E4AF69",
+    "#3B1B53",
+    "#CDDEB7",
+    "#612A79",
+    "#AE1F63",
+    "#E7C76F",
+    "#5A655E",
+    "#CC9900",
+    "#99CC00",
+    "#A9A9A9",
+    "#CC9900",
+    "#99CC00",
+    "#33CC00",
+    "#00CC33",
+    "#00CC99",
+    "#0099CC",
+    "#0A47FF",
+    "#4775FF",
+    "#FFC20A",
+    "#FFD147",
+    "#990033",
+    "#991A00",
+    "#996600",
+    "#809900",
+    "#339900",
+    "#00991A",
+    "#009966",
+    "#008099",
+    "#003399",
+    "#1A0099",
+    "#660099",
+    "#990080",
+    "#D60047",
+    "#FF1463",
+    "#00D68F",
+    "#14FFB1"
+   ]
+  },
+  "colors__pal_iterm__189": {
+   "name": "pal_iterm",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#00CDE8",
+    "#FFC739",
+    "#FF666D",
+    "#9DEAF6",
+    "#B3E03A",
+    "#A392E8"
+   ]
+  },
+  "colors__pal_jama__190": {
+   "name": "pal_jama",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#374E55",
+    "#DF8F44",
+    "#00A1D5",
+    "#B24745",
+    "#79AF97",
+    "#6A6599",
+    "#80796B"
+   ]
+  },
+  "colors__pal_jco__191": {
+   "name": "pal_jco",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#0073C2",
+    "#EFC000",
+    "#868686",
+    "#CD534C",
+    "#7AA6DC",
+    "#003C67",
+    "#8F7700",
+    "#3B3B3B",
+    "#A73030",
+    "#4A6990"
+   ]
+  },
+  "colors__pal_lancet__192": {
+   "name": "pal_lancet",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#00468B",
+    "#ED0000",
+    "#42B540",
+    "#0099B4",
+    "#925E9F",
+    "#FDAF91",
+    "#AD002A",
+    "#ADB6B6",
+    "#1B1919"
+   ]
+  },
+  "colors__pal_locuszoom__193": {
+   "name": "pal_locuszoom",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#D43F3A",
+    "#EEA236",
+    "#5CB85C",
+    "#46B8DA",
+    "#357EBD",
+    "#9632B8",
+    "#B8B8B8"
+   ]
+  },
+  "colors__pal_material__194": {
+   "name": "pal_material",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#FFEBED",
+    "#FFCCD2",
+    "#EE9999",
+    "#E57272",
+    "#EE5250",
+    "#F34335",
+    "#E53934",
+    "#D22E2E",
+    "#C52727",
+    "#B71B1B"
+   ]
+  },
+  "colors__pal_nejm__195": {
+   "name": "pal_nejm",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#BC3C29",
+    "#0072B5",
+    "#E18727",
+    "#20854E",
+    "#7876B1",
+    "#6F99AD",
+    "#FFDC91",
+    "#EE4C97"
+   ]
+  },
+  "colors__pal_npg__196": {
+   "name": "pal_npg",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#E64B35",
+    "#4DBBD5",
+    "#00A087",
+    "#3C5488",
+    "#F39B7F",
+    "#8491B4",
+    "#91D1C2",
+    "#DC0000",
+    "#7E6148",
+    "#B09C85"
+   ]
+  },
+  "colors__pal_observable__197": {
+   "name": "pal_observable",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#4269D0",
+    "#EFB118",
+    "#FF725C",
+    "#6CC5B0",
+    "#3CA951",
+    "#FF8AB7",
+    "#A463F2",
+    "#97BBF5",
+    "#9C6B4E",
+    "#9498A0"
+   ]
+  },
+  "colors__pal_primer__198": {
+   "name": "pal_primer",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#006EDB",
+    "#EB670F",
+    "#DF0C24",
+    "#179B9B",
+    "#30A147",
+    "#894CEB",
+    "#B88700",
+    "#CE2C85",
+    "#856D4C",
+    "#527A29",
+    "#D43511",
+    "#167E53",
+    "#9D615C",
+    "#64762D",
+    "#A830E8",
+    "#866E04",
+    "#808FA3"
+   ]
+  },
+  "colors__pal_rickandmorty__199": {
+   "name": "pal_rickandmorty",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#FAFD7C",
+    "#82491E",
+    "#24325F",
+    "#B7E4F9",
+    "#FB6467",
+    "#526E2D",
+    "#E762D7",
+    "#E89242",
+    "#FAE48B",
+    "#A6EEE6",
+    "#917C5D",
+    "#69C8EC"
+   ]
+  },
+  "colors__pal_simpsons__200": {
+   "name": "pal_simpsons",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#FED439",
+    "#709AE1",
+    "#8A9197",
+    "#D2AF81",
+    "#FD7446",
+    "#D5E4A2",
+    "#197EC0",
+    "#F05C3B",
+    "#46732E",
+    "#71D0F5",
+    "#370335",
+    "#075149",
+    "#C80813",
+    "#91331F",
+    "#1A9993",
+    "#FD8CC1"
+   ]
+  },
+  "colors__pal_startrek__201": {
+   "name": "pal_startrek",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#CC0C00",
+    "#5C88DA",
+    "#84BD00",
+    "#FFCD00",
+    "#7C878E",
+    "#00B5E2",
+    "#00AF66"
+   ]
+  },
+  "colors__pal_tron__202": {
+   "name": "pal_tron",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#FF410D",
+    "#6EE2FF",
+    "#F7C530",
+    "#95CC5E",
+    "#D0DFE6",
+    "#F79D1E",
+    "#748AA6"
+   ]
+  },
+  "colors__pal_tw3__203": {
+   "name": "pal_tw3",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#F8F9FC",
+    "#EFF3F8",
+    "#DEE5ED",
+    "#BBC6D5",
+    "#7C8CA3",
+    "#516075",
+    "#39475B",
+    "#222E40",
+    "#10182B",
+    "#010617"
+   ]
+  },
+  "colors__pal_uchicago__204": {
+   "name": "pal_uchicago",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#800000",
+    "#767676",
+    "#FFA319",
+    "#8A9045",
+    "#155F83",
+    "#C16622",
+    "#8F3931",
+    "#58593F",
+    "#350E20"
+   ]
+  },
+  "colors__pal_ucscgb__205": {
+   "name": "pal_ucscgb",
+   "source": "Rpk{ggsci}",
+   "colors": [
+    "#FF0000",
+    "#FF9900",
+    "#FFCC00",
+    "#00FF00",
+    "#6699FF",
+    "#CC33FF",
+    "#99991E",
+    "#999999",
+    "#FF00CC",
+    "#CC0000",
+    "#FFCCCC",
+    "#FFFF00",
+    "#CCFF00",
+    "#358000",
+    "#0000CC",
+    "#99CCFF",
+    "#00FFFF",
+    "#CCFFFF",
+    "#9900CC",
+    "#CC99FF",
+    "#996600",
+    "#666600",
+    "#666666",
+    "#CCCCCC",
+    "#79CC3D",
+    "#CCCC99"
+   ]
+  },
+  "colors__R3__206": {
+   "name": "R3",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#000000",
+    "#FF0000",
+    "#00CD00",
+    "#0000FF",
+    "#00FFFF",
+    "#FF00FF",
+    "#FFFF00",
+    "#BEBEBE"
+   ]
+  },
+  "colors__R4__207": {
+   "name": "R4",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#000000",
+    "#DF536B",
+    "#61D04F",
+    "#2297E6",
+    "#28E2E5",
+    "#CD0BBC",
+    "#F5C710",
+    "#9E9E9E"
+   ]
+  },
+  "colors__ggplot2__208": {
+   "name": "ggplot2",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#000000",
+    "#F8766D",
+    "#00BA38",
+    "#619CFF",
+    "#00BFC4",
+    "#F564E3",
+    "#B79F00",
+    "#9E9E9E"
+   ]
+  },
+  "colors__Okabe-Ito__209": {
+   "name": "Okabe-Ito",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#000000",
+    "#E69F00",
+    "#56B4E9",
+    "#009E73",
+    "#F0E442",
+    "#0072B2",
+    "#D55E00",
+    "#CC79A7",
+    "#999999"
+   ]
+  },
+  "colors__Accent__210": {
+   "name": "Accent",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#7FC97F",
+    "#BEAED4",
+    "#FDC086",
+    "#FFFF99",
+    "#386CB0",
+    "#F0027F",
+    "#BF5B17",
+    "#666666"
+   ]
+  },
+  "colors__Dark 2__211": {
+   "name": "Dark 2",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#1B9E77",
+    "#D95F02",
+    "#7570B3",
+    "#E7298A",
+    "#66A61E",
+    "#E6AB02",
+    "#A6761D",
+    "#666666"
+   ]
+  },
+  "colors__Paired__212": {
+   "name": "Paired",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#A6CEE3",
+    "#1F78B4",
+    "#B2DF8A",
+    "#33A02C",
+    "#FB9A99",
+    "#E31A1C",
+    "#FDBF6F",
+    "#FF7F00",
+    "#CAB2D6",
+    "#6A3D9A",
+    "#FFFF99",
+    "#B15928"
+   ]
+  },
+  "colors__Pastel 1__213": {
+   "name": "Pastel 1",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#FBB4AE",
+    "#B3CDE3",
+    "#CCEBC5",
+    "#DECBE4",
+    "#FED9A6",
+    "#FFFFCC",
+    "#E5D8BD",
+    "#FDDAEC",
+    "#F2F2F2"
+   ]
+  },
+  "colors__Pastel 2__214": {
+   "name": "Pastel 2",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#B3E2CD",
+    "#FDCDAC",
+    "#CBD5E8",
+    "#F4CAE4",
+    "#E6F5C9",
+    "#FFF2AE",
+    "#F1E2CC",
+    "#CCCCCC"
+   ]
+  },
+  "colors__Set 1__215": {
+   "name": "Set 1",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#E41A1C",
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#FFFF33",
+    "#A65628",
+    "#F781BF",
+    "#999999"
+   ]
+  },
+  "colors__Set 2__216": {
+   "name": "Set 2",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#66C2A5",
+    "#FC8D62",
+    "#8DA0CB",
+    "#E78AC3",
+    "#A6D854",
+    "#FFD92F",
+    "#E5C494",
+    "#B3B3B3"
+   ]
+  },
+  "colors__Set 3__217": {
+   "name": "Set 3",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#8DD3C7",
+    "#FFFFB3",
+    "#BEBADA",
+    "#FB8072",
+    "#80B1D3",
+    "#FDB462",
+    "#B3DE69",
+    "#FCCDE5",
+    "#D9D9D9",
+    "#BC80BD",
+    "#CCEBC5",
+    "#FFED6F"
+   ]
+  },
+  "colors__Tableau 10__218": {
+   "name": "Tableau 10",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#4E79A7",
+    "#F28E2B",
+    "#E15759",
+    "#76B7B2",
+    "#59A14F",
+    "#EDC948",
+    "#B07AA1",
+    "#FF9DA7",
+    "#9C755F",
+    "#BAB0AC"
+   ]
+  },
+  "colors__Classic Tableau__219": {
+   "name": "Classic Tableau",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#1F77B4",
+    "#FF7F0E",
+    "#2CA02C",
+    "#D62728",
+    "#9467BD",
+    "#8C564B",
+    "#E377C2",
+    "#7F7F7F",
+    "#BCBD22",
+    "#17BECF"
+   ]
+  },
+  "colors__Polychrome 36__220": {
+   "name": "Polychrome 36",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#5A5156",
+    "#E4E1E3",
+    "#F6222E",
+    "#FE00FA",
+    "#16FF32",
+    "#3283FE",
+    "#FEAF16",
+    "#B00068",
+    "#1CFFCE",
+    "#90AD1C",
+    "#2ED9FF",
+    "#DEA0FD",
+    "#AA0DFE",
+    "#F8A19F",
+    "#325A9B",
+    "#C4451C",
+    "#1C8356",
+    "#85660D",
+    "#B10DA1",
+    "#FBE426",
+    "#1CBE4F",
+    "#FA0087",
+    "#FC1CBF",
+    "#F7E1A0",
+    "#C075A6",
+    "#782AB6",
+    "#AAF400",
+    "#BDCDFF",
+    "#822E1C",
+    "#B5EFB5",
+    "#7ED7D1",
+    "#1C7F93",
+    "#D85FF7",
+    "#683B79",
+    "#66B0FF",
+    "#3B00FB"
+   ]
+  },
+  "colors__Alphabet__221": {
+   "name": "Alphabet",
+   "source": "Rpk{grDevices}",
+   "colors": [
+    "#AA0DFE",
+    "#3283FE",
+    "#85660D",
+    "#782AB6",
+    "#565656",
+    "#1C8356",
+    "#16FF32",
+    "#F7E1A0",
+    "#E2E2E2",
+    "#1CBE4F",
+    "#C4451C",
+    "#DEA0FD",
+    "#FE00FA",
+    "#325A9B",
+    "#FEAF16",
+    "#F8A19F",
+    "#90AD1C",
+    "#F6222E",
+    "#1CFFCE",
+    "#2ED9FF",
+    "#B10DA1",
+    "#C075A6",
+    "#FC1CBF",
+    "#B00068",
+    "#FBE426",
+    "#FA0087"
+   ]
+  },
+  "colors__Accent__222": {
+   "name": "Accent",
+   "source": "Rpk{RColorBrewer}",
+   "colors": [
+    "#7FC97F",
+    "#BEAED4",
+    "#FDC086",
+    "#FFFF99",
+    "#386CB0",
+    "#F0027F",
+    "#BF5B17",
+    "#666666"
+   ]
+  },
+  "colors__Dark2__223": {
+   "name": "Dark2",
+   "source": "Rpk{RColorBrewer}",
+   "colors": [
+    "#1B9E77",
+    "#D95F02",
+    "#7570B3",
+    "#E7298A",
+    "#66A61E",
+    "#E6AB02",
+    "#A6761D",
+    "#666666"
+   ]
+  },
+  "colors__Paired__224": {
+   "name": "Paired",
+   "source": "Rpk{RColorBrewer}",
+   "colors": [
+    "#A6CEE3",
+    "#1F78B4",
+    "#B2DF8A",
+    "#33A02C",
+    "#FB9A99",
+    "#E31A1C",
+    "#FDBF6F",
+    "#FF7F00",
+    "#CAB2D6",
+    "#6A3D9A",
+    "#FFFF99",
+    "#B15928"
+   ]
+  },
+  "colors__Pastel1__225": {
+   "name": "Pastel1",
+   "source": "Rpk{RColorBrewer}",
+   "colors": [
+    "#FBB4AE",
+    "#B3CDE3",
+    "#CCEBC5",
+    "#DECBE4",
+    "#FED9A6",
+    "#FFFFCC",
+    "#E5D8BD",
+    "#FDDAEC",
+    "#F2F2F2"
+   ]
+  },
+  "colors__Pastel2__226": {
+   "name": "Pastel2",
+   "source": "Rpk{RColorBrewer}",
+   "colors": [
+    "#B3E2CD",
+    "#FDCDAC",
+    "#CBD5E8",
+    "#F4CAE4",
+    "#E6F5C9",
+    "#FFF2AE",
+    "#F1E2CC",
+    "#CCCCCC"
+   ]
+  },
+  "colors__Set1__227": {
+   "name": "Set1",
+   "source": "Rpk{RColorBrewer}",
+   "colors": [
+    "#E41A1C",
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#FFFF33",
+    "#A65628",
+    "#F781BF",
+    "#999999"
+   ]
+  },
+  "colors__Set2__228": {
+   "name": "Set2",
+   "source": "Rpk{RColorBrewer}",
+   "colors": [
+    "#66C2A5",
+    "#FC8D62",
+    "#8DA0CB",
+    "#E78AC3",
+    "#A6D854",
+    "#FFD92F",
+    "#E5C494",
+    "#B3B3B3"
+   ]
+  },
+  "colors__Set3__229": {
+   "name": "Set3",
+   "source": "Rpk{RColorBrewer}",
+   "colors": [
+    "#8DD3C7",
+    "#FFFFB3",
+    "#BEBADA",
+    "#FB8072",
+    "#80B1D3",
+    "#FDB462",
+    "#B3DE69",
+    "#FCCDE5",
+    "#D9D9D9",
+    "#BC80BD",
+    "#CCEBC5",
+    "#FFED6F"
+   ]
+  },
+  "ltc__paloma__1": {
+   "name": "paloma",
+   "source": "ltc",
+   "colors": [
+    "#83AF9B",
+    "#C8C8A9",
+    "#F8DA8A",
+    "#F7BF95",
+    "#FE8CA1"
+   ]
+  },
+  "ltc__maya__2": {
+   "name": "maya",
+   "source": "ltc",
+   "colors": [
+    "#3D5A80",
+    "#98C1D9",
+    "#E0FBFC",
+    "#EE6C4D",
+    "#293241"
+   ]
+  },
+  "ltc__dora__3": {
+   "name": "dora",
+   "source": "ltc",
+   "colors": [
+    "#52777A",
+    "#542437",
+    "#C02942",
+    "#D95B43",
+    "#ECD078"
+   ]
+  },
+  "ltc__ploen__4": {
+   "name": "ploen",
+   "source": "ltc",
+   "colors": [
+    "#3F5671",
+    "#83A1C3",
+    "#CEB5C8",
+    "#FAC898",
+    "#B17776"
+   ]
+  },
+  "ltc__olga__5": {
+   "name": "olga",
+   "source": "ltc",
+   "colors": [
+    "#C9E3C2",
+    "#8BC8CB",
+    "#ECCD80",
+    "#F5AB70",
+    "#9C87A1"
+   ]
+  },
+  "ltc__mterese__6": {
+   "name": "mterese",
+   "source": "ltc",
+   "colors": [
+    "#F7DDAA",
+    "#FAC3AD",
+    "#F897A1",
+    "#9298BA",
+    "#9CBEED"
+   ]
+  },
+  "ltc__gaby__7": {
+   "name": "gaby",
+   "source": "ltc",
+   "colors": [
+    "#FCEAAB",
+    "#F1A890",
+    "#A8C4CC",
+    "#82A0C2",
+    "#85496F"
+   ]
+  },
+  "ltc__franscoise__8": {
+   "name": "franscoise",
+   "source": "ltc",
+   "colors": [
+    "#5980B1",
+    "#B96A8D",
+    "#A55062",
+    "#E05256",
+    "#E9A986"
+   ]
+  },
+  "ltc__fernande__9": {
+   "name": "fernande",
+   "source": "ltc",
+   "colors": [
+    "#FF7676",
+    "#F9D662",
+    "#7CAB7D",
+    "#75B7D1"
+   ]
+  },
+  "ltc__sylvie__10": {
+   "name": "sylvie",
+   "source": "ltc",
+   "colors": [
+    "#E8B961",
+    "#E88170",
+    "#C6BDE8",
+    "#5DB7C4",
+    "#FD95BC"
+   ]
+  },
+  "ltc__expevo__11": {
+   "name": "expevo",
+   "source": "ltc",
+   "colors": [
+    "#FC4E07",
+    "#E7B800",
+    "#00AFBB",
+    "#8B4769",
+    "#1D457F",
+    "#808080"
+   ]
+  },
+  "ltc__minou__12": {
+   "name": "minou",
+   "source": "ltc",
+   "colors": [
+    "#00798C",
+    "#D1495B",
+    "#EDAE49",
+    "#66A182",
+    "#2E4057",
+    "#8D96A3"
+   ]
+  },
+  "ltc__kiss__13": {
+   "name": "kiss",
+   "source": "ltc",
+   "colors": [
+    "#FF7C7E",
+    "#FEC300",
+    "#9E3F71",
+    "#31BCBA",
+    "#E20035"
+   ]
+  },
+  "ltc__hat__14": {
+   "name": "hat",
+   "source": "ltc",
+   "colors": [
+    "#EFB306",
+    "#EB990C",
+    "#E8351E",
+    "#CD023D",
+    "#852F88",
+    "#4E54AC",
+    "#0F8096",
+    "#7DB954",
+    "#17A769",
+    "#000000"
+   ]
+  },
+  "ltc__reading__15": {
+   "name": "reading",
+   "source": "ltc",
+   "colors": [
+    "#EFBC68",
+    "#919F89",
+    "#EDBDAE",
+    "#57717C",
+    "#5F97A4",
+    "#CAEAC8",
+    "#95A1AE",
+    "#C8CFD6"
+   ]
+  },
+  "ltc__alger__16": {
+   "name": "alger",
+   "source": "ltc",
+   "colors": [
+    "#000000",
+    "#1A5B5B",
+    "#ACC8BE",
+    "#F4AB5C",
+    "#D1422F"
+   ]
+  },
+  "ltc__trio1__17": {
+   "name": "trio1",
+   "source": "ltc",
+   "colors": [
+    "#0E7175",
+    "#FD7901",
+    "#C35BCA"
+   ]
+  },
+  "ltc__trio2__18": {
+   "name": "trio2",
+   "source": "ltc",
+   "colors": [
+    "#89973D",
+    "#E8B92F",
+    "#A45E41"
+   ]
+  },
+  "ltc__trio3__19": {
+   "name": "trio3",
+   "source": "ltc",
+   "colors": [
+    "#E69F00",
+    "#56B4E9",
+    "#009E73"
+   ]
+  },
+  "ltc__trio4__20": {
+   "name": "trio4",
+   "source": "ltc",
+   "colors": [
+    "#94475E",
+    "#364C54",
+    "#E5A11F"
+   ]
+  },
+  "ltc__heatmap0__21": {
+   "name": "heatmap0",
+   "source": "ltc",
+   "colors": [
+    "#001219",
+    "#005F73",
+    "#0A9396",
+    "#94D2BD",
+    "#E9D8A6",
+    "#EE9B00",
+    "#CA6702",
+    "#AE2012",
+    "#9B2226"
+   ]
+  },
+  "ltc__pantone23__22": {
+   "name": "pantone23",
+   "source": "ltc",
+   "colors": [
+    "#7A92A5",
+    "#1F2C43",
+    "#FFB000",
+    "#842C48",
+    "#46483D"
+   ]
+  },
+  "ltc__remains__23": {
+   "name": "remains",
+   "source": "ltc",
+   "colors": [
+    "#69326E",
+    "#EEEDC0",
+    "#FF6D1F",
+    "#EED455"
+   ]
+  },
+  "ltc__midnight__24": {
+   "name": "midnight",
+   "source": "ltc",
+   "colors": [
+    "#16232A",
+    "#FF5B04",
+    "#075056",
+    "#E4EEF0"
+   ]
+  },
+  "ltc__lincoln__25": {
+   "name": "lincoln",
+   "source": "ltc",
+   "colors": [
+    "#EEE9DF",
+    "#C9C1B1",
+    "#2C3B4D",
+    "#FFB162",
+    "#A35139",
+    "#1B2632"
+   ]
+  },
+  "ltc__luminaries__26": {
+   "name": "luminaries",
+   "source": "ltc",
+   "colors": [
+    "#FF5B04",
+    "#075056",
+    "#233038",
+    "#FDF6E3",
+    "#F4D47C",
+    "#D3DBDD"
+   ]
+  },
+  "ltc__seafarer__27": {
+   "name": "seafarer",
+   "source": "ltc",
+   "colors": [
+    "#013D5A",
+    "#FCF3E3",
+    "#BDD3CE",
+    "#708C69",
+    "#E4A25B"
+   ]
+  },
+  "ltc__shuggie__28": {
+   "name": "shuggie",
+   "source": "ltc",
+   "colors": [
+    "#5B5F8D",
+    "#9BB29E",
+    "#DA6B51",
+    "#F1DCBA",
+    "#484149"
+   ]
+  },
+  "ltc__heatmap1__29": {
+   "name": "heatmap1",
+   "source": "ltc",
+   "colors": [
+    "#4D7799",
+    "#7FA4C4",
+    "#C5C8D4",
+    "#D48E95",
+    "#B5515B"
+   ]
+  },
+  "ltc__heatmap2__30": {
+   "name": "heatmap2",
+   "source": "ltc",
+   "colors": [
+    "#CA0020",
+    "#F4A582",
+    "#F7F7F7",
+    "#92C5DE",
+    "#0571B0"
+   ]
+  },
+  "ltc__heatmap3__31": {
+   "name": "heatmap3",
+   "source": "ltc",
+   "colors": [
+    "#D7191C",
+    "#FDAE61",
+    "#FFFFBF",
+    "#ABD9E9",
+    "#2C7BB6"
+   ]
+  },
+  "ltc__casa_natal__32": {
+   "name": "casa_natal",
+   "source": "ltc",
+   "colors": [
+    "#245E55",
+    "#ED773C",
+    "#808BC5",
+    "#C63F3E",
+    "#EAC119",
+    "#EAA7C7",
+    "#9ED6DF",
+    "#1D1D1B",
+    "#EAE4DA"
+   ]
+  },
+  "ggpubfigs__bright_seven__1": {
+   "name": "bright_seven",
+   "source": "ggpubfigs",
+   "colors": [
+    "#4477AA",
+    "#228833",
+    "#AA3377",
+    "#BBBBBB",
+    "#66CCEE",
+    "#CCBB44",
+    "#EE6677"
+   ]
+  },
+  "ggpubfigs__contrast_three__2": {
+   "name": "contrast_three",
+   "source": "ggpubfigs",
+   "colors": [
+    "#004488",
+    "#BB5566",
+    "#DDAA33"
+   ]
+  },
+  "ggpubfigs__vibrant_seven__3": {
+   "name": "vibrant_seven",
+   "source": "ggpubfigs",
+   "colors": [
+    "#0077BB",
+    "#EE7733",
+    "#33BBEE",
+    "#CC3311",
+    "#009988",
+    "#EE3377",
+    "#BBBBBB"
+   ]
+  },
+  "ggpubfigs__muted_nine__4": {
+   "name": "muted_nine",
+   "source": "ggpubfigs",
+   "colors": [
+    "#332288",
+    "#117733",
+    "#CC6677",
+    "#88CCEE",
+    "#999933",
+    "#882255",
+    "#44AA99",
+    "#DDCC77",
+    "#AA4499"
+   ]
+  },
+  "ggpubfigs__nickel_five__5": {
+   "name": "nickel_five",
+   "source": "ggpubfigs",
+   "colors": [
+    "#648FFF",
+    "#FE6100",
+    "#785EF0",
+    "#FFB000",
+    "#DC267F"
+   ]
+  },
+  "ggpubfigs__ito_seven__6": {
+   "name": "ito_seven",
+   "source": "ggpubfigs",
+   "colors": [
+    "#0072B2",
+    "#D55E00",
+    "#009E73",
+    "#CC79A7",
+    "#56B4E9",
+    "#E69F00",
+    "#F0E442"
+   ]
+  },
+  "ggpubfigs__ibm_five__7": {
+   "name": "ibm_five",
+   "source": "ggpubfigs",
+   "colors": [
+    "#648FFF",
+    "#785EF0",
+    "#DC267F",
+    "#FE6100",
+    "#FFB000"
+   ]
+  },
+  "ggpubfigs__wong_eight__8": {
+   "name": "wong_eight",
+   "source": "ggpubfigs",
+   "colors": [
+    "#E69F00",
+    "#56B4E9",
+    "#009E73",
+    "#F0E442",
+    "#0072B2",
+    "#D55E00",
+    "#CC79A7",
+    "#000000"
+   ]
+  },
+  "ggpubfigs__tol_eight__9": {
+   "name": "tol_eight",
+   "source": "ggpubfigs",
+   "colors": [
+    "#332288",
+    "#117733",
+    "#44AA99",
+    "#88CCEE",
+    "#DDCC77",
+    "#CC6677",
+    "#AA4499",
+    "#882255"
+   ]
+  },
+  "ggpubfigs__zesty_four__10": {
+   "name": "zesty_four",
+   "source": "ggpubfigs",
+   "colors": [
+    "#F5793A",
+    "#A95AA1",
+    "#85C0F9",
+    "#0F2080"
+   ]
+  },
+  "ggpubfigs__retro_four__11": {
+   "name": "retro_four",
+   "source": "ggpubfigs",
+   "colors": [
+    "#601A4A",
+    "#EE442F",
+    "#63ACBE",
+    "#F9F4EC"
+   ]
+  },
+  "ggpubfigs__tableau_ten__12": {
+   "name": "tableau_ten",
+   "source": "ggpubfigs",
+   "colors": [
+    "#4E79A7",
+    "#F28E2B",
+    "#E15759",
+    "#76B7B2",
+    "#59A14F",
+    "#EDC948",
+    "#B07AA1",
+    "#FF9DA7",
+    "#9C755F",
+    "#BAB0AC"
+   ]
+  },
+  "ggpubfigs__glasbey_twelve__13": {
+   "name": "glasbey_twelve",
+   "source": "ggpubfigs",
+   "colors": [
+    "#0000FF",
+    "#FF0000",
+    "#00FF00",
+    "#000033",
+    "#FF00B6",
+    "#005300",
+    "#FFD300",
+    "#009FFF",
+    "#9A4D42",
+    "#00FFBE",
+    "#783FC1",
+    "#1F9698"
+   ]
+  },
+  "ggpubfigs__viridis_eight__14": {
+   "name": "viridis_eight",
+   "source": "ggpubfigs",
+   "colors": [
+    "#440154",
+    "#46337E",
+    "#365C8D",
+    "#277F8E",
+    "#1FA187",
+    "#4AC16D",
+    "#9FDA3A",
+    "#FDE725"
+   ]
+  },
+  "ggpubfigs__cividis_eight__15": {
+   "name": "cividis_eight",
+   "source": "ggpubfigs",
+   "colors": [
+    "#00204D",
+    "#16396D",
+    "#4B546C",
+    "#6C6E72",
+    "#8E8A79",
+    "#B3A772",
+    "#DBC761",
+    "#FFEA46"
+   ]
+  }
+ },
+ "colormaps": {
+  "cmasher__amber": {
+   "name": "amber",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#231215",
+    "#502528",
+    "#7d352e",
+    "#a64c27",
+    "#c46d1e",
+    "#dc9521",
+    "#eec236",
+    "#fbf357"
+   ]
+  },
+  "cmasher__amethyst": {
+   "name": "amethyst",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#201428",
+    "#472665",
+    "#6e2ab8",
+    "#745ce1",
+    "#7c8dd6",
+    "#99b5d5",
+    "#c3dcdf",
+    "#ffffff"
+   ]
+  },
+  "cmasher__apple": {
+   "name": "apple",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#2e0b14",
+    "#69051d",
+    "#912a05",
+    "#9f5f06",
+    "#9e902d",
+    "#8bc36a",
+    "#b3e3c2",
+    "#ffffff"
+   ]
+  },
+  "cmasher__arctic": {
+   "name": "arctic",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#171925",
+    "#2f3657",
+    "#3d5292",
+    "#3176c6",
+    "#519ac9",
+    "#89bbcf",
+    "#c3dce1",
+    "#ffffff"
+   ]
+  },
+  "cmasher__bubblegum": {
+   "name": "bubblegum",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#072238",
+    "#282f6b",
+    "#532fa2",
+    "#8325c4",
+    "#ae2dc6",
+    "#d047b7",
+    "#e76ca5",
+    "#f495a0",
+    "#fcbda6"
+   ]
+  },
+  "cmasher__chroma": {
+   "name": "chroma",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#0d0f54",
+    "#590274",
+    "#980456",
+    "#ba441e",
+    "#b58501",
+    "#80c73a",
+    "#82f0b4",
+    "#ffffff"
+   ]
+  },
+  "cmasher__copper": {
+   "name": "copper",
+   "source": "cmasher",
+   "type": "cyclic",
+   "colors": [
+    "#000000",
+    "#293647",
+    "#437383",
+    "#8eb0a4",
+    "#ecf0cd",
+    "#c89d7c",
+    "#905960",
+    "#442c40",
+    "#000000"
+   ]
+  },
+  "cmasher__cosmic": {
+   "name": "cosmic",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#1d1028",
+    "#421a6c",
+    "#6004cd",
+    "#4b56e5",
+    "#2d87db",
+    "#18afd7",
+    "#03d7d6",
+    "#5ffdd0"
+   ]
+  },
+  "cmasher__dusk": {
+   "name": "dusk",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#081626",
+    "#113534",
+    "#394d33",
+    "#6c5e27",
+    "#a46725",
+    "#de6b3f",
+    "#f28f89",
+    "#f1bfca"
+   ]
+  },
+  "cmasher__eclipse": {
+   "name": "eclipse",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#121826",
+    "#0f3956",
+    "#255961",
+    "#567269",
+    "#848b6e",
+    "#bca36b",
+    "#ecc159",
+    "#fef255"
+   ]
+  },
+  "cmasher__ember": {
+   "name": "ember",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#1e1123",
+    "#501a3e",
+    "#861545",
+    "#ba0d34",
+    "#db4018",
+    "#ec7601",
+    "#f3ab16",
+    "#f1e13e"
+   ]
+  },
+  "cmasher__emerald": {
+   "name": "emerald",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#11190f",
+    "#23371d",
+    "#2f5627",
+    "#2e772f",
+    "#0c9850",
+    "#28b783",
+    "#51d6b7",
+    "#77f7ee"
+   ]
+  },
+  "cmasher__emergency": {
+   "name": "emergency",
+   "source": "cmasher",
+   "type": "cyclic",
+   "colors": [
+    "#000000",
+    "#033d5c",
+    "#6663d6",
+    "#c5a2e1",
+    "#fefdfe",
+    "#de9bbd",
+    "#b94247",
+    "#562a02",
+    "#000000"
+   ]
+  },
+  "cmasher__fall": {
+   "name": "fall",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#24051d",
+    "#550142",
+    "#7f1a3b",
+    "#9f3d2b",
+    "#b86315",
+    "#c38d03",
+    "#c1bc5b",
+    "#d7deb5",
+    "#ffffff"
+   ]
+  },
+  "cmasher__flamingo": {
+   "name": "flamingo",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#2a1107",
+    "#5f1e0f",
+    "#991722",
+    "#cd0c5a",
+    "#e0559c",
+    "#e395c6",
+    "#e9cce3",
+    "#ffffff"
+   ]
+  },
+  "cmasher__freeze": {
+   "name": "freeze",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#1b162a",
+    "#382e69",
+    "#4746b9",
+    "#2572e0",
+    "#2b9dda",
+    "#6cc1d6",
+    "#b9dfe0",
+    "#ffffff"
+   ]
+  },
+  "cmasher__fusion": {
+   "name": "fusion",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#270412",
+    "#841031",
+    "#c15b20",
+    "#d3b275",
+    "#ffffff",
+    "#7fc5dc",
+    "#487fdc",
+    "#5c1bb5",
+    "#180a32"
+   ]
+  },
+  "cmasher__gem": {
+   "name": "gem",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#410206",
+    "#620334",
+    "#79136f",
+    "#8829b0",
+    "#884ce8",
+    "#7379fe",
+    "#57a3fc",
+    "#3cc8f7",
+    "#44e9ee"
+   ]
+  },
+  "cmasher__ghostlight": {
+   "name": "ghostlight",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#181529",
+    "#43265c",
+    "#654260",
+    "#7b6566",
+    "#8c886d",
+    "#97b171",
+    "#acda5e",
+    "#fef255"
+   ]
+  },
+  "cmasher__gothic": {
+   "name": "gothic",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#171731",
+    "#3c2482",
+    "#7805c9",
+    "#ad31c5",
+    "#ca67b7",
+    "#c8a2db",
+    "#cfd5f7",
+    "#ffffff"
+   ]
+  },
+  "cmasher__guppy": {
+   "name": "guppy",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#fa914f",
+    "#fd3913",
+    "#cc1349",
+    "#8d1f65",
+    "#580772",
+    "#6426d3",
+    "#366de8",
+    "#259fcb",
+    "#1eccbf"
+   ]
+  },
+  "cmasher__holly": {
+   "name": "holly",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#141401",
+    "#325211",
+    "#48904b",
+    "#a8c09f",
+    "#ffffff",
+    "#d5acaa",
+    "#b55f64",
+    "#702d4c",
+    "#1f0922"
+   ]
+  },
+  "cmasher__horizon": {
+   "name": "horizon",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#0d340b",
+    "#054f3a",
+    "#176668",
+    "#327c9a",
+    "#5a8fd1",
+    "#929ef8",
+    "#c2b8f4",
+    "#e2daf2",
+    "#ffffff"
+   ]
+  },
+  "cmasher__iceburn": {
+   "name": "iceburn",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#94f1f3",
+    "#37ace2",
+    "#3a64bc",
+    "#2a304e",
+    "#000000",
+    "#4c2326",
+    "#9e4526",
+    "#d68715",
+    "#f5de45"
+   ]
+  },
+  "cmasher__infinity": {
+   "name": "infinity",
+   "source": "cmasher",
+   "type": "cyclic",
+   "colors": [
+    "#580771",
+    "#4b45b2",
+    "#0e7da7",
+    "#37a48e",
+    "#96bf6a",
+    "#b9840e",
+    "#b84621",
+    "#8f2453",
+    "#590871"
+   ]
+  },
+  "cmasher__jungle": {
+   "name": "jungle",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#0b1e15",
+    "#0d4224",
+    "#046524",
+    "#2c8706",
+    "#729f3d",
+    "#a2bb7e",
+    "#d0dac0",
+    "#ffffff"
+   ]
+  },
+  "cmasher__lavender": {
+   "name": "lavender",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#22071f",
+    "#47025f",
+    "#4a2f8f",
+    "#3b5c92",
+    "#327d90",
+    "#229e8b",
+    "#1ec075",
+    "#77db46"
+   ]
+  },
+  "cmasher__lilac": {
+   "name": "lilac",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#001928",
+    "#1e2d6c",
+    "#593b84",
+    "#82537c",
+    "#a17173",
+    "#b2986d",
+    "#b1c672",
+    "#92fb7a"
+   ]
+  },
+  "cmasher__neon": {
+   "name": "neon",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#a70c03",
+    "#bb0f60",
+    "#c60ebe",
+    "#b057f7",
+    "#838ffd",
+    "#45b6ee",
+    "#0cd4cc",
+    "#42ec96",
+    "#8efe15"
+   ]
+  },
+  "cmasher__neutral": {
+   "name": "neutral",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#1a1919",
+    "#373737",
+    "#545353",
+    "#717171",
+    "#909090",
+    "#b1b1b1",
+    "#d6d6d6",
+    "#ffffff"
+   ]
+  },
+  "cmasher__nuclear": {
+   "name": "nuclear",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#14180d",
+    "#27361f",
+    "#32552f",
+    "#36753b",
+    "#329644",
+    "#2eba43",
+    "#57dc35",
+    "#97fc1a"
+   ]
+  },
+  "cmasher__ocean": {
+   "name": "ocean",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#1c0041",
+    "#262864",
+    "#254a7e",
+    "#276b8f",
+    "#388b9c",
+    "#58aaa7",
+    "#8ec6b6",
+    "#c9e0d6",
+    "#ffffff"
+   ]
+  },
+  "cmasher__pepper": {
+   "name": "pepper",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#3e0517",
+    "#660117",
+    "#7f2109",
+    "#8e4401",
+    "#966507",
+    "#978619",
+    "#90a82a",
+    "#7bcd30",
+    "#2df617"
+   ]
+  },
+  "cmasher__pride": {
+   "name": "pride",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#160e28",
+    "#24437a",
+    "#3d7e7e",
+    "#86b173",
+    "#f9dd29",
+    "#ed8314",
+    "#c1373a",
+    "#780154",
+    "#1f0a1a"
+   ]
+  },
+  "cmasher__prinsenvlag": {
+   "name": "prinsenvlag",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#aa5245",
+    "#d4711a",
+    "#daa73b",
+    "#e0d6a5",
+    "#ffffff",
+    "#abe3e2",
+    "#64c1e7",
+    "#6092eb",
+    "#6c6ca2"
+   ]
+  },
+  "cmasher__rainforest": {
+   "name": "rainforest",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#2b0437",
+    "#3a2090",
+    "#055c86",
+    "#0e8474",
+    "#46a74c",
+    "#b5b815",
+    "#f4ce94",
+    "#ffffff"
+   ]
+  },
+  "cmasher__redshift": {
+   "name": "redshift",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#94f1f3",
+    "#37ace2",
+    "#3a64bc",
+    "#2a304e",
+    "#000000",
+    "#4c231e",
+    "#a8363e",
+    "#de76a0",
+    "#fccdfc"
+   ]
+  },
+  "cmasher__sapphire": {
+   "name": "sapphire",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#15161f",
+    "#2c304a",
+    "#41487b",
+    "#4e62b2",
+    "#5b84bd",
+    "#75a5c7",
+    "#91c7d6",
+    "#adede8"
+   ]
+  },
+  "cmasher__savanna": {
+   "name": "savanna",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#071c29",
+    "#0b4039",
+    "#345f35",
+    "#6e7821",
+    "#b08809",
+    "#e2a05b",
+    "#f0ceb5",
+    "#ffffff"
+   ]
+  },
+  "cmasher__seasons": {
+   "name": "seasons",
+   "source": "cmasher",
+   "type": "cyclic",
+   "colors": [
+    "#000000",
+    "#263568",
+    "#26807e",
+    "#83c476",
+    "#fdfefd",
+    "#c9af5b",
+    "#b04f34",
+    "#5f1744",
+    "#000000"
+   ]
+  },
+  "cmasher__seaweed": {
+   "name": "seaweed",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#91f1fb",
+    "#50aad9",
+    "#49669c",
+    "#2c3145",
+    "#000000",
+    "#27361f",
+    "#36743b",
+    "#2eba43",
+    "#97fc1a"
+   ]
+  },
+  "cmasher__sepia": {
+   "name": "sepia",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#1d151e",
+    "#442a3f",
+    "#6c3f52",
+    "#905a5b",
+    "#ab7966",
+    "#bfa07f",
+    "#cfc9a7",
+    "#e4f4da"
+   ]
+  },
+  "cmasher__sunburst": {
+   "name": "sunburst",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#290f20",
+    "#601634",
+    "#9a102f",
+    "#cb270d",
+    "#dc6820",
+    "#e0a15e",
+    "#e2d5ad",
+    "#ffffff"
+   ]
+  },
+  "cmasher__swamp": {
+   "name": "swamp",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#171828",
+    "#1c3c4e",
+    "#156061",
+    "#178467",
+    "#42a661",
+    "#93c07a",
+    "#cbdcbd",
+    "#ffffff"
+   ]
+  },
+  "cmasher__torch": {
+   "name": "torch",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#031a39",
+    "#2c2497",
+    "#6b3d90",
+    "#a45087",
+    "#dd606c",
+    "#ff8d4e",
+    "#f5cd9d",
+    "#ffffff"
+   ]
+  },
+  "cmasher__toxic": {
+   "name": "toxic",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#19122b",
+    "#202f62",
+    "#1b5367",
+    "#197569",
+    "#06975f",
+    "#34b93a",
+    "#9acf39",
+    "#d9e691"
+   ]
+  },
+  "cmasher__tree": {
+   "name": "tree",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#200f07",
+    "#472305",
+    "#59420c",
+    "#5d642f",
+    "#59854f",
+    "#40ab60",
+    "#24d050",
+    "#37f611"
+   ]
+  },
+  "cmasher__tropical": {
+   "name": "tropical",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#900ea5",
+    "#b70681",
+    "#d2264f",
+    "#d95624",
+    "#cf8203",
+    "#b4aa21",
+    "#7ed05e",
+    "#2eecae",
+    "#44fcfc"
+   ]
+  },
+  "cmasher__viola": {
+   "name": "viola",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#1c0730",
+    "#533395",
+    "#5482bd",
+    "#85c5d3",
+    "#ffffff",
+    "#d3a9d2",
+    "#c048a8",
+    "#850a3c",
+    "#28040c"
+   ]
+  },
+  "cmasher__voltage": {
+   "name": "voltage",
+   "source": "cmasher",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#280f22",
+    "#59145c",
+    "#7e18ae",
+    "#8252e5",
+    "#7389fd",
+    "#79b9f8",
+    "#bbddf0",
+    "#ffffff"
+   ]
+  },
+  "cmasher__waterlily": {
+   "name": "waterlily",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#200237",
+    "#4d3990",
+    "#5083b9",
+    "#88c5d0",
+    "#ffffff",
+    "#97c69b",
+    "#389324",
+    "#424e15",
+    "#1b1006"
+   ]
+  },
+  "cmasher__watermelon": {
+   "name": "watermelon",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#97fc1a",
+    "#2eba43",
+    "#36743b",
+    "#27361f",
+    "#000000",
+    "#462726",
+    "#99464b",
+    "#d57d9e",
+    "#fbcff2"
+   ]
+  },
+  "cmasher__wildfire": {
+   "name": "wildfire",
+   "source": "cmasher",
+   "type": "diverging",
+   "colors": [
+    "#93fd2a",
+    "#2db77c",
+    "#14727f",
+    "#242e63",
+    "#000000",
+    "#531540",
+    "#ae2c41",
+    "#e57b20",
+    "#fcdc1f"
+   ]
+  },
+  "colorcet__circle_mgbm_67_c31": {
+   "name": "circle_mgbm_67_c31",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#d99185",
+    "#bf9e6f",
+    "#94ab73",
+    "#67b198",
+    "#42b1c2",
+    "#6fa9d7",
+    "#aa9bd3",
+    "#d190af",
+    "#da9086"
+   ]
+  },
+  "colorcet__cyclic-protanopic-deuteranopic_bwyk_16-96_c31": {
+   "name": "cyclic-protanopic-deuteranopic_bwyk_16-96_c31",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#3e87ea",
+    "#a5baf2",
+    "#ebeae9",
+    "#cbb87f",
+    "#9a8412",
+    "#635522",
+    "#2f2e2e",
+    "#3c5586",
+    "#3c85e8"
+   ]
+  },
+  "colorcet__cyclic-protanopic-deuteranopic_wywb_55-96_c33": {
+   "name": "cyclic-protanopic-deuteranopic_wywb_55-96_c33",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#eeedec",
+    "#ceba7e",
+    "#a38b02",
+    "#cdb97c",
+    "#ebeaeb",
+    "#a3baf7",
+    "#368cf8",
+    "#a3bbf7",
+    "#ededee"
+   ]
+  },
+  "colorcet__cyclic-tritanopic_cwrk_40-100_c20": {
+   "name": "cyclic-tritanopic_cwrk_40-100_c20",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#26bbd7",
+    "#a3ddec",
+    "#f9f8f8",
+    "#fac7bf",
+    "#e99488",
+    "#a77a73",
+    "#646464",
+    "#548d9a",
+    "#24bad6"
+   ]
+  },
+  "colorcet__cyclic-tritanopic_wrwc_70-100_c20": {
+   "name": "cyclic-tritanopic_wrwc_70-100_c20",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#fbfafa",
+    "#fccac2",
+    "#f39a8e",
+    "#fcc8c1",
+    "#f8f9f9",
+    "#a4dfed",
+    "#2cc2de",
+    "#a5dfee",
+    "#fafbfb"
+   ]
+  },
+  "colorcet__cyclic_bgrmb_35-70_c75": {
+   "name": "cyclic_bgrmb_35-70_c75",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#4731f2",
+    "#6b7d9e",
+    "#48b835",
+    "#927c05",
+    "#b41611",
+    "#e3347a",
+    "#fa63f1",
+    "#ae44fd",
+    "#4830f3"
+   ]
+  },
+  "colorcet__cyclic_grey_15-85_c0": {
+   "name": "cyclic_grey_15-85_c0",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#787878",
+    "#a4a4a4",
+    "#cacaca",
+    "#a3a3a3",
+    "#767676",
+    "#4d4d4d",
+    "#2d2d2d",
+    "#4d4d4d",
+    "#767676"
+   ]
+  },
+  "colorcet__cyclic_mrybm_35-75_c68": {
+   "name": "cyclic_mrybm_35-75_c68",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#f985f8",
+    "#ea4388",
+    "#b61b16",
+    "#cc6a05",
+    "#d0aa27",
+    "#5e8c91",
+    "#3c40ee",
+    "#936afa",
+    "#f785f9"
+   ]
+  },
+  "colorcet__cyclic_mybm_20-100_c48": {
+   "name": "cyclic_mybm_20-100_c48",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#c27f75",
+    "#d2bc65",
+    "#b6f069",
+    "#70d095",
+    "#359ead",
+    "#076bb4",
+    "#4438a8",
+    "#97488b",
+    "#c17d75"
+   ]
+  },
+  "colorcet__cyclic_mygbm_30-95_c78": {
+   "name": "cyclic_mygbm_30-95_c78",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#ef55f2",
+    "#fcb0a2",
+    "#f1ee35",
+    "#97d410",
+    "#32ad28",
+    "#3f7497",
+    "#2c24e9",
+    "#8f38fb",
+    "#ed53f3"
+   ]
+  },
+  "colorcet__cyclic_mygbm_50-90_c46": {
+   "name": "cyclic_mygbm_50-90_c46",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#e99495",
+    "#eeba73",
+    "#ccde63",
+    "#86d595",
+    "#3dbcc1",
+    "#079ede",
+    "#617de8",
+    "#bf7cc0",
+    "#e89397"
+   ]
+  },
+  "colorcet__cyclic_rygcbmr_50-90_c64": {
+   "name": "cyclic_rygcbmr_50-90_c64",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#f7371a",
+    "#ffb300",
+    "#99b800",
+    "#2ca751",
+    "#25e8eb",
+    "#2897ff",
+    "#aa9fff",
+    "#ffa5ba",
+    "#f7361d"
+   ]
+  },
+  "colorcet__cyclic_wrkbw_10-90_c43": {
+   "name": "cyclic_wrkbw_10-90_c43",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#e1d7da",
+    "#f0937a",
+    "#da3e21",
+    "#7c2e1c",
+    "#292226",
+    "#304286",
+    "#2f6ff5",
+    "#9ea5f4",
+    "#dfd7dc"
+   ]
+  },
+  "colorcet__cyclic_wrwbw_40-90_c42": {
+   "name": "cyclic_wrwbw_40-90_c42",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#dfd5d8",
+    "#e18870",
+    "#c93117",
+    "#e1866e",
+    "#dcd2d7",
+    "#9299e5",
+    "#1963e5",
+    "#929ae5",
+    "#ddd5da"
+   ]
+  },
+  "colorcet__cyclic_ymcgy_60-90_c67": {
+   "name": "cyclic_ymcgy_60-90_c67",
+   "source": "colorcet",
+   "type": "cyclic",
+   "colors": [
+    "#e9e419",
+    "#ff9e9d",
+    "#fc3ff7",
+    "#c3acfe",
+    "#3bf3f3",
+    "#33d28d",
+    "#23af18",
+    "#93cb00",
+    "#e7e512"
+   ]
+  },
+  "colorcet__diverging-isoluminant_cjm_75_c23": {
+   "name": "diverging-isoluminant_cjm_75_c23",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#00c9ff",
+    "#5dc5ee",
+    "#86c1dc",
+    "#a2bdca",
+    "#b8b8bb",
+    "#c7b3c3",
+    "#d4adce",
+    "#e1a6d9",
+    "#ed9ee4"
+   ]
+  },
+  "colorcet__diverging-isoluminant_cjm_75_c24": {
+   "name": "diverging-isoluminant_cjm_75_c24",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#00cbfe",
+    "#4fc6ed",
+    "#80c2db",
+    "#a0bdca",
+    "#b8b8bb",
+    "#c7b3c4",
+    "#d5accf",
+    "#e3a5da",
+    "#f09de6"
+   ]
+  },
+  "colorcet__diverging-isoluminant_cjo_70_c25": {
+   "name": "diverging-isoluminant_cjo_70_c25",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#00b6ff",
+    "#5cb3ec",
+    "#80b1d6",
+    "#99aec0",
+    "#acabab",
+    "#c1a59c",
+    "#d59f8c",
+    "#e6987d",
+    "#f6906d"
+   ]
+  },
+  "colorcet__diverging-linear-protanopic-deuteranopic_bjy_57-89_c34": {
+   "name": "diverging-linear-protanopic-deuteranopic_bjy_57-89_c34",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#0589fc",
+    "#6193ea",
+    "#859dd8",
+    "#9fa8c6",
+    "#b3b3b3",
+    "#c9bda0",
+    "#dcc88b",
+    "#eed374",
+    "#ffde59"
+   ]
+  },
+  "colorcet__diverging-linear_bjr_30-55_c53": {
+   "name": "diverging-linear_bjr_30-55_c53",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#002ad7",
+    "#3e3aba",
+    "#56499d",
+    "#615781",
+    "#656464",
+    "#935f51",
+    "#bb553c",
+    "#e04324",
+    "#ff1900"
+   ]
+  },
+  "colorcet__diverging-linear_bjy_30-90_c45": {
+   "name": "diverging-linear_bjy_30-90_c45",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#1431c1",
+    "#5149b6",
+    "#6d60aa",
+    "#81789e",
+    "#919190",
+    "#afa47d",
+    "#cbb966",
+    "#e4ce48",
+    "#fde409"
+   ]
+  },
+  "colorcet__diverging-protanopic-deuteranopic_bwy_60-95_c32": {
+   "name": "diverging-protanopic-deuteranopic_bwy_60-95_c32",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#3a90fe",
+    "#7da7fc",
+    "#a9bff9",
+    "#ced7f5",
+    "#ededec",
+    "#e2d7ba",
+    "#d2be85",
+    "#bea650",
+    "#a89008"
+   ]
+  },
+  "colorcet__diverging-rainbow_bgymr_45-85_c67": {
+   "name": "diverging-rainbow_bgymr_45-85_c67",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#085cf8",
+    "#329379",
+    "#67af1d",
+    "#b2c116",
+    "#f4cc1f",
+    "#fea16a",
+    "#fc6c9b",
+    "#f13778",
+    "#d70500"
+   ]
+  },
+  "colorcet__diverging-tritanopic_cwr_75-98_c20": {
+   "name": "diverging-tritanopic_cwr_75-98_c20",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#29cae7",
+    "#78d6ec",
+    "#a9e2f0",
+    "#d2edf5",
+    "#f7f7f7",
+    "#fde3df",
+    "#ffcdc5",
+    "#ffb7ac",
+    "#fda094"
+   ]
+  },
+  "colorcet__diverging_bkr_55-10_c35": {
+   "name": "diverging_bkr_55-10_c35",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#1981fa",
+    "#2f66bd",
+    "#314b82",
+    "#2a324c",
+    "#221f21",
+    "#4b2b25",
+    "#7c382e",
+    "#b04438",
+    "#e65041"
+   ]
+  },
+  "colorcet__diverging_bky_60-10_c30": {
+   "name": "diverging_bky_60-10_c30",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#0e94fa",
+    "#2c73bc",
+    "#305482",
+    "#2a364c",
+    "#212020",
+    "#3f3520",
+    "#645021",
+    "#8b6d20",
+    "#b38b1a"
+   ]
+  },
+  "colorcet__diverging_bwg_20-95_c41": {
+   "name": "diverging_bwg_20-95_c41",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#112d68",
+    "#2e58ac",
+    "#338de5",
+    "#78c3fb",
+    "#dfebec",
+    "#6dcdb0",
+    "#249d60",
+    "#166a22",
+    "#003a02"
+   ]
+  },
+  "colorcet__diverging_bwr_20-95_c54": {
+   "name": "diverging_bwr_20-95_c54",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#172972",
+    "#294ecf",
+    "#777ef4",
+    "#b9b4fa",
+    "#efe3e7",
+    "#fda593",
+    "#e95b46",
+    "#b90710",
+    "#660702"
+   ]
+  },
+  "colorcet__diverging_bwr_40-95_c42": {
+   "name": "diverging_bwr_40-95_c42",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#2151db",
+    "#7075e2",
+    "#a09ce8",
+    "#cac5ed",
+    "#eee7e9",
+    "#f0beb2",
+    "#e78c77",
+    "#d7583f",
+    "#c00206"
+   ]
+  },
+  "colorcet__diverging_bwr_55-98_c37": {
+   "name": "diverging_bwr_55-98_c37",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#2480ff",
+    "#799cfe",
+    "#aabafd",
+    "#d3d9fc",
+    "#f9f6f7",
+    "#fed0c5",
+    "#fba894",
+    "#f37e64",
+    "#e65037"
+   ]
+  },
+  "colorcet__diverging_cwm_80-100_c22": {
+   "name": "diverging_cwm_80-100_c22",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#00d9ff",
+    "#78e3ff",
+    "#adecff",
+    "#d8f6ff",
+    "#ffffff",
+    "#ffebfb",
+    "#fed7f8",
+    "#fcc2f4",
+    "#faaef0"
+   ]
+  },
+  "colorcet__diverging_gkr_60-10_c40": {
+   "name": "diverging_gkr_60-10_c40",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#36a616",
+    "#35811f",
+    "#305d21",
+    "#283b20",
+    "#23201d",
+    "#502d23",
+    "#873c2b",
+    "#c04a32",
+    "#fd5838"
+   ]
+  },
+  "colorcet__diverging_gwr_55-95_c38": {
+   "name": "diverging_gwr_55-95_c38",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#39970e",
+    "#6eae50",
+    "#9bc485",
+    "#c6daba",
+    "#eeeae6",
+    "#f9c9c2",
+    "#faa196",
+    "#f6786c",
+    "#ed4744"
+   ]
+  },
+  "colorcet__diverging_gwv_55-95_c39": {
+   "name": "diverging_gwv_55-95_c39",
+   "source": "colorcet",
+   "type": "diverging",
+   "colors": [
+    "#39970e",
+    "#6eae50",
+    "#9bc485",
+    "#c6daba",
+    "#ecebeb",
+    "#e5ccee",
+    "#d8a7ec",
+    "#c981e8",
+    "#b859e4"
+   ]
+  },
+  "colorcet__isoluminant_cgo_70_c39": {
+   "name": "isoluminant_cgo_70_c39",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#37b7ec",
+    "#48b9d0",
+    "#57bbb3",
+    "#6abb94",
+    "#87b876",
+    "#a8b164",
+    "#c6a85d",
+    "#e09d62",
+    "#f6906d"
+   ]
+  },
+  "colorcet__isoluminant_cgo_80_c38": {
+   "name": "isoluminant_cgo_80_c38",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#70d1ff",
+    "#73d4e9",
+    "#79d6ce",
+    "#85d7b1",
+    "#9cd594",
+    "#bbcf81",
+    "#d9c777",
+    "#f3bd77",
+    "#ffb281"
+   ]
+  },
+  "colorcet__isoluminant_cm_70_c39": {
+   "name": "isoluminant_cm_70_c39",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#14bae6",
+    "#56b5ea",
+    "#79afec",
+    "#97a8eb",
+    "#b3a1e5",
+    "#c99ad9",
+    "#dd94cb",
+    "#ee8cbc",
+    "#fe85ad"
+   ]
+  },
+  "colorcet__linear-protanopic-deuteranopic_kbjyw_5-95_c25": {
+   "name": "linear-protanopic-deuteranopic_kbjyw_5-95_c25",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#0e284d",
+    "#01417e",
+    "#435b8d",
+    "#7a7776",
+    "#a4935d",
+    "#c6b068",
+    "#e1d0a0",
+    "#f1f1f1"
+   ]
+  },
+  "colorcet__linear-protanopic-deuteranopic_kbw_5-95_c34": {
+   "name": "linear-protanopic-deuteranopic_kbw_5-95_c34",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#1f283d",
+    "#25416f",
+    "#235ba4",
+    "#0d77dd",
+    "#4d93fa",
+    "#92b1f8",
+    "#c5d0f5",
+    "#f1f1f1"
+   ]
+  },
+  "colorcet__linear-protanopic-deuteranopic_kbw_5-98_c40": {
+   "name": "linear-protanopic-deuteranopic_kbw_5-98_c40",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#15294a",
+    "#0f437e",
+    "#0c5eb0",
+    "#017be5",
+    "#7f98d4",
+    "#ccb771",
+    "#f8d739",
+    "#fcf9f3"
+   ]
+  },
+  "colorcet__linear-protanopic-deuteranopic_kyw_5-95_c49": {
+   "name": "linear-protanopic-deuteranopic_kyw_5-95_c49",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#2f280b",
+    "#4d4102",
+    "#6b5b02",
+    "#8b7702",
+    "#ab9202",
+    "#ceb001",
+    "#f1cf11",
+    "#f4f0e7"
+   ]
+  },
+  "colorcet__linear-tritanopic_kcw_5-95_c22": {
+   "name": "linear-tritanopic_kcw_5-95_c22",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#1b2b2f",
+    "#22464f",
+    "#256371",
+    "#248295",
+    "#20a1b9",
+    "#1fc2df",
+    "#6de0fa",
+    "#f1f1f1"
+   ]
+  },
+  "colorcet__linear-tritanopic_krjcw_5-95_c24": {
+   "name": "linear-tritanopic_krjcw_5-95_c24",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#491915",
+    "#732823",
+    "#834d46",
+    "#777779",
+    "#4d9eb1",
+    "#1dc2df",
+    "#8addf1",
+    "#f1f1f1"
+   ]
+  },
+  "colorcet__linear-tritanopic_krjcw_5-98_c46": {
+   "name": "linear-tritanopic_krjcw_5-98_c46",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#550d0c",
+    "#8b0214",
+    "#be0c21",
+    "#f21c2f",
+    "#e77871",
+    "#6fc3dc",
+    "#85e6fd",
+    "#f9f9f9"
+   ]
+  },
+  "colorcet__linear-tritanopic_krw_5-95_c46": {
+   "name": "linear-tritanopic_krw_5-95_c46",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#491915",
+    "#7f191a",
+    "#b51922",
+    "#e32e33",
+    "#f96157",
+    "#fe9588",
+    "#fcc3bb",
+    "#f1f1f1"
+   ]
+  },
+  "colorcet__linear_bgy_10-95_c74": {
+   "name": "linear_bgy_10-95_c74",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000c7d",
+    "#0022b0",
+    "#0046b8",
+    "#006c96",
+    "#1c8f62",
+    "#32af1e",
+    "#36d019",
+    "#9ae81c",
+    "#fff123"
+   ]
+  },
+  "colorcet__linear_bgyw_15-100_c67": {
+   "name": "linear_bgyw_15-100_c67",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#1b0084",
+    "#1c1cba",
+    "#2542d7",
+    "#36778d",
+    "#4d9c40",
+    "#7eb619",
+    "#c0cc23",
+    "#eee55a",
+    "#ffffff"
+   ]
+  },
+  "colorcet__linear_bgyw_15-100_c68": {
+   "name": "linear_bgyw_15-100_c68",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#1a0086",
+    "#1b1cbb",
+    "#2043d7",
+    "#2f788e",
+    "#4b9c41",
+    "#7eb619",
+    "#c0cc23",
+    "#eee55a",
+    "#ffffff"
+   ]
+  },
+  "colorcet__linear_bgyw_20-98_c66": {
+   "name": "linear_bgyw_20-98_c66",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#0500ac",
+    "#0e37b4",
+    "#065eae",
+    "#2c8279",
+    "#41a237",
+    "#79b90c",
+    "#bdcc09",
+    "#f0e133",
+    "#f9f9f9"
+   ]
+  },
+  "colorcet__linear_blue_95-50_c20": {
+   "name": "linear_blue_95-50_c20",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#f1f1f1",
+    "#d8e1ee",
+    "#c0d2eb",
+    "#a8c4e6",
+    "#93b5dc",
+    "#82a6cf",
+    "#7197c1",
+    "#5a89b8",
+    "#3b7cb2"
+   ]
+  },
+  "colorcet__linear_bmw_5-95_c86": {
+   "name": "linear_bmw_5-95_c86",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#00024b",
+    "#050690",
+    "#160fd5",
+    "#661cfb",
+    "#bb1cfe",
+    "#ef41fe",
+    "#fe83fd",
+    "#febafe",
+    "#feebfe"
+   ]
+  },
+  "colorcet__linear_bmw_5-95_c89": {
+   "name": "linear_bmw_5-95_c89",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000558",
+    "#0010a6",
+    "#001ceb",
+    "#5a1fff",
+    "#b81eff",
+    "#ef3fff",
+    "#ff81ff",
+    "#ffb9ff",
+    "#feebfe"
+   ]
+  },
+  "colorcet__linear_bmy_10-95_c71": {
+   "name": "linear_bmy_10-95_c71",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000f5d",
+    "#2e1a8a",
+    "#7d1191",
+    "#bb0c85",
+    "#e83371",
+    "#f96d52",
+    "#faa13d",
+    "#fccd3b",
+    "#f5f94e"
+   ]
+  },
+  "colorcet__linear_bmy_10-95_c78": {
+   "name": "linear_bmy_10-95_c78",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000c7d",
+    "#0016a8",
+    "#7e0896",
+    "#bd0086",
+    "#f11a75",
+    "#ff5a5d",
+    "#ff9839",
+    "#ffc71d",
+    "#fff123"
+   ]
+  },
+  "colorcet__linear_gow_60-85_c27": {
+   "name": "linear_gow_60-85_c27",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#669b90",
+    "#7ea281",
+    "#9ca676",
+    "#c2a66f",
+    "#d4ac6a",
+    "#d8b671",
+    "#d8c08f",
+    "#d7cab2",
+    "#d4d4d4"
+   ]
+  },
+  "colorcet__linear_gow_65-90_c35": {
+   "name": "linear_gow_65-90_c35",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#70ad5c",
+    "#98af60",
+    "#b9b164",
+    "#d5b368",
+    "#e6b86d",
+    "#e7c37c",
+    "#e6ce9c",
+    "#e5d8bf",
+    "#e2e2e2"
+   ]
+  },
+  "colorcet__linear_grey_0-100_c0": {
+   "name": "linear_grey_0-100_c0",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#212121",
+    "#3b3c3c",
+    "#595959",
+    "#777777",
+    "#979797",
+    "#b8b8b8",
+    "#dbdbdb",
+    "#ffffff"
+   ]
+  },
+  "colorcet__linear_grey_10-95_c0": {
+   "name": "linear_grey_10-95_c0",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#1b1b1b",
+    "#323232",
+    "#4a4a4a",
+    "#636363",
+    "#7e7e7e",
+    "#989898",
+    "#b5b5b5",
+    "#d2d2d2",
+    "#f1f1f1"
+   ]
+  },
+  "colorcet__linear_kbc_5-95_c73": {
+   "name": "linear_kbc_5-95_c73",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#00014e",
+    "#0f0190",
+    "#0c11d6",
+    "#2c3bfa",
+    "#2d6dfd",
+    "#3395fd",
+    "#2cbefc",
+    "#49e4f9",
+    "#b3fff6"
+   ]
+  },
+  "colorcet__linear_kbgoy_20-95_c57": {
+   "name": "linear_kbgoy_20-95_c57",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#303030",
+    "#423d7f",
+    "#3f51bc",
+    "#2977b7",
+    "#429a76",
+    "#94ad3b",
+    "#e4b613",
+    "#fed213",
+    "#f9f90a"
+   ]
+  },
+  "colorcet__linear_kbgyw_10-98_c63": {
+   "name": "linear_kbgyw_10-98_c63",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#1b1b1b",
+    "#201b95",
+    "#0740b8",
+    "#126c9f",
+    "#329355",
+    "#60b11d",
+    "#acc704",
+    "#ebde2b",
+    "#f9f9f9"
+   ]
+  },
+  "colorcet__linear_kbgyw_5-98_c62": {
+   "name": "linear_kbgyw_5-98_c62",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#211578",
+    "#0831b6",
+    "#065fac",
+    "#2f8a68",
+    "#55ac25",
+    "#a4c503",
+    "#e8dc28",
+    "#f9f9f9"
+   ]
+  },
+  "colorcet__linear_kgy_5-95_c69": {
+   "name": "linear_kgy_5-95_c69",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#011506",
+    "#093005",
+    "#0f4c05",
+    "#176a08",
+    "#1f8a0b",
+    "#27aa0f",
+    "#30cd13",
+    "#53ef16",
+    "#d8ff15"
+   ]
+  },
+  "colorcet__linear_kry_0-97_c73": {
+   "name": "linear_kry_0-97_c73",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#490100",
+    "#7a0200",
+    "#b00600",
+    "#e71000",
+    "#fb6000",
+    "#fe9c00",
+    "#ffcf00",
+    "#ffff00"
+   ]
+  },
+  "colorcet__linear_kry_5-95_c72": {
+   "name": "linear_kry_5-95_c72",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#560706",
+    "#880302",
+    "#ba0803",
+    "#ea2005",
+    "#ff5f0d",
+    "#fc9b18",
+    "#efd02e",
+    "#f7f909"
+   ]
+  },
+  "colorcet__linear_kry_5-98_c75": {
+   "name": "linear_kry_5-98_c75",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#5a0206",
+    "#8e0001",
+    "#c20000",
+    "#f60e00",
+    "#ff6000",
+    "#ff9e0d",
+    "#ffd016",
+    "#fffe1c"
+   ]
+  },
+  "colorcet__linear_kryw_0-100_c71": {
+   "name": "linear_kryw_0-100_c71",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#4b0100",
+    "#7e0200",
+    "#b40600",
+    "#ed1500",
+    "#ff6700",
+    "#ffa501",
+    "#ffd909",
+    "#ffffff"
+   ]
+  },
+  "colorcet__linear_kryw_5-100_c64": {
+   "name": "linear_kryw_5-100_c64",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#590606",
+    "#8d0302",
+    "#c20a03",
+    "#f32b06",
+    "#ff7110",
+    "#f8ad1f",
+    "#f6dc74",
+    "#ffffff"
+   ]
+  },
+  "colorcet__linear_kryw_5-100_c67": {
+   "name": "linear_kryw_5-100_c67",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#111111",
+    "#5b0206",
+    "#900001",
+    "#c50000",
+    "#f91500",
+    "#ff6802",
+    "#ffa50e",
+    "#ffd468",
+    "#ffffff"
+   ]
+  },
+  "colorcet__linear_ternary-blue_0-44_c57": {
+   "name": "linear_ternary-blue_0-44_c57",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#051030",
+    "#08194c",
+    "#0a2267",
+    "#0d2c84",
+    "#1035a1",
+    "#133fbf",
+    "#164adf",
+    "#1a54ff"
+   ]
+  },
+  "colorcet__linear_ternary-green_0-46_c42": {
+   "name": "linear_ternary-green_0-46_c42",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#001800",
+    "#002500",
+    "#003300",
+    "#004100",
+    "#005000",
+    "#005f00",
+    "#006f00",
+    "#008000"
+   ]
+  },
+  "colorcet__linear_ternary-red_0-50_c52": {
+   "name": "linear_ternary-red_0-50_c52",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#000000",
+    "#2b0800",
+    "#440d00",
+    "#5c1100",
+    "#761600",
+    "#901b00",
+    "#ac2000",
+    "#c82600",
+    "#e62b00"
+   ]
+  },
+  "colorcet__linear_wcmr_100-45_c42": {
+   "name": "linear_wcmr_100-45_c42",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#ffffff",
+    "#d8eefd",
+    "#bedaff",
+    "#b9c1fc",
+    "#c8a2eb",
+    "#dc80cc",
+    "#ea5899",
+    "#e7325a",
+    "#d0210e"
+   ]
+  },
+  "colorcet__linear_worb_100-25_c53": {
+   "name": "linear_worb_100-25_c53",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#ffffff",
+    "#f3e4af",
+    "#f4c183",
+    "#f5996b",
+    "#ef6f69",
+    "#df4674",
+    "#bd2287",
+    "#851d9a",
+    "#002aa8"
+   ]
+  },
+  "colorcet__linear_wyor_100-45_c55": {
+   "name": "linear_wyor_100-45_c55",
+   "source": "colorcet",
+   "type": "sequential",
+   "colors": [
+    "#ffffff",
+    "#eeefb6",
+    "#e7d988",
+    "#e5c163",
+    "#e3a644",
+    "#e28b2c",
+    "#e06d1d",
+    "#db4a19",
+    "#d50f1d"
+   ]
+  },
+  "colorcet__rainbow_bgyr_10-90_c83": {
+   "name": "rainbow_bgyr_10-90_c83",
+   "source": "colorcet",
+   "type": "rainbow",
+   "colors": [
+    "#04006c",
+    "#0b18c1",
+    "#1d50eb",
+    "#309b50",
+    "#8ac204",
+    "#e7df02",
+    "#fcac13",
+    "#fe5b0f",
+    "#d7050d"
+   ]
+  },
+  "colorcet__rainbow_bgyr_35-85_c72": {
+   "name": "rainbow_bgyr_35-85_c72",
+   "source": "colorcet",
+   "type": "rainbow",
+   "colors": [
+    "#0034f5",
+    "#00739d",
+    "#3f944e",
+    "#6aaf12",
+    "#b5c120",
+    "#f5cd2c",
+    "#ffa51d",
+    "#ff740a",
+    "#fd3000"
+   ]
+  },
+  "colorcet__rainbow_bgyr_35-85_c73": {
+   "name": "rainbow_bgyr_35-85_c73",
+   "source": "colorcet",
+   "type": "rainbow",
+   "colors": [
+    "#0035f9",
+    "#00739d",
+    "#3f944e",
+    "#6aaf0f",
+    "#b5c11b",
+    "#f5cd25",
+    "#ffa413",
+    "#ff7300",
+    "#ff2a00"
+   ]
+  },
+  "colorcet__rainbow_bgyrm_35-85_c69": {
+   "name": "rainbow_bgyrm_35-85_c69",
+   "source": "colorcet",
+   "type": "rainbow",
+   "colors": [
+    "#0030f5",
+    "#277a8b",
+    "#47a325",
+    "#a1bc18",
+    "#f1ca24",
+    "#f8a01d",
+    "#f16915",
+    "#fc656f",
+    "#fd92fa"
+   ]
+  },
+  "colorcet__rainbow_bgyrm_35-85_c71": {
+   "name": "rainbow_bgyrm_35-85_c71",
+   "source": "colorcet",
+   "type": "rainbow",
+   "colors": [
+    "#0035f9",
+    "#217b8b",
+    "#47a325",
+    "#a1bc18",
+    "#f2ca24",
+    "#fe9d19",
+    "#fc5f0e",
+    "#ff5d6c",
+    "#fd92fa"
+   ]
+  }
+ }
+}

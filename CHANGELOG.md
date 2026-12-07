@@ -5,6 +5,14 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [3.15.1] — 2026-12-07
+
+### Added
+- `config/palette_catalog.json`: compact index of 276 third-party palettes
+  (colors/ltc/ggpubfigs) and 133 colormaps (CMasher/colorcet), with source/licence metadata.
+- `palette_picker.py --list` now reports catalog counts; `--preset <catalog-key>` works in R/Python.
+- Plotting guide explains the difference between 8 curated defaults and the full catalog.
+
 ## [3.15.0] — 2026-12-07
 
 ### Added

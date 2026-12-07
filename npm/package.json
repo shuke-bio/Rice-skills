@@ -1,6 +1,6 @@
 {
   "name": "rice-skills",
-  "version": "3.15.0",
+  "version": "3.15.1",
   "description": "Installer for Rice-skills: an open-source rice multi-omics and breeding analysis toolkit (18 modules, 137 R/Python + 26 shell scripts).",
   "keywords": [
     "rice",

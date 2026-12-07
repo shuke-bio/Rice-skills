@@ -50,7 +50,25 @@ python scripts/utils/palette_picker.py --from-image ref.png --n 6
 对**你自己提供**的参考图做中位切分量化，提取主色；只提取颜色，不复制图形、
 文字或版式。这样可借鉴某篇论文的配色，而不涉及版权图复制。
 
-## 3. 期刊与图型预设
+## 3. 色板目录：8 套内置 + 276 套第三方 + 133 张连续色图
+
+`config/plot_presets.json` 里的 8 套是**内置默认**，便于快速选择。完整仓库还带：
+
+- `third_party/colors`：229 套顶刊/社区分类色（MIT）
+- `third_party/ltc`：32 套自然风分类色（MIT）
+- `third_party/ggpubfigs`：15 套色盲友好分类色（MIT）
+- `third_party/colormaps`：133 张连续色图（CMasher BSD-3-Clause + colorcet CC BY 4.0）
+
+为避免市场包超过 3 MB，市场版只带 `config/palette_catalog.json` 这个**紧凑索引**（276 + 133，保留名称/来源/许可证/代表色）；完整定义仍在完整版的 `third_party/`。
+
+```bash
+python scripts/utils/palette_picker.py --list          # 显示 276 / 133 数量与示例键
+python scripts/utils/palette_picker.py --preset colors__nameless__1
+python scripts/utils/palette_picker.py --preset ggpubfigs__bright_seven__1
+python scripts/utils/palette_picker.py --preset cmasher__amber
+```
+
+## 4. 期刊与图型预设
 
 | 风格 | 适用 |
 |---|---|
@@ -74,7 +92,7 @@ python scripts/utils/palette_picker.py --from-image ref.png --n 6
 | `box` / `bar` / `line` / `scatter` | NPG 分类色 |
 | `spatial` | viridis 连续色 |
 
-## 4. 在脚本中使用
+## 5. 在脚本中使用
 
 R：
 
@@ -91,16 +109,20 @@ from plot_theme import setup_nature_style, nature_palette
 setup_nature_style(style="NG", plot_type="volcano")
 ```
 
-## 5. 环境变量（不改文件）
+## 6. 环境变量（不改文件）
 
 ```bash
-export RICE_PLOT_STYLE=PC            # 期刊风格
+export RICE_PLOT_STYLE=PC            # 期刊规格
 export RICE_PLOT_TYPE=heatmap        # 图型
+export RICE_PLOT_PRESET=ggpubfigs__bright_seven__1   # 目录色板/色图键
 export RICE_USER_PALETTE=/path/user_palette.json
 export RICE_PLOT_PRESETS=/path/plot_presets.json
+export RICE_PALETTE_CATALOG=/path/palette_catalog.json
 ```
 
-## 6. 关于“自动检索文献图并仿制”
+`RICE_PLOT_PRESET` 会直接改变所有使用主题的 R/Python 图的分类色；已用 `config/user_palette.json` 时，显式 preset 优先。
+
+## 7. 关于“自动检索文献图并仿制”
 
 不实现自动抓取/复制文献图：多数图受版权保护，且自动仿制容易产生错误版式。
 本仓库提供两条合规路径：
@@ -110,7 +132,7 @@ export RICE_PLOT_PRESETS=/path/plot_presets.json
 
 如果后续需要“按图注/期刊自动推荐风格”，可以基于 DOI 元数据做规则推荐，但不下载或复刻原图。
 
-## 7. 推荐检查清单
+## 8. 推荐检查清单
 
 - 矢量 PDF/SVG 优先；位图 ≥300 dpi；
 - 字体统一 Arial/Helvetica，最小 7 pt；

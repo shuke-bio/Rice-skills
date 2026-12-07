@@ -32,6 +32,7 @@ from plot_theme import (
     get_plot_colors,
     get_style,
     load_presets,
+    load_catalog,
 )
 
 
@@ -155,8 +156,23 @@ def main() -> None:
     if args.list:
         print("styles:", ", ".join(presets["styles"]))
         print("plot types:", ", ".join(presets["plot_types"]))
-        print("palettes:", ", ".join(presets["palettes"]))
+        print("built-in palettes:", ", ".join(presets["palettes"]))
+        try:
+            cat = load_catalog()
+            print(f"catalog palettes: {len(cat.get('palettes', {}))} (use --preset <key>)")
+            print(f"catalog colormaps: {len(cat.get('colormaps', {}))} (use --preset <key>)")
+            print("catalog examples:", ", ".join(list(cat.get("palettes", {}))[:6]))
+        except Exception as exc:
+            print("catalog unavailable:", exc)
         return
+
+    if args.preset:
+        cat = load_catalog()
+        if args.preset not in cat.get("palettes", {}) and args.preset not in cat.get("colormaps", {}):
+            raise SystemExit(
+                f"Unknown catalog preset '{args.preset}'. Use --list to see examples, "
+                "or a built-in name such as npg/okabe_ito."
+            )
 
     if args.from_image:
         colors = _from_image(Path(args.from_image), args.n)

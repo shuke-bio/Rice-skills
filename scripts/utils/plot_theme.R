@@ -125,6 +125,10 @@ rice_presets <- local({
 rice_style <- function(style = NULL) {
   p <- rice_presets()
   up <- rice_user_palette()
+  if (is.null(style)) {
+    env_style <- Sys.getenv("RICE_PLOT_STYLE", unset = "")
+    if (nzchar(env_style)) style <- env_style
+  }
   if (is.null(style) && !is.null(up$style)) style <- up$style
   key <- if (is.null(style)) p$default_style else style
   key <- if (!is.null(p$style_aliases[[key]])) p$style_aliases[[key]] else key
@@ -135,13 +139,59 @@ rice_style <- function(style = NULL) {
   p$styles[[key]]
 }
 
+#' Locate/load the compact third-party palette catalog.
+rice_find_catalog <- function(path = NULL) {
+  if (!is.null(path) && nzchar(path)) {
+    if (!file.exists(path)) stop("Palette catalog not found: ", path, call. = FALSE)
+    return(normalizePath(path, mustWork = TRUE))
+  }
+  env <- Sys.getenv("RICE_PALETTE_CATALOG", unset = "")
+  if (nzchar(env) && file.exists(env)) return(normalizePath(env, mustWork = TRUE))
+  d <- getwd()
+  for (i in 0:4) {
+    candidate <- file.path(d, "config", "palette_catalog.json")
+    if (file.exists(candidate)) return(normalizePath(candidate, mustWork = TRUE))
+    parent <- dirname(d)
+    if (identical(parent, d)) break
+    d <- parent
+  }
+  stop("Could not locate config/palette_catalog.json.", call. = FALSE)
+}
+
+rice_catalog <- local({
+  cache <- NULL
+  function(path = NULL) {
+    if (is.null(path) && !is.null(cache)) return(cache)
+    p <- jsonlite::fromJSON(rice_find_catalog(path), simplifyVector = FALSE)
+    if (is.null(path)) cache <<- p
+    p
+  }
+})
+
 #' Return categorical colours for a plot type or named preset.
 rice_plot_colors <- function(plot_type = NULL, preset = NULL, n = NULL) {
   p <- rice_presets()
   up <- rice_user_palette()
+  if (is.null(preset)) {
+    env_preset <- Sys.getenv("RICE_PLOT_PRESET", unset = "")
+    if (nzchar(env_preset)) preset <- env_preset
+  }
   if (is.null(preset) && !is.null(up$colors)) {
     cols <- as.character(unlist(up$colors))
     return(if (is.null(n)) cols else utils::head(cols, max(1, n)))
+  }
+  if (!is.null(preset)) {
+    cat <- tryCatch(rice_catalog(), error = function(e) NULL)
+    if (!is.null(cat)) {
+      if (!is.null(cat$palettes[[preset]]$colors)) {
+        cols <- as.character(unlist(cat$palettes[[preset]]$colors))
+        return(if (is.null(n)) cols else utils::head(cols, max(1, n)))
+      }
+      if (!is.null(cat$colormaps[[preset]]$colors)) {
+        cols <- as.character(unlist(cat$colormaps[[preset]]$colors))
+        return(if (is.null(n)) cols else utils::head(cols, max(1, n)))
+      }
+    }
   }
   pt <- if (is.null(plot_type)) Sys.getenv("RICE_PLOT_TYPE", unset = "default") else plot_type
   spec <- p$plot_types[[pt]]

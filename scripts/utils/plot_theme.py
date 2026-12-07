@@ -37,6 +37,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 
 PALETTE_FILENAME = "nature_palette.json"
 PRESET_FILENAME = "plot_presets.json"
+CATALOG_FILENAME = "palette_catalog.json"
 USER_PALETTE_FILENAME = "user_palette.json"
 DEFAULT_FORMATS = ("pdf", "tiff", "png")
 _PALETTE_CACHE: dict | None = None
@@ -123,6 +124,33 @@ def load_presets(path: str | os.PathLike | None = None) -> dict:
     return presets
 
 
+def find_catalog(path: str | os.PathLike | None = None) -> Path:
+    """Locate config/palette_catalog.json (compact third-party palette index)."""
+    if path is not None:
+        p = Path(path)
+        if not p.is_file():
+            raise FileNotFoundError(f"Palette catalog not found: {path}")
+        return p.resolve()
+    env = os.environ.get("RICE_PALETTE_CATALOG", "")
+    if env and Path(env).is_file():
+        return Path(env).resolve()
+    current = Path.cwd()
+    for _ in range(5):
+        candidate = current / "config" / CATALOG_FILENAME
+        if candidate.is_file():
+            return candidate.resolve()
+        if current.parent == current:
+            break
+        current = current.parent
+    raise FileNotFoundError("Could not locate config/palette_catalog.json.")
+
+
+def load_catalog(path: str | os.PathLike | None = None) -> dict:
+    """Load the compact third-party palette/colormap index."""
+    with open(find_catalog(path), "r", encoding="utf-8") as handle:
+        return json.load(handle)
+
+
 def _user_palette_path() -> Path | None:
     env = os.environ.get("RICE_USER_PALETTE", "")
     if env and Path(env).is_file():
@@ -200,10 +228,22 @@ def get_plot_colors(
 ) -> list[str]:
     """Return categorical colours for a plot type or named preset."""
     presets = load_presets()
+    preset = preset or os.environ.get("RICE_PLOT_PRESET") or None
     user = _read_user_palette()
     if preset is None and user.get("colors"):
         colors = list(user["colors"])
         return colors if n is None else colors[: max(1, n)]
+    if preset:
+        try:
+            cat = load_catalog()
+            if preset in cat.get("palettes", {}):
+                colors = list(cat["palettes"][preset]["colors"])
+                return colors if n is None else colors[: max(1, n)]
+            if preset in cat.get("colormaps", {}):
+                colors = list(cat["colormaps"][preset]["colors"])
+                return colors if n is None else colors[: max(1, n)]
+        except Exception:
+            pass
     ptype = (plot_type or "default").lower()
     spec = presets.get("plot_types", {}).get(ptype, {})
     key = preset or spec.get("palette") or presets.get("default_palette", "npg")
@@ -242,6 +282,10 @@ def setup_nature_style(
     """
     palette = load_palette()
     user = _read_user_palette()
+    if style is None:
+        style = os.environ.get("RICE_PLOT_STYLE") or user.get("style")
+    if plot_type is None:
+        plot_type = os.environ.get("RICE_PLOT_TYPE") or user.get("plot_type")
     if style is None and user.get("style"):
         style = user["style"]
     if plot_type is None and user.get("plot_type"):
