@@ -16,8 +16,8 @@ Pangenome · QTL · Proteomics · Epigenomics · Phenomics · Single-cell · Spa
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Wiki](https://img.shields.io/badge/wiki-Rice--skills-blue)](https://github.com/shuke-bio/Rice-skills/wiki)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23586529.svg)](https://doi.org/10.5281/zenodo.23586529)
-[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.15.2.zip)
-![Version](https://img.shields.io/badge/version-3.15.2-brightgreen)
+[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.16.0.zip)
+![Version](https://img.shields.io/badge/version-3.16.0-brightgreen)
 ![Modules](https://img.shields.io/badge/modules-18-purple)
 ![Scripts](https://img.shields.io/badge/scripts-137-teal)
 ![Skills](https://img.shields.io/badge/curated%20skills-541-orange)
@@ -173,6 +173,8 @@ npx skills add shuke-bio/Rice-skills --skill rice-skills --yes --copy
 git clone https://github.com/shuke-bio/Rice-skills.git
 cd Rice-skills
 conda env create -f environment.yml && conda activate rice-skills   # optional, for running scripts
+# No R/Python/conda? install/bootstrap.sh (macOS/Linux) or install/bootstrap.ps1 (Windows)
+# installs a private Miniforge runtime, then creates the same environment.
 ```
 
 **C. Point your agent at it** — paste the repo link into Claude / Codex / any
@@ -302,7 +304,7 @@ automatically.
   see `docs/references/literature_2026_update.md`
 - **v3.14.0 additions**: GenoBridge prediction-gated GWAS, panvaR fine-mapping,
   CellART spatial segmentation/annotation and RankMap reference mapping
-- **v3.15.2 additions**: journal presets (NG/NC/PBJ/PC/NP/JIPB/TPJ/PCE/PP), 276 catalog palettes + 133 colormaps, plot-type palettes,
+- **v3.16.0 additions**: journal presets (NG/NC/PBJ/PC/NP/JIPB/TPJ/PCE/PP), 276 catalog palettes + 133 colormaps, plot-type palettes,
   interactive colour picker and user palette override; see `docs/plotting_style_guide.md`
 - **P2 also includes** pangenome graph visualization (`pangenome/09_graph_visualize.sh`, odgi)
 - **Molecular lab companion**: rice CRISPR knockout reference + molecular protocols

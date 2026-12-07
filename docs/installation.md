@@ -2,6 +2,48 @@
 
 本文说明如何搭建 Rice-skills 的运行环境：conda 一键安装（推荐）、手工安装、以及常见故障排查。
 
+## 0. 完全新手：一键安装 R + Python（无需预装）
+
+如果电脑上没有 R、Python 或 conda，用引导脚本安装一个**私有 Miniforge 运行时**（自带 Python 和 R），再创建 `rice-skills` 环境。**不需要管理员权限**，不会永久修改系统 PATH。
+
+### Windows（PowerShell）
+
+```powershell
+powershell -ExecutionPolicy Bypass -File install/bootstrap.ps1 -Check
+powershell -ExecutionPolicy Bypass -File install/bootstrap.ps1
+```
+
+### macOS / Linux（bash）
+
+```bash
+bash install/bootstrap.sh --check
+bash install/bootstrap.sh
+```
+
+脚本会：
+
+1. 检查现有 conda；没有则下载 Miniforge 到 `~/.rice-skills-runtime`；
+2. 用 `environment.yml` 创建 `rice-skills` 环境（Python 3.11 + R 4.3 + 核心包）；
+3. 验证 Python/R 版本，并写 `runtime/bootstrap_report.json`。
+
+| 项 | 说明 |
+|---|---|
+| 磁盘 | 约 8 GB |
+| 时间 | 20–60 分钟（取决于网络） |
+| 权限 | 普通用户即可，无需管理员 |
+| 确认 | 默认先询问；`--yes` / `-Yes` 才无人值守 |
+| 网络 | 需访问 GitHub / conda-forge / CRAN / Bioconductor |
+| 自定义 | `--prefix` / `-Prefix` 指定目录；`--url` / `-InstallerUrl` 指定镜像 |
+
+安装完成后按脚本输出的命令激活：
+
+```bash
+source "$HOME/.rice-skills-runtime/etc/profile.d/conda.sh"
+conda activate rice-skills
+```
+
+> 重要：**分析脚本不会在运行中静默安装系统软件**。`scripts/plan/04_check_deps.py` 只检测并提示；安装必须由用户显式运行上面的 bootstrap，或在对话中明确同意。
+
 ## 0. 三条安装路线（先选一条）
 
 | 路线 | 适用 | 命令 / 操作 |

@@ -5,6 +5,18 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [3.16.0] — 2026-12-07
+
+### Added
+- `install/bootstrap.sh` and `install/bootstrap.ps1`: private Miniforge runtime
+  installer for users without R/Python/conda; creates the `rice-skills` environment.
+- `-Check`/`--check` mode; confirmation before download; no admin rights; no
+  permanent PATH changes; writes `runtime/bootstrap_report.json`.
+- Installation guide and README quick start document the one-command route.
+
+### Notes
+- Analysis scripts never install system software silently; dependency checks only report.
+
 ## [3.15.2] — 2026-12-07
 
 ### Changed
