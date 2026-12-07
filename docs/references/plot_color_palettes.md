@@ -12,7 +12,7 @@
 
 ## 1. 适用场景
 
-- 为本库所有 ggplot2 出版图（模块默认 300 dpi CNS 级输出）选择**离散分组色**
+- 为本库所有 ggplot2 出版图（模块默认 600 dpi CNS 级输出）选择**离散分组色**
 -  VOLCANO/MA/热图/散点/箱线/富集条形图等需要 3–10 个可区分颜色时的取色
 -  投稿前统一全文图表色系（同一项目固定 1–2 套 palette，避免一栏一色）
 -  Quick-look 的连续型数据（表达量、pH、海拔）选 sequential/diverging 色系
@@ -108,7 +108,7 @@ shiny::runApp("third_party/colors")
   `scripts/utils/plot_theme.R` + `config/nature_palette.json`，Python 侧对应
   `scripts/utils/plot_theme.py`
 - 需要 CNS 级排版时配合：白底、Arial/Helvetica 或按要求字体（见默认出图规范）、
-  300 dpi、色块图例置于轴外侧
+  600 dpi、色块图例置于轴外侧
 
 ## 7. 许可与引用
 

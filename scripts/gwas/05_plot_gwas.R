@@ -15,7 +15,7 @@
 #       --snp-info demo_data/genomics/snp_info.csv \
 #       --outdir results/gwas/05_figures
 #
-# Outputs (each PDF + TIFF + PNG @300 dpi):
+# Outputs (each PDF + TIFF + PNG @600 dpi):
 #   manhattan.{pdf,tiff,png} / qq.{pdf,tiff,png}
 #   fig_gwas_overview.{pdf,tiff,png}   (requires patchwork; else two files)
 #   run_info.txt

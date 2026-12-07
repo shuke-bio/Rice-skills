@@ -210,11 +210,11 @@ plot_class_upset <- function(diff_df, counts, top_n, outdir) {
     out <- paste0(stem, ".", fmt)
     if (fmt == "tiff") {
       grDevices::tiff(out, width = mm_to_inch(89), height = mm_to_inch(100),
-                      units = "in", res = 300, compression = "lzw")
+                      units = "in", res = 600, compression = "lzw")
     } else if (fmt == "pdf") {
       grDevices::pdf(out, width = mm_to_inch(89), height = mm_to_inch(100))
     } else {
-      grDevices::png(out, width = mm_to_inch(89), height = mm_to_inch(100), units = "in", res = 300)
+      grDevices::png(out, width = mm_to_inch(89), height = mm_to_inch(100), units = "in", res = 600)
     }
     print(UpSetR::upset(UpSetR::fromList(input_list), order.by = "freq",
                         main.bar.color = rice_palette()$series12[1],

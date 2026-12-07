@@ -5,6 +5,14 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [3.15.2] — 2026-12-07
+
+### Changed
+- Default figure raster export raised from 300 to 600 dpi (PDF/TIFF/PNG).
+- `config/nature_palette.json` and all journal presets: `dpi_raster = 600`.
+- R `ggsave` path now forwards `dpi` for PNG as well as TIFF.
+- Scripts with hard-coded `dpi=300`/`res=300` updated to 600.
+
 ## [3.15.1] — 2026-12-07
 
 ### Added

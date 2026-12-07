@@ -161,7 +161,7 @@ read_sample_metadata <- function(path, what) {
   df
 }
 
-#' Save a pheatmap object (class "pheatmap") in PDF + TIFF + PNG (300 dpi).
+#' Save a pheatmap object (class "pheatmap") in PDF + TIFF + PNG (600 dpi).
 save_pheatmap <- function(p, file_stem, width_mm, height_mm) {
   w_in <- mm_to_inch(width_mm)
   h_in <- mm_to_inch(height_mm)
@@ -170,9 +170,9 @@ save_pheatmap <- function(p, file_stem, width_mm, height_mm) {
     if (f == "pdf") {
       grDevices::pdf(out, width = w_in, height = h_in)
     } else if (f == "png") {
-      grDevices::png(out, width = w_in, height = h_in, units = "in", res = 300)
+      grDevices::png(out, width = w_in, height = h_in, units = "in", res = 600)
     } else {
-      grDevices::tiff(out, width = w_in, height = h_in, units = "in", res = 300,
+      grDevices::tiff(out, width = w_in, height = h_in, units = "in", res = 600,
                       compression = "lzw")
     }
     grid::grid.draw(p$gtable)
@@ -582,10 +582,10 @@ if (nrow(edges) == 0) {
     if (f == "pdf") {
       grDevices::pdf(out, width = mm_to_inch(180), height = mm_to_inch(120))
     } else if (f == "png") {
-      grDevices::png(out, width = mm_to_inch(180), height = mm_to_inch(120), units = "in", res = 300)
+      grDevices::png(out, width = mm_to_inch(180), height = mm_to_inch(120), units = "in", res = 600)
     } else {
       grDevices::tiff(out, width = mm_to_inch(180), height = mm_to_inch(120),
-                      units = "in", res = 300, compression = "lzw")
+                      units = "in", res = 600, compression = "lzw")
     }
     draw_network()
     grDevices::dev.off()

@@ -216,9 +216,9 @@ save_plot_output <- function(x, file_stem, width_mm = 89, height_mm = 89) {
     if (f == "pdf") {
       grDevices::pdf(out, width = w_in, height = h_in)
     } else if (f == "png") {
-      grDevices::png(out, width = w_in, height = h_in, units = "in", res = 300)
+      grDevices::png(out, width = w_in, height = h_in, units = "in", res = 600)
     } else {
-      grDevices::tiff(out, width = w_in, height = h_in, units = "in", res = 300,
+      grDevices::tiff(out, width = w_in, height = h_in, units = "in", res = 600,
                       compression = "lzw")
     }
     res <- x()

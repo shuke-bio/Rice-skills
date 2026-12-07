@@ -20,8 +20,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Wiki](https://img.shields.io/badge/wiki-Rice--skills-blue)](https://github.com/shuke-bio/Rice-skills/wiki)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23586529.svg)](https://doi.org/10.5281/zenodo.23586529)
-[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.15.1.zip)
-![Version](https://img.shields.io/badge/version-3.15.1-brightgreen)
+[![Download ZIP](https://img.shields.io/badge/download-ZIP-success.svg)](https://github.com/shuke-bio/Rice-skills/archive/refs/tags/v3.15.2.zip)
+![Version](https://img.shields.io/badge/version-3.15.2-brightgreen)
 ![Modules](https://img.shields.io/badge/modules-18-purple)
 ![Scripts](https://img.shields.io/badge/scripts-137-teal)
 ![Skills](https://img.shields.io/badge/curated%20skills-541-orange)
@@ -132,7 +132,7 @@ with CNS-grade figures. See `docs/` for full documentation (Chinese).
 - 实验协议：敲除构建、DNA 提取、编辑鉴定、LUC/GUS 检测……
 
 **默认自动（无需额外指令）**
-- CNS 级图表——统一调色板，PDF / TIFF / PNG 300 dpi，每个分析脚本跑完自动出图（绘图技能按图表类型自动路由）
+- CNS 级图表——统一调色板，PDF / TIFF / PNG 600 dpi，每个分析脚本跑完自动出图（绘图技能按图表类型自动路由）
 - 结果解读与总结（关键发现、统计口径、结论边界）
 
 **按需加载（你明确要求才触发，不强制路由）**
@@ -161,7 +161,7 @@ with CNS-grade figures. See `docs/` for full documentation (Chinese).
 - **v3.3.2 新增（文献方法落地）**：MeNet 多环境基因组预测 · ELMERF 耐盐 RGB 表型 · Chloro-Count 叶绿体计数 · AnnoSINE SINE 注释 · Oryza 属泛基因组阶段运行器；70 条文献的 S/A1/A2/A3/B 分级索引见 `docs/references/literature_methods_2022_2026.md`
 - **v3.3.3 新增（决策层）**：数据契约 + 10 张场景卡 + 三档方案生成器（含阻断项）+ 数据体检 + 22 张方法卡 + 10 张英文场景卡，文献仅取 A1–A3 白名单；见 `docs/decision/`
 - **v3.3.4 新增（依赖体检）**：`scripts/plan/04_check_deps.py` 扫描所选档位的脚本，列出缺失的 R/Python 包与外部工具及安装命令，**经你确认后**才安装并复检；系统工具不自动安装
-- **v3.3.5 新增（方案确认闸门）**：每档方案附**图形方案**（图名/类型/85–170 mm/300 dpi/PDF+TIFF+PNG/生成脚本）；`scripts/plan/05_run_plan.py` 输出确认单，**用户确认前拒绝执行**（`approval.json` 记录方案哈希），执行前自动做依赖体检
+- **v3.3.5 新增（方案确认闸门）**：每档方案附**图形方案**（图名/类型/85–170 mm/600 dpi/PDF+TIFF+PNG/生成脚本）；`scripts/plan/05_run_plan.py` 输出确认单，**用户确认前拒绝执行**（`approval.json` 记录方案哈希），执行前自动做依赖体检
 - **v3.3.6 调整**：默认出图格式改为 **PDF / TIFF / PNG**（原 PDF/SVG/TIFF），覆盖 R/Python 共享绘图助手、19 个绘图脚本与配置；SVG 仅在你显式指定时输出
 - **v3.4.0 新增**：全基因组 CRISPR 脱靶检索（`design/04_offtarget.py`）、TWAS（`qtl/06_twas.R`）、两样本孟德尔随机化（`qtl/07_mr.R`），均带合成数据 demo 与方法边界说明
 - **v3.4.1 新增**：代谢物 GWAS/mQTL（`metabolomics/08_mgwas.R`）、k-mer 剂量 GWAS（`gwas/12_kmer_gwas.py`，KMERIA 路线：分位数剂量 + PCA + 亲缘 + 特征分解 MLM，显著 k-mer 可回贴基因组）
@@ -177,7 +177,7 @@ with CNS-grade figures. See `docs/` for full documentation (Chinese).
 - **v3.12.0 新增**：FUSION 权重训练、CIM、PHG、ArchR/Signac 计划、编辑效率启发式排序、MTAG 计划；MR 支持 `--presso`
 - **v3.13.0 新增**：官方 KMERIA 封装、RSTA 标记注释/RICE scGPT 计划、野生-栽培稻 PAV/CNV、GraTools 图统计、低密度 GS 填充基线；见 `docs/references/literature_2026_update.md`
 - **v3.14.0 新增**：GenoBridge 预测力门控 GWAS、panvaR fine-mapping、CellART 空间分割/注释、RankMap 参考映射
-- **v3.15.1 新增**：NG/NC/PBJ/PC/NP/JIPB/TPJ/PCE/PP 期刊规格预设、276 套目录色板 + 133 张连续色图、按图型配色、交互选色与用户配色覆盖；见 `docs/plotting_style_guide.md`
+- **v3.15.2 新增**：NG/NC/PBJ/PC/NP/JIPB/TPJ/PCE/PP 期刊规格预设、276 套目录色板 + 133 张连续色图、按图型配色、交互选色与用户配色覆盖；见 `docs/plotting_style_guide.md`
 - **P2 另含** 泛基因组图可视化（`pangenome/09_graph_visualize.sh`，odgi）
 - **模块 8 · 群体遗传（v2.0）**：PCA 群体结构与 VanRaden 亲缘矩阵 → LD 衰减（半衰减距离）→
   Hudson Fst + 核苷酸多样性 π → ADMIXTURE 祖源与 CV 选 K → IBS 系统发育树（NJ/UPGMA）
@@ -217,7 +217,7 @@ with CNS-grade figures. See `docs/` for full documentation (Chinese).
   蛋白纯化与 SDS-PAGE、亚细胞定位、LUC 互补、mhiTAIL-PCR、GUS 染色、BioEdit）+ 
   `docs/research_workflow_tf.md`（转录因子研究全流程路线图）——与设计模块直接衔接
 - **CNS 级绘图**：R（ggplot2/ComplexHeatmap）与 Python（matplotlib）双后端共用同一份
-  调色板（`config/nature_palette.json`）；Arial/Helvetica 8 pt；PDF + TIFF + PNG(300 dpi)
+  调色板（`config/nature_palette.json`）；Arial/Helvetica 8 pt；PDF + TIFF + PNG(600 dpi)
 - **工程化**：每个输出目录自动生成 `run_info.txt`（参数 + 包版本 + 种子）；固定 `seed=42`；
   友好的错误提示；分块/并行友好的大规模计算设计
 
@@ -405,7 +405,7 @@ GWAS / 泛基因组 / CRISPR / 多组学联合分析…）会自动路由。
 ## 📊 输出
 
 所有结果写入 `results/`，按「模块/步骤」分目录，每目录含 `run_info.txt` 溯源文件；
-图表同时输出 PDF / TIFF / PNG(300 dpi)。完整目录释义见
+图表同时输出 PDF / TIFF / PNG(600 dpi)。完整目录释义见
 [docs/output_description.md](docs/output_description.md)。
 
 ## 📤 发布与上传

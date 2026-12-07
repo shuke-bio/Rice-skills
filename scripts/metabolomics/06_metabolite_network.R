@@ -148,7 +148,7 @@ build_network <- function(edges_df, met_ids) {
   list(graph = g, nodes = nodes)
 }
 
-#' Save a base-R igraph plot in PDF + TIFF + PNG (300 dpi).
+#' Save a base-R igraph plot in PDF + TIFF + PNG (600 dpi).
 save_base_network <- function(g, lay, nodes, outdir) {
   deg <- nodes$degree
   deg_range <- max(deg) - min(deg)
@@ -159,11 +159,11 @@ save_base_network <- function(g, lay, nodes, outdir) {
     out <- file.path(outdir, paste0("network_plot.", fmt))
     if (fmt == "tiff") {
       grDevices::tiff(out, width = mm_to_inch(89), height = mm_to_inch(89),
-                      units = "in", res = 300, compression = "lzw")
+                      units = "in", res = 600, compression = "lzw")
     } else if (fmt == "pdf") {
       grDevices::pdf(out, width = mm_to_inch(89), height = mm_to_inch(89))
     } else {
-      grDevices::png(out, width = mm_to_inch(89), height = mm_to_inch(89), units = "in", res = 300)
+      grDevices::png(out, width = mm_to_inch(89), height = mm_to_inch(89), units = "in", res = 600)
     }
     igraph::plot.igraph(g, layout = lay,
                  vertex.size = v_size, vertex.color = v_col, vertex.frame.color = NA,

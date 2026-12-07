@@ -1,7 +1,7 @@
 # 输出结果说明（Output description）
 
 所有结果写入 `--outdir`（默认 `results/`），按「模块/步骤」分目录。
-**每张图同时输出 PDF + TIFF + PNG(300 dpi) 三种格式**，下文用 `*.{pdf,tiff,png}` 表示。
+**每张图同时输出 PDF + TIFF + PNG(600 dpi) 三种格式**，下文用 `*.{pdf,tiff,png}` 表示。
 每个目录均含 `run_info.txt`：运行时间、全部参数、关键包版本、随机种子（默认 42）。
 
 ```
@@ -235,7 +235,7 @@ results/
 
 - **配色**：`config/nature_palette.json`，低饱和色盲友好；上调红 `#CE6A6B`、下调蓝 `#5B84AE`、不显著灰 `#C9C4BE`、高亮琥珀 `#E8A33D`。
 - **字体**：Arial / Helvetica（PDF 中文本可编辑）；正文 8 pt、标题 9 pt 加粗、刻度与图例 7 pt；线宽 0.5 pt。
-- **尺寸**：单栏 89 mm，1.5 栏 120 mm，双栏 180 mm；TIFF 300 dpi。
+- **尺寸**：单栏 89 mm，1.5 栏 120 mm，双栏 180 mm；TIFF 600 dpi。
 - **后端**：R 脚本用 ggplot2/ComplexHeatmap，Python 脚本用 matplotlib，两端共用同一调色板，风格一致。
 
 ## 可复现性

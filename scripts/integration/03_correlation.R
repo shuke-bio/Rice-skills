@@ -159,7 +159,7 @@ read_metabolome_matrix <- function(path, what) {
   as.matrix(df[, is_num, drop = FALSE])
 }
 
-#' Save a pheatmap object (class "pheatmap") in PDF + TIFF + PNG (300 dpi).
+#' Save a pheatmap object (class "pheatmap") in PDF + TIFF + PNG (600 dpi).
 save_pheatmap <- function(p, file_stem, width_mm, height_mm) {
   if (!requireNamespace("grid", quietly = TRUE)) {
     stop("The grid package is required to re-draw pheatmap objects.", call. = FALSE)
@@ -171,9 +171,9 @@ save_pheatmap <- function(p, file_stem, width_mm, height_mm) {
     if (f == "pdf") {
       grDevices::pdf(out, width = w_in, height = h_in)
     } else if (f == "png") {
-      grDevices::png(out, width = w_in, height = h_in, units = "in", res = 300)
+      grDevices::png(out, width = w_in, height = h_in, units = "in", res = 600)
     } else {
-      grDevices::tiff(out, width = w_in, height = h_in, units = "in", res = 300,
+      grDevices::tiff(out, width = w_in, height = h_in, units = "in", res = 600,
                       compression = "lzw")
     }
     grid::grid.draw(p$gtable)

@@ -20,7 +20,7 @@
       "double_column_mm": 183,
       "max_height_mm": 170,
       "panel_case": "lower",
-      "dpi_raster": 300
+      "dpi_raster": 600
     },
     "NC": {
       "journal": "Nature Communications",
@@ -38,7 +38,7 @@
       "double_column_mm": 183,
       "max_height_mm": 170,
       "panel_case": "lower",
-      "dpi_raster": 300
+      "dpi_raster": 600
     },
     "PBJ": {
       "journal": "Plant Biotechnology Journal",
@@ -56,7 +56,7 @@
       "double_column_mm": 169,
       "max_height_mm": 230,
       "panel_case": "upper",
-      "dpi_raster": 300
+      "dpi_raster": 600
     },
     "PC": {
       "journal": "The Plant Cell",
@@ -74,7 +74,7 @@
       "double_column_mm": 180,
       "max_height_mm": 230,
       "panel_case": "upper",
-      "dpi_raster": 300
+      "dpi_raster": 600
     },
     "NP": {
       "journal": "New Phytologist",
@@ -92,7 +92,7 @@
       "double_column_mm": 169,
       "max_height_mm": 230,
       "panel_case": "upper",
-      "dpi_raster": 300
+      "dpi_raster": 600
     },
     "JIPB": {
       "journal": "Journal of Integrative Plant Biology",
@@ -110,7 +110,7 @@
       "double_column_mm": 169,
       "max_height_mm": 230,
       "panel_case": "upper",
-      "dpi_raster": 300
+      "dpi_raster": 600
     },
     "TPJ": {
       "journal": "The Plant Journal",
@@ -128,7 +128,7 @@
       "double_column_mm": 169,
       "max_height_mm": 230,
       "panel_case": "upper",
-      "dpi_raster": 300
+      "dpi_raster": 600
     },
     "PCE": {
       "journal": "Plant, Cell & Environment",
@@ -146,7 +146,7 @@
       "double_column_mm": 169,
       "max_height_mm": 230,
       "panel_case": "upper",
-      "dpi_raster": 300
+      "dpi_raster": 600
     },
     "PP": {
       "journal": "Plant Physiology",
@@ -164,7 +164,7 @@
       "double_column_mm": 180,
       "max_height_mm": 230,
       "panel_case": "upper",
-      "dpi_raster": 300
+      "dpi_raster": 600
     }
   },
   "palettes": {

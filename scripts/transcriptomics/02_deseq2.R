@@ -159,17 +159,17 @@ read_metadata_aligned <- function(path, mat) {
   list(matrix = mat[, shared, drop = FALSE], meta = meta)
 }
 
-#' Save base-graphics output in the three Nature formats (PDF, TIFF, PNG 300 dpi).
+#' Save base-graphics output in the three Nature formats (PDF, TIFF, PNG 600 dpi).
 save_base_figure <- function(draw, file_stem, width_mm = 89, height_mm = 89) {
   for (f in c("pdf", "tiff", "png")) {
     out <- paste0(file_stem, ".", f)
     if (f == "pdf") {
       grDevices::pdf(out, width = mm_to_inch(width_mm), height = mm_to_inch(height_mm))
     } else if (f == "png") {
-      grDevices::png(out, width = mm_to_inch(width_mm), height = mm_to_inch(height_mm), units = "in", res = 300)
+      grDevices::png(out, width = mm_to_inch(width_mm), height = mm_to_inch(height_mm), units = "in", res = 600)
     } else {
       grDevices::tiff(out, width = mm_to_inch(width_mm), height = mm_to_inch(height_mm),
-                      units = "in", res = 300, compression = "lzw")
+                      units = "in", res = 600, compression = "lzw")
     }
     draw()
     grDevices::dev.off()

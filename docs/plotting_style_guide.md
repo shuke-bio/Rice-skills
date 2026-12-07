@@ -134,7 +134,7 @@ export RICE_PALETTE_CATALOG=/path/palette_catalog.json
 
 ## 8. 推荐检查清单
 
-- 矢量 PDF/SVG 优先；位图 ≥300 dpi；
+- 矢量 PDF/SVG 优先；位图 ≥600 dpi；
 - 字体统一 Arial/Helvetica，最小 7 pt；
 - 分类色 ≤6 种，颜色 + 形状/线型双编码；
 - 热图不用 jet/rainbow，用 viridis 或红蓝发散；

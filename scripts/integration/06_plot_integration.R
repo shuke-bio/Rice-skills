@@ -503,10 +503,10 @@ if (!requireNamespace("circlize", quietly = TRUE)) {
           if (f == "pdf") {
             grDevices::pdf(out, width = mm_to_inch(120), height = mm_to_inch(120))
           } else if (f == "png") {
-            grDevices::png(out, width = mm_to_inch(120), height = mm_to_inch(120), units = "in", res = 300)
+            grDevices::png(out, width = mm_to_inch(120), height = mm_to_inch(120), units = "in", res = 600)
           } else {
             grDevices::tiff(out, width = mm_to_inch(120), height = mm_to_inch(120),
-                            units = "in", res = 300, compression = "lzw")
+                            units = "in", res = 600, compression = "lzw")
           }
           draw_circos()
           grDevices::dev.off()

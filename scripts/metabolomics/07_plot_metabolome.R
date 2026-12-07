@@ -388,11 +388,11 @@ build_network_figure <- function(res_dir, outdir) {
       out <- paste0(stem, ".", fmt)
       if (fmt == "tiff") {
         grDevices::tiff(out, width = mm_to_inch(89), height = mm_to_inch(89),
-                        units = "in", res = 300, compression = "lzw")
+                        units = "in", res = 600, compression = "lzw")
       } else if (fmt == "pdf") {
         grDevices::pdf(out, width = mm_to_inch(89), height = mm_to_inch(89))
       } else {
-        grDevices::png(out, width = mm_to_inch(89), height = mm_to_inch(89), units = "in", res = 300)
+        grDevices::png(out, width = mm_to_inch(89), height = mm_to_inch(89), units = "in", res = 600)
       }
       igraph::plot.igraph(g, layout = lay,
                    vertex.size = v_size, vertex.color = rice_palette()$series12[1],

@@ -61,7 +61,7 @@
     "single_column_mm": 89,
     "onehalf_column_mm": 120,
     "double_column_mm": 180,
-    "dpi_raster": 300,
+    "dpi_raster": 600,
     "formats": [
       "pdf",
       "tiff",
